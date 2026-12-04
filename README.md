@@ -2,6 +2,8 @@
 
 Play colored terminal animations in Windows Terminal from PowerShell. The engine requires Python 3.11 or later. The procedural point-rendering demos also require NumPy.
 
+Start with the [project handoff](HANDOFF.md) for setup, headless verification, and milestone status from a fresh checkout.
+
 ## Install and run
 
 1. Install Python 3.11 or newer and open a PowerShell tab in Windows Terminal. If `python` resolves to the Microsoft Store shortcut, install the [Python install manager](https://docs.python.org/3/using/windows.html#installation) and run `py install 3.14`. Then use `py -3.14` in the commands below.
