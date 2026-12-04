@@ -41,6 +41,7 @@ If your installation exposes the Windows Python launcher, you can use `py -3.11 
 | Progressively growing Christmas tree on the shared point renderer (NumPy) | `christmas-m4` |
 | Refined procedural Christmas pine and orbital greeting (NumPy) | `christmas-m8` |
 | Blooming rose bouquet with animated lettering (NumPy) | `rose-bouquet` |
+| Refined bouquet with independently unfolding petals (NumPy) | `rose-bouquet-m8` |
 
 The Christmas scenes and NumPy demos default to 30 FPS. The other animations default to 45 FPS. Use `--fps` with an integer from 30 through 60. Color detection uses true color when Windows Terminal or `COLORTERM` advertises support and otherwise uses ANSI 256-color. Set `--color 256` or `--color truecolor` to override detection.
 
@@ -180,6 +181,24 @@ selected preset.
 [Portrait still](captures/m8.2/portrait.png) ·
 [25-second portrait animation](captures/m8.2/portrait.mp4)
 
+## Refined rose bouquet
+
+`rose-bouquet-m8` grows five seeded roses with individually unfolding petals,
+a folded paper wrap, a ribbon bow, and extruded **FOR YOU** lettering.
+Use `rose-bouquet` to compare the original composition.
+
+```powershell
+python main.py --animation rose-bouquet-m8 --fps 30
+python main.py --animation rose-bouquet-m8 --capture roses.ans --columns 144 --rows 44 --time 7.65
+python main.py --animation rose-bouquet-m8 --export roses.mp4 --width 1080 --height 1920 --font-size 15 --quality high --frames 432 --fps 24
+```
+
+The default preset is medium. The full-size portraits use high quality.
+NumPy powers geometry and Pillow draws glyphs for export. MP4 also needs
+FFmpeg with libx264.
+
+[Refinement report](docs/m8.3-rose-refinement.md) · [Portrait preview](captures/m8.3/portrait.png) · [18-second portrait animation](captures/m8.3/portrait.mp4)
+
 ## Graphical playback and offline export
 
 Install the optional packages for graphical output. Pillow draws the glyphs
@@ -210,7 +229,7 @@ Put FFmpeg on `PATH` or pass `--ffmpeg PATH`. The existing `--capture`
 option exports the ANSI and text formats.
 
 Pixel export supports `torus-3d`, `m3-growth`, `m3-bloom`,
-`christmas-v3`, `christmas-v4`, `christmas-m4`, `christmas-m8`, and `rose-bouquet`.
+`christmas-v3`, `christmas-v4`, `christmas-m4`, `christmas-m8`, `rose-bouquet`, and `rose-bouquet-m8`.
 Inspect the [landscape Christmas PNG](captures/m6/christmas-landscape.png),
 [portrait rose PNG](captures/m6/rose-portrait.png), and
 [portrait MP4](captures/m6/rose-portrait.mp4).

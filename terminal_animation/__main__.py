@@ -16,6 +16,7 @@ from .renderer import TerminalRenderer
 
 _ASCII_CHRISTMAS = {"christmas-v3", "christmas-v4", "christmas-m4", "christmas-m8"}
 _ASCII_CAPTURES = _ASCII_CHRISTMAS | NUMPY_ANIMATIONS
+_ROSE_BOUQUETS = {"rose-bouquet", "rose-bouquet-m8"}
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -65,12 +66,12 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     ascii_options = {}
-    if name in _ASCII_CHRISTMAS or name == "rose-bouquet":
+    if name in _ASCII_CHRISTMAS or name in _ROSE_BOUQUETS:
         try:
             validate_ramp(args.ramp)
         except ValueError as error:
             parser.error(str(error))
-        quality = args.quality or ("medium" if name == "rose-bouquet" else "high")
+        quality = args.quality or ("medium" if name in _ROSE_BOUQUETS else "high")
         ascii_options = dict(quality=quality, ramp=args.ramp)
     if name in _ASCII_CHRISTMAS:
         for flag, speed in (("--tree-speed", args.tree_speed), ("--greeting-speed", args.greeting_speed)):

@@ -1,0 +1,294 @@
+{
+  "font": [
+    "Consolas",
+    "Regular"
+  ],
+  "phases": [
+    [
+      "Stems and leaves",
+      0.55,
+      1.38
+    ],
+    [
+      "Closed buds",
+      1.8,
+      2.64
+    ],
+    [
+      "Unfolding",
+      3.4,
+      3.72
+    ],
+    [
+      "Complete bouquet before title",
+      2.69,
+      5.64
+    ],
+    [
+      "Title entrance",
+      2.78,
+      6.32
+    ],
+    [
+      "Mature bouquet",
+      6.25,
+      7.65
+    ],
+    [
+      "Falling petals",
+      8.2,
+      8.65
+    ],
+    [
+      "Later motion",
+      10.1,
+      11.3
+    ]
+  ],
+  "points": {
+    "baseline": 36289,
+    "M8": 28898
+  },
+  "rose_points": {
+    "baseline": 20890,
+    "M8": 15300
+  },
+  "m8_points_by_group": {
+    "greenery": 3632,
+    "paper": 1836,
+    "ribbon": 2324,
+    "title": 5328,
+    "0": 3060,
+    "1": 3060,
+    "2": 3060,
+    "3": 3060,
+    "4": 3060,
+    "stars": 16,
+    "fall0": 77,
+    "fall1": 77,
+    "fall2": 77,
+    "fall3": 77,
+    "fall4": 77,
+    "fall5": 77
+  },
+  "ms_p50_p95": {
+    "80x28 mature": {
+      "baseline": {
+        "geometry": [
+          9.776,
+          12.822
+        ],
+        "renderer": [
+          6.329,
+          10.464
+        ],
+        "presentation": [
+          2.308,
+          3.251
+        ],
+        "total": [
+          17.467,
+          24.091
+        ]
+      },
+      "M8": {
+        "geometry": [
+          10.603,
+          13.082
+        ],
+        "renderer": [
+          6.62,
+          8.79
+        ],
+        "presentation": [
+          2.503,
+          3.481
+        ],
+        "total": [
+          19.324,
+          24.569
+        ]
+      }
+    },
+    "144x44 mature": {
+      "baseline": {
+        "geometry": [
+          10.346,
+          15.604
+        ],
+        "renderer": [
+          12.343,
+          25.917
+        ],
+        "presentation": [
+          6.455,
+          9.394
+        ],
+        "total": [
+          30.268,
+          53.514
+        ]
+      },
+      "M8": {
+        "geometry": [
+          11.194,
+          15.348
+        ],
+        "renderer": [
+          10.492,
+          14.381
+        ],
+        "presentation": [
+          6.307,
+          8.907
+        ],
+        "total": [
+          28.159,
+          36.113
+        ]
+      }
+    },
+    "240x80 mature": {
+      "baseline": {
+        "geometry": [
+          11.392,
+          16.346
+        ],
+        "renderer": [
+          23.142,
+          28.395
+        ],
+        "presentation": [
+          20.019,
+          24.926
+        ],
+        "total": [
+          54.544,
+          67.489
+        ]
+      },
+      "M8": {
+        "geometry": [
+          13.367,
+          18.69
+        ],
+        "renderer": [
+          23.677,
+          48.76
+        ],
+        "presentation": [
+          21.417,
+          30.305
+        ],
+        "total": [
+          57.366,
+          90.234
+        ]
+      }
+    },
+    "144x44 bloom": {
+      "baseline": {
+        "geometry": [
+          12.725,
+          16.675
+        ],
+        "renderer": [
+          9.327,
+          13.793
+        ],
+        "presentation": [
+          6.344,
+          7.409
+        ],
+        "total": [
+          28.054,
+          37.815
+        ]
+      },
+      "M8": {
+        "geometry": [
+          13.409,
+          17.496
+        ],
+        "renderer": [
+          9.15,
+          14.399
+        ],
+        "presentation": [
+          6.679,
+          8.968
+        ],
+        "total": [
+          29.647,
+          39.266
+        ]
+      }
+    }
+  },
+  "title_face": {
+    "baseline": {
+      "samples": 123,
+      "over_range_cells": 122,
+      "over_range_hue_abs_p50_p95_degrees": [
+        3.638,
+        3.67
+      ],
+      "over_range_channels_rgb": [
+        122,
+        0,
+        0
+      ],
+      "output_ceiling_cells": 122,
+      "raw_max_rgb": [
+        1.1393,
+        0.5246,
+        0.2483
+      ],
+      "input_to_mapped_hue_abs_p50_p95_degrees": [
+        3.638,
+        3.67
+      ],
+      "mapped_linear_luma_p05_p10_p25_p50_p90_p95_p99": [
+        0.60427,
+        0.60443,
+        0.60465,
+        0.60494,
+        0.60554,
+        0.60563,
+        0.6057
+      ]
+    },
+    "M8": {
+      "samples": 94,
+      "over_range_cells": 0,
+      "over_range_hue_abs_p50_p95_degrees": [
+        0.0,
+        0.0
+      ],
+      "over_range_channels_rgb": [
+        0,
+        0,
+        0
+      ],
+      "output_ceiling_cells": 0,
+      "raw_max_rgb": [
+        0.6447,
+        0.3578,
+        0.1731
+      ],
+      "input_to_mapped_hue_abs_p50_p95_degrees": [
+        0.0,
+        0.0
+      ],
+      "mapped_linear_luma_p05_p10_p25_p50_p90_p95_p99": [
+        0.405,
+        0.40502,
+        0.40507,
+        0.40517,
+        0.40539,
+        0.40545,
+        0.40547
+      ]
+    }
+  }
+}

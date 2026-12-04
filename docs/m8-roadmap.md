@@ -1,6 +1,6 @@
 # M8 implementation roadmap
 
-M8.0 produces the [visual audit](m8-visual-audit.md), [baseline manifest](../captures/m8-baseline/manifest.json), and [design guidelines](m8-visual-guidelines.md). M8.1 is approved and complete. M8.2 is ready for human review. M8.3 and M8.4 are pending. The baseline production source is `ef580ca`.
+M8.0 produces the [visual audit](m8-visual-audit.md), [baseline manifest](../captures/m8-baseline/manifest.json), and [design guidelines](m8-visual-guidelines.md). M8.1 is approved and complete. M8.2 is approved from an engineering perspective. M8.3 is ready for human review. M8.4 is pending. The baseline production source is `ef580ca`.
 
 ## M8.1 — Controlled shared-renderer experiments
 
@@ -22,7 +22,7 @@ M8.1 is closed. Reopen a shared-renderer experiment only when new evidence demon
 
 ## M8.2 — Christmas artistic refinement
 
-The new `christmas-m8` scene is ready for review. The scope and evidence are documented in the [M8.2 refinement report](m8.2-christmas-refinement.md). The table records the initial artistic priorities.
+`christmas-m8` is the accepted refined scene. `christmas-m4` remains the historical baseline. The scope and evidence are documented in the [M8.2 refinement report](m8.2-christmas-refinement.md). The table records the initial artistic priorities.
 
 | Priority and observed problem | Likely cause and scope | Proposed experiment | Expected visual result and performance risk | Verification |
 | --- | --- | --- | --- | --- |
@@ -32,12 +32,21 @@ The new `christmas-m8` scene is ready for review. The scope and evidence are doc
 
 ## M8.3 — Rose bouquet artistic refinement
 
+`rose-bouquet-m8` is ready for review with the original `rose-bouquet` available as its historical baseline. The [M8.3 report](m8.3-rose-refinement.md) records the visual and performance review. The table records the initial artistic priorities.
+
 | Priority and observed problem | Likely cause and scope | Proposed experiment | Expected visual result and performance risk | Verification |
 | --- | --- | --- | --- | --- |
 | P1. Mature heads merge into similar pink masses and inner petal layers disappear. | Overlapping head placement, similar base geometry, a whole-head radial bend, and similar luminance values between adjacent petals. Rose geometry, material, and bloom tracks. | A/B the head spacing and lean before editing shader behavior. Then try one local petal layer unfurl, with staggered curled lips and a darker shadow band under the edge. | Each rose should read as a distinct layered flower in the same bouquet. Extra deformed layers can raise geometry time and point count. | Compare buds, early bloom, completed bouquet, and sway. Preserve visible overlap and head hierarchy at both 80 × 28 and 144 × 44. Evaluate geometry p95 during the transition. |
 | P2. The ribbon and wrapping lose separation, and the title appears abruptly and rivals the bouquet. | Fold normals, low contrast among nearby values, and a hard title gate ahead of the scale track. Rose composition, materials, and animation. | Set one clear fold key light and reserve highlights for the ribbon loop and knot. Compare a short continuous entrance and narrower spacing/weight choices for **FOR YOU**. Keep falling petals sparse near the reading zone. | Better separation from the bouquet and a smoother title handoff. Changes to lighting and timing are cheap. More layered geometry and more active particles increase render cost. | Inspect consecutive frames around 2.70 s and around the completed portrait. Verify exact text readability, safe margins, subtle title entrance, and the simultaneous falling-petal silhouette. |
 
 ## M8.4 — Verification and final polish
+
+Christmas review points carried forward from M8.2:
+
+- Repetitive glyph texture within dense foliage.
+- Foreground and background branches need clearer separation.
+- Typography competes with the tree and gifts in some views.
+- Overall visual sophistication needs further artistic refinement.
 
 1. Save accepted before/after series using the [same capture matrix](../tools/m8_baseline.py). Keep original timestamps, camera, grid, quality, seed, and presentation settings for the comparison. Add explicitly labeled framing variants where the creative decision changes one of those inputs.
 2. Keep the raw ANSI, native graphical glyph previews, contact sheets, and short playback clips. Review growth, bloom, orbit, and falling effects as sequences. Assess character shape and cadence in a live Windows Terminal during human review.

@@ -1,0 +1,87 @@
+"""Scene-level checks for Rose M8 petal motion and presentation."""
+
+import tempfile
+import unittest
+from pathlib import Path
+
+try:
+    import numpy as np
+except ImportError as exc:
+    raise unittest.SkipTest("Rose M8 requires NumPy") from exc
+
+from terminal_animation.__main__ import main
+from terminal_animation.animations.rose_geometry import EDGE, GOLD, GREETING
+from terminal_animation.animations.rose_m8 import HERO_TIME, TITLE_START, RoseBouquetM8
+from terminal_animation.animations.rose_m8_petals import TYPE_SIDE, PetalWorkspace, rose_rig
+from terminal_animation.framebuffer import Framebuffer
+from terminal_animation.graphics3d.deform import PointWorkspace, Transform
+from terminal_animation.renderer import encode_frame
+
+
+class RoseM8Tests(unittest.TestCase):
+    def test_seeded_petal_layers_unfold_independently_with_unit_normals(self):
+        rig = rose_rig("low", "scarlet", 517)
+        self.assertIs(rig, rose_rig("low", "scarlet", 517))
+        other = rose_rig("low", "scarlet", 518)
+        self.assertFalse(np.array_equal(rig.cloud.positions, other.cloud.positions))
+        self.assertEqual(len(rig.initial), len(rig.cloud.positions))
+        self.assertEqual(len(np.unique(rig.delay)), 18)
+        workspace = PointWorkspace(rig.cloud)
+        deform = PetalWorkspace(len(rig.delay))
+        pose = Transform.from_pose()
+        deform.evaluate(rig, 0, pose, workspace, slice(None))
+        closed = workspace.positions.copy()
+        deform.evaluate(rig, .55, pose, workspace, slice(None))
+        movement = np.linalg.norm(workspace.positions - closed, axis=1)
+        self.assertGreater(np.count_nonzero(movement > .005), 0)
+        self.assertGreater(np.count_nonzero(movement == 0), 0)
+        for t in (.9, 1.7, 2.5, 3.99, 4.01):
+            deform.evaluate(rig, t, pose, workspace, slice(None))
+            self.assertTrue(np.isfinite(workspace.positions).all())
+            np.testing.assert_allclose(np.linalg.norm(workspace.normals, axis=1), 1, atol=2e-6)
+        self.assertGreater(np.max(np.linalg.norm(workspace.positions - closed, axis=1)), .4)
+
+    def test_five_heads_resolve_through_shared_depth(self):
+        scene = RoseBouquetM8()
+        frame = Framebuffer(144, 44)
+        scene.render_at(frame, HERO_TIME)
+        work, renderer, camera = scene._work, scene._renderer, scene._camera
+        projected = camera.project_points(work.positions)
+        owned = renderer._owners[np.isfinite(renderer._depth)]
+        for head in range(5):
+            region = scene._regions[head]
+            self.assertGreater(np.count_nonzero((owned >= region.start) & (owned < region.stop)), 20)
+        x, y, depth = projected.T
+        valid = (np.isfinite(x) & np.isfinite(y) & (0 <= x) & (x < camera.width)
+                 & (0 <= y) & (y < camera.height) & (work.reveal_times <= HERO_TIME))
+        candidates = y[valid].astype(int) * camera.width + x[valid].astype(int)
+        expected = np.full(frame.width * frame.height, np.inf, dtype=np.float32)
+        np.minimum.at(expected, candidates, depth[valid])
+        np.testing.assert_array_equal(renderer._depth, expected)
+
+    def test_title_appearance_and_seek_are_deterministic(self):
+        self.assertEqual(GREETING, "FOR YOU")
+        scene = RoseBouquetM8(quality="low")
+        frame = Framebuffer(144, 44)
+        title = scene._regions["title"]
+        self.assertEqual(set(scene._work.material_ids[title]), {GOLD, EDGE, TYPE_SIDE})
+        self.assertGreater(np.ptp(scene._work.source.positions[title, 2]), .10)
+        scene.render_at(frame, TITLE_START - .03)
+        self.assertTrue(np.all(scene._work.positions[title, 2] == 30))
+        scene.render_at(frame, TITLE_START + .24)
+        faded = float(scene._work.colors[title].mean())
+        scene.render_at(frame, HERO_TIME)
+        self.assertLess(faded, .20 * float(scene._work.colors[title].mean()))
+        original = encode_frame(frame, "truecolor")
+        scene.render_at(Framebuffer(135, 120), 2.95)
+        scene.render_at(frame, 11.2)
+        scene.render_at(frame, HERO_TIME)
+        self.assertEqual(original, encode_frame(frame, "truecolor"))
+
+    def test_cli_saves_truecolor_capture(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "rose.ans"
+            self.assertEqual(main(["--animation", "rose-bouquet-m8", "--quality", "low",
+                                   "--capture", str(output), "--columns", "80", "--rows", "28",
+                                   "--time", "7.65"]), 0)
+            self.assertIn(b"\x1b[38;2;", output.read_bytes())

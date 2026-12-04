@@ -1,0 +1,182 @@
+"""Layered rose bloom, satin ribbon, and a quiet three-dimensional greeting."""
+
+import math
+from dataclasses import replace
+from functools import lru_cache
+
+from ..animation import Animation
+from ..graphics3d.ascii import RAMP
+from ..graphics3d.math3d import Camera3D, Mat3, Vec3
+from ..timeline import Keyframe, Timeline, Track, clip, smoothstep
+
+TITLE_START = 5.72
+HERO_TIME = 7.65
+
+
+@lru_cache(maxsize=1)
+def _timeline():
+    return Timeline(clip(8.0,
+        wrap=Track([Keyframe(3.58, .52, smoothstep), Keyframe(4.85, 1)]),
+        ribbon=Track([Keyframe(4.50, .52, smoothstep), Keyframe(5.46, 1)]),
+        title=Track([Keyframe(TITLE_START, 0, smoothstep), Keyframe(7.52, 1)]),
+    ))
+
+
+def framing(columns, rows):
+    """Use a closer portrait framing and retain breathing room around the title."""
+    aspect = columns / rows
+    landscape = min(1.0, max(0.0, (aspect - 1.13) / 1.52))
+    camera = Camera3D(Vec3(0, 5.48 + .66 * landscape, 12.12 + .48 * landscape),
+                      Vec3(0, 2.63 - .035 * landscape, .17), columns, rows,
+                      fov=19.4 + 10.7 * landscape, pixel_aspect=2)
+    return camera, .86 + .14 * landscape
+
+
+def rose_materials(ramp):
+    from ..graphics3d.points import PointMaterial
+    from .rose_bouquet import _materials
+    from .rose_geometry import EDGE, FALLEN, GOLD, LEAF, PAPER, PETAL, RIBBON, SPARK, STEM
+
+    materials = _materials(ramp)
+    response = {
+        PETAL: dict(ambient=.80, diffuse=1.18, specular=.15, shininess=24, emission=(.018, .004, .007)),
+        LEAF: dict(ambient=.82, diffuse=1.10, specular=.09, shininess=26),
+        STEM: dict(ambient=.86, diffuse=.91),
+        PAPER: dict(ambient=1.08, diffuse=.98, specular=.032),
+        RIBBON: dict(ambient=.93, diffuse=1.06, specular=.47, shininess=21, emission=(.038, .006, .015)),
+        GOLD: dict(ambient=.85, diffuse=.91, specular=.12, shininess=30, emission=(.016, .008, .004)),
+        EDGE: dict(ambient=.83, diffuse=.99, tint=(.93, .76, .62), specular=.45, shininess=24,
+                   emission=(.025, .010, .004)),
+        FALLEN: dict(ambient=1.24, diffuse=.64, specular=.08),
+        SPARK: dict(ambient=.94),
+    }
+    for index, values in response.items():
+        materials[index] = replace(materials[index], **values)
+    materials.extend((
+        PointMaterial(" .,:;-+x#", ambient=.91, diffuse=1.21, specular=.20, shininess=25,
+                      emission=(.036, .012, .015)),
+        PointMaterial(" .,:;+x", directions="-\\|/", ambient=.88, diffuse=1.03, specular=.06),
+        PointMaterial(" .,:;-=o", tint=(.69, .58, .48), ambient=.76, diffuse=.91, specular=.13),
+    ))
+    return materials
+
+
+class _Accents:
+    def __init__(self, seed):
+        import numpy as np
+
+        rng = np.random.default_rng(seed + 764)
+        self.falls = tuple(
+            (5.36 + i * .63 + rng.uniform(0, .33), rng.uniform(2.7, 3.5),
+             rng.uniform(7.4, 9.5), (-1 if i % 2 else 1), rng.uniform(1.69, 2.36),
+             rng.uniform(0, math.tau), rng.uniform(.55, .95))
+            for i in range(6))
+        self.positions = rng.uniform((-4.30, .65, -3.0), (4.30, 5.65, -1.6), (16, 3))
+        self.rate = rng.uniform(.61, 1.31, len(self.positions))
+        self.phase = rng.uniform(0, math.tau, len(self.positions))
+        self.color = np.array((.18, .102, .102), dtype=np.float32)
+
+    def slots(self, petal):
+        import numpy as np
+
+        from ..graphics3d.pointcloud import PointCloud
+        from .rose_geometry import SPARK
+
+        count = len(self.positions)
+        stars = PointCloud(self.positions, np.broadcast_to((0, 1, 0), (count, 3)),
+                           np.broadcast_to(self.color, (count, 3)), np.full(count, SPARK))
+        return (("stars", stars), *((f"fall{i}", petal) for i in range(len(self.falls))))
+
+    def update(self, work, regions, seconds):
+        import numpy as np
+
+        from ..graphics3d.deform import Transform
+
+        pulse = .5 + .5 * np.sin(seconds * self.rate + self.phase)
+        sky = smoothstep(min(1, seconds / 1.90))
+        work.colors[regions["stars"]] = self.color * (sky * (.09 + .73 * pulse ** 6))[:, None]
+        for i, (start, life, interval, side, origin_x, phase, reach) in enumerate(self.falls):
+            region = regions[f"fall{i}"]
+            age = (seconds - start) % interval
+            if seconds <= start or age >= life:
+                work.positions[region] = (0, 0, 30)
+                continue
+            t = age / life
+            drift = math.sin(2.3 * age + phase)
+            x = side * (origin_x + reach * t) + .165 * drift
+            y = 3.50 - 2.72 * t - .25 * t*t + .096 * drift
+            z = .65 + .57 * t + .17 * math.sin(age * 1.27 + phase)
+            roll = Mat3.yaw_pitch(age * (2.8 + .17*i) + phase, .24 + age * 2.05)
+            pose = Transform.from_pose(translation=(x, y, z), rotation=roll,
+                                       scale=.69 + .16 * math.sin(math.pi * t))
+            work.evaluate(seconds, transform=pose, region=region)
+            fade = smoothstep(min(1, 7 * t, 7 * (1-t)))
+            work.colors[region] = work.source.colors[region] * (.69 * fade)
+
+
+class RoseBouquetM8(Animation):
+    """A staggered five-rose bloom evaluated at an absolute timestamp."""
+
+    def __init__(self, *, quality="medium", ramp=RAMP, seed=517):
+        from ..graphics3d.deform import assemble_point_groups
+        from ..graphics3d.points import PointLighting, PointRenderer
+        from .rose_m8_geometry import bouquet_parts
+        from .rose_m8_petals import PetalWorkspace
+
+        self.quality, self.seed = quality, seed
+        stage, self._rigs, self._heads, petal = bouquet_parts(quality, seed)
+        self._accents = _Accents(seed)
+        self._work, self._regions = assemble_point_groups((*stage, *self._accents.slots(petal)))
+        self._work.colors = self._work.colors.copy()
+        self._petals = PetalWorkspace(max(len(rig.delay) for rig in self._rigs))
+        self._renderer = PointRenderer(rose_materials(ramp), background=(7, 4, 9),
+            lighting=PointLighting(ambient=(.37, .32, .35), directional=(1, .89, .82),
+                                   to_light=(-.59, .72, .49)))
+        self._camera, self._time = None, 0.0
+
+    def render_at(self, frame, seconds):
+        from ..graphics3d.deform import Transform
+
+        values = _timeline().sample(seconds)
+        size = frame.width, frame.height
+        if self._camera is None or size != (self._camera.width, self._camera.height):
+            self._camera, self._fit = framing(*size)
+
+        sway = math.sin(.48 * seconds)
+        bouquet = Transform.from_pose(rotation=Mat3.yaw_pitch(.078 * sway, .023 * sway), pivot=(0, .64, 0))
+        work, regions = self._work, self._regions
+        work.evaluate(seconds, transform=bouquet, region=regions["greenery"])
+        for i, (rig, (origin, size, lean, heading, start)) in enumerate(zip(self._rigs, self._heads)):
+            region = regions[i]
+            age = seconds - start
+            if age <= 0:
+                work.positions[region] = (0, 0, 30)
+                continue
+            grown = smoothstep(min(1.0, age / .82))
+            head = Transform.from_pose(translation=origin,
+                rotation=Mat3.yaw_pitch(.16 * origin[0] + heading + .038 * math.sin(.69 * seconds + i), lean),
+                scale=size * (.135 + .865 * grown))
+            self._petals.evaluate(rig, age, bouquet @ head, work, region)
+            work.colors[region] = work.source.colors[region] * (.27 + .73 * grown)
+
+        for group in ("paper", "ribbon"):
+            spread = values["wrap" if group == "paper" else group]
+            pose = Transform.from_pose(scale=(spread, 1, spread), pivot=(0, 1.18, 0))
+            work.evaluate(seconds, transform=bouquet @ pose, region=regions[group])
+        title = regions["title"]
+        show = values["title"]
+        if show:
+            pose = Transform.from_pose(translation=(0, .66 - .14 * (1-show) + .025 * math.sin(1.17 * seconds), 1.27),
+                rotation=Mat3.yaw_pitch(.064 * math.sin(.72 * seconds), -.11),
+                scale=self._fit * (.77 + .23 * show))
+            work.evaluate(seconds, transform=pose, region=title)
+            work.colors[title] = work.source.colors[title] * show
+        else:
+            work.positions[title] = (0, 0, 30)
+
+        self._accents.update(work, regions, seconds)
+        self._renderer.render(work, self._camera, frame, seconds=seconds)
+
+    def draw(self, frame, elapsed):
+        self._time += elapsed
+        self.render_at(frame, self._time)

@@ -14,10 +14,11 @@ from .donut import Donut
 from .fire import Fire
 from .matrix import MatrixRain
 from .rose_bouquet import RoseBouquet
+from .rose_m8 import RoseBouquetM8
 from .starfield import Starfield
 from .torus3d import Torus3D
 
-NUMPY_ANIMATIONS = frozenset(('torus-3d', 'm3-growth', 'm3-bloom', 'christmas-m4', 'christmas-m8', 'rose-bouquet'))
+NUMPY_ANIMATIONS = frozenset(('torus-3d', 'm3-growth', 'm3-bloom', 'christmas-m4', 'christmas-m8', 'rose-bouquet', 'rose-bouquet-m8'))
 
 
 ANIMATIONS = {
@@ -36,4 +37,5 @@ ANIMATIONS = {
     "christmas-m4": ChristmasSceneM4,
     "christmas-m8": ChristmasSceneM8,
     "rose-bouquet": RoseBouquet,
+    "rose-bouquet-m8": RoseBouquetM8,
 }

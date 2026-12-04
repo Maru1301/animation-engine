@@ -1,0 +1,182 @@
+{
+  "80x28": {
+    "runs": [
+      {
+        "baseline": {
+          "geometry": [
+            6.561,
+            8.924
+          ],
+          "renderer": [
+            5.285,
+            7.827
+          ],
+          "presentation": [
+            1.392,
+            2.403
+          ],
+          "total": [
+            13.033,
+            17.728
+          ]
+        },
+        "M8": {
+          "geometry": [
+            6.17,
+            9.619
+          ],
+          "renderer": [
+            4.004,
+            7.058
+          ],
+          "presentation": [
+            1.809,
+            2.91
+          ],
+          "total": [
+            12.242,
+            19.578
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "geometry": [
+            11.895,
+            18.76
+          ],
+          "renderer": [
+            10.813,
+            22.035
+          ],
+          "presentation": [
+            2.551,
+            7.58
+          ],
+          "total": [
+            28.325,
+            43.408
+          ]
+        },
+        "M8": {
+          "geometry": [
+            12.277,
+            18.011
+          ],
+          "renderer": [
+            7.184,
+            13.792
+          ],
+          "presentation": [
+            2.261,
+            4.392
+          ],
+          "total": [
+            22.907,
+            33.033
+          ]
+        }
+      }
+    ],
+    "presentation": {
+      "baseline": {
+        "median_visible_cells": 610.0,
+        "median_ansi_bytes": 12678.0
+      },
+      "M8": {
+        "median_visible_cells": 721.5,
+        "median_ansi_bytes": 14332.5
+      }
+    }
+  },
+  "240x80": {
+    "runs": [
+      {
+        "baseline": {
+          "geometry": [
+            7.291,
+            11.022
+          ],
+          "renderer": [
+            14.206,
+            20.761
+          ],
+          "presentation": [
+            12.228,
+            19.045
+          ],
+          "total": [
+            33.833,
+            49.501
+          ]
+        },
+        "M8": {
+          "geometry": [
+            7.523,
+            11.848
+          ],
+          "renderer": [
+            15.353,
+            22.819
+          ],
+          "presentation": [
+            12.727,
+            18.112
+          ],
+          "total": [
+            37.951,
+            55.363
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "geometry": [
+            4.916,
+            8.61
+          ],
+          "renderer": [
+            11.088,
+            18.998
+          ],
+          "presentation": [
+            9.319,
+            13.316
+          ],
+          "total": [
+            26.011,
+            39.938
+          ]
+        },
+        "M8": {
+          "geometry": [
+            5.569,
+            8.306
+          ],
+          "renderer": [
+            11.932,
+            19.711
+          ],
+          "presentation": [
+            9.673,
+            14.485
+          ],
+          "total": [
+            26.713,
+            38.634
+          ]
+        }
+      }
+    ],
+    "presentation": {
+      "baseline": {
+        "median_visible_cells": 3982.5,
+        "median_ansi_bytes": 81928.0
+      },
+      "M8": {
+        "median_visible_cells": 4331.5,
+        "median_ansi_bytes": 89615.5
+      }
+    }
+  }
+}
