@@ -1,0 +1,75 @@
+{
+  "ffmpeg_version": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "fps": 24,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "font_size": 12,
+  "quality": "high",
+  "videos": {
+    "rose": {
+      "export": [
+        "python",
+        "-m",
+        "terminal_animation",
+        "rose-bouquet-m8",
+        "--quality",
+        "high",
+        "--fps",
+        "24",
+        "--frames",
+        "432",
+        "--time",
+        "0",
+        "--width",
+        "1080",
+        "--height",
+        "1920",
+        "--font-size",
+        "12",
+        "--font",
+        "C:\\WINDOWS\\Fonts\\consolab.ttf",
+        "--export",
+        "captures\\m8.6\\rose-portrait.mp4",
+        "--ffmpeg",
+        "<ffmpeg>"
+      ],
+      "decode": [
+        "ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-v",
+        "info",
+        "-xerror",
+        "-i",
+        "captures\\m8.6\\rose-portrait.mp4",
+        "-map",
+        "0:v:0",
+        "-progress",
+        "pipe:1",
+        "-f",
+        "null",
+        "-"
+      ],
+      "frames": 432,
+      "duration_seconds": 18.0,
+      "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 2109 kb/s, 24 fps, 24 tbr, 12288 tbn (default)",
+      "export_seconds": 23.47,
+      "bytes": 4753086,
+      "decoded_indices": [
+        0,
+        30,
+        68,
+        91,
+        148,
+        188,
+        246,
+        253,
+        371,
+        431
+      ],
+      "sha256": "e466eb87e526e001d314ddb11571eceda974ac2d3e9f5bae474cadf8bf6a3690"
+    }
+  }
+}

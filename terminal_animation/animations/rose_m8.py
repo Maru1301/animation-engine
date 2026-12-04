@@ -117,22 +117,58 @@ class _Accents:
 class RoseBouquetM8(Animation):
     """A staggered five-rose bloom evaluated at an absolute timestamp."""
 
-    def __init__(self, *, quality="medium", ramp=PETAL_RAMP, seed=517):
+    def __init__(self, *, quality="medium", ramp=PETAL_RAMP, seed=517,
+                 brightness="radiant", effects="magical"):
+        import numpy as np
+
         from ..graphics3d.deform import assemble_point_groups
         from ..graphics3d.points import PointLighting, PointRenderer
+        from .m8_vibrancy import LIGHTING, luminous_field, rose_palette, sweep
         from .rose_m8_geometry import bouquet_parts
         from .rose_hybrid_tea import HybridTeaWorkspace
+        from .rose_m8_petals import PETAL_LIP
+        from .sparkle_effects import BLUSH, PROFILES, Timing, sparkle_materials
 
         self.quality, self.seed = quality, seed
         stage, self._rigs, self._heads, petal = bouquet_parts(quality, seed)
         self._accents = _Accents(seed)
-        self._work, self._regions = assemble_point_groups((*stage, *self._accents.slots(petal)))
+        self._effects = effects
+        materials = rose_materials(ramp)
+        rose_palette(materials, brightness)
+        groups = (*stage, *self._accents.slots(petal))
+        if effects:
+            profile = PROFILES[effects]
+            head_count = min(len(self._rigs), profile.twinkles // 3 + 1)
+            self._sparkles = luminous_field("rose", effects, seed, head_count)
+            groups += (("luminous", self._sparkles.cloud(len(materials))),)
+            materials.extend(sparkle_materials())
+        self._work, self._regions = assemble_point_groups(groups)
         self._work.colors = self._work.colors.copy()
+        if effects:
+            anchors = []
+            for index, rig in enumerate(self._rigs[:head_count]):
+                lips = np.flatnonzero(rig.cloud.material_ids == PETAL_LIP)
+                xyz = rig.cloud.positions[lips]
+                best = np.argmax(xyz[:, 2] + .37 * xyz[:, 0] * (-1 if index % 2 else 1))
+                anchors.append(self._regions[index].start + lips[best])
+            self._anchors = np.asarray(anchors)
+            self._ribbon_glint = sweep(self._work, self._regions["ribbon"], Timing(5.02, 1.35, 6.18),
+                                       .76 * profile.gain, color=BLUSH)
+            self._title_glint = sweep(self._work, self._regions["title"], Timing(7.31, 1.54, 5.88),
+                                      .69 * profile.gain)
         self._petals = HybridTeaWorkspace(max(len(rig.cloud.positions) for rig in self._rigs))
-        self._renderer = PointRenderer(rose_materials(ramp), background=(7, 4, 9),
-            lighting=PointLighting(ambient=(.48, .46, .47), directional=(1, .98, .86),
-                                   to_light=(-.69, .65, .38)))
+        ambient, directional = LIGHTING["rose"][brightness]
+        self._renderer = PointRenderer(materials, background=(7, 4, 9),
+            lighting=PointLighting(ambient=ambient, directional=directional, to_light=(-.69, .65, .38)))
         self._camera, self._time = None, 0.0
+
+    def _update_luminous(self, seconds):
+        work, regions = self._work, self._regions
+        self._sparkles.write(work, regions["luminous"], seconds, self._camera, work.positions[self._anchors])
+        ribbon = regions["ribbon"]
+        work.colors[ribbon] = work.source.colors[ribbon]
+        self._ribbon_glint.apply(work, seconds)
+        self._title_glint.apply(work, seconds)
 
     def render_at(self, frame, seconds):
         import numpy as np
@@ -179,8 +215,11 @@ class RoseBouquetM8(Animation):
             work.colors[title] = work.source.colors[title] * show
         else:
             work.positions[title] = (0, 0, 30)
+            work.colors[title] = 0
 
         self._accents.update(work, regions, seconds)
+        if self._effects:
+            self._update_luminous(seconds)
         self._renderer.render(work, self._camera, frame, seconds=seconds)
 
     def draw(self, frame, elapsed):

@@ -1,0 +1,34 @@
+{
+  "fps": 24,
+  "windows": {
+    "christmas": [
+      [
+        147,
+        "Crown and foreground burst"
+      ],
+      [
+        207,
+        "Right burst"
+      ],
+      [
+        355,
+        "Rear occlusion"
+      ]
+    ],
+    "rose": [
+      [
+        88,
+        "Petal opening"
+      ],
+      [
+        146,
+        "Title entrance"
+      ],
+      [
+        249,
+        "Flank glints and drifting petals"
+      ]
+    ]
+  },
+  "consecutive_frames_per_window": 6
+}

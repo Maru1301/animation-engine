@@ -1,0 +1,75 @@
+{
+  "ffmpeg_version": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "fps": 24,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "font_size": 12,
+  "quality": "high",
+  "videos": {
+    "christmas": {
+      "export": [
+        "python",
+        "-m",
+        "terminal_animation",
+        "christmas-m8",
+        "--quality",
+        "high",
+        "--fps",
+        "24",
+        "--frames",
+        "600",
+        "--time",
+        "0",
+        "--width",
+        "1080",
+        "--height",
+        "1920",
+        "--font-size",
+        "12",
+        "--font",
+        "C:\\WINDOWS\\Fonts\\consolab.ttf",
+        "--export",
+        "captures\\m8.6\\christmas-portrait.mp4",
+        "--ffmpeg",
+        "<ffmpeg>"
+      ],
+      "decode": [
+        "ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-v",
+        "info",
+        "-xerror",
+        "-i",
+        "captures\\m8.6\\christmas-portrait.mp4",
+        "-map",
+        "0:v:0",
+        "-progress",
+        "pipe:1",
+        "-f",
+        "null",
+        "-"
+      ],
+      "frames": 600,
+      "duration_seconds": 25.0,
+      "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 2611 kb/s, 24 fps, 24 tbr, 12288 tbn (default)",
+      "export_seconds": 32.45,
+      "bytes": 8169835,
+      "decoded_indices": [
+        0,
+        18,
+        69,
+        124,
+        150,
+        211,
+        258,
+        359,
+        581,
+        599
+      ],
+      "sha256": "9dc11cdb8048fa0275edc1d165d9c73d56d5fa061755342431152c03147e9baf"
+    }
+  }
+}

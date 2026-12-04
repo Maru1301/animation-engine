@@ -377,17 +377,19 @@ ANSI output also matched the M6 reference at 80 by 28, 144 by 44, and
 
 ## M8 visual quality
 
-M8.5 integrates the selected Rich and Saturated palette into `christmas-m8`
-and `rose-bouquet-m8` and brings the Classic Hybrid Tea prototype into the
-five-flower bouquet. Final artistic approval is pending. The reports include
-before-and-after stills, decoded portrait exports, and performance evidence.
+M8.6 gives `christmas-m8` brighter emerald foliage and golden flares and
+`rose-bouquet-m8` deeper crimson, brighter pink lips, and pink and gold glitter.
+Both use the Radiant and Luminous color treatment with Magical effects.
+The five-flower Classic Hybrid Tea bouquet and Christmas geometry come from
+M8.5. Final artistic approval is pending.
 
 Start terminal playback at medium quality on a 144 × 44 grid with a 30 FPS
-target. For detailed 1080 × 1920 portrait exports, use `--quality high
---font-size 12` with Consolas and `--fps 24` for video. At smaller viewing
-sizes, 15 px keeps the individual glyphs easier to see. The CLI defaults still apply
-when no options are specified.
+target. For the 1080 × 1920 review exports, use `--quality high
+--font-size 12 --fps 24` with `--font "$env:WINDIR\Fonts\consolab.ttf"` on
+Windows. Graphical glow stays at its default of zero in the review exports.
 
+- [M8.6 color and visual effects review](docs/m8.6-color-and-effects.md)
+- [M8.6 Christmas portrait](captures/m8.6/christmas-portrait.mp4) and [M8.6 Rose portrait](captures/m8.6/rose-portrait.mp4)
 - [M8.5 production integration](docs/m8.5-integration.md)
 - [M8.5 color and geometry studies](docs/m8.5-artistic-direction.md)
 - [M8.4 final polish and verification](docs/m8.4-final-polish.md)

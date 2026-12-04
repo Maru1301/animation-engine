@@ -282,8 +282,11 @@ class ChristmasSceneM8(Animation):
     """An open-branched pine with a low orbital greeting and warm accents."""
 
     def __init__(self, *, quality="high", ramp=None, tree_speed=6.4, greeting_speed=20.0,
-                 tree_direction="left", greeting_direction="left", fps=30, adaptive=True, seed=2705):
+                 tree_direction="left", greeting_direction="left", fps=30, adaptive=True, seed=2705,
+                 brightness="radiant", effects="magical"):
         from ..graphics3d.points import PointLighting, PointRenderer
+        from .m8_vibrancy import LIGHTING, christmas_palette
+        from .sparkle_effects import sparkle_materials
 
         self.quality, self.seed = quality, seed
         self.tree_speed, self.tree_direction = tree_speed, tree_direction
@@ -291,9 +294,15 @@ class ChristmasSceneM8(Animation):
         self.adaptive, self._budget = adaptive, 1 / fps
         self._slow, self._time = 0, 0.0
         self._camera = None
-        self._renderer = PointRenderer(_materials(ramp), background=(3, 6, 9),
-            lighting=PointLighting(ambient=(.40, .48, .43), directional=(1, .98, .88),
-                                   to_light=(-.66, .64, .40)))
+        self._effects = effects
+        materials = _materials(ramp)
+        christmas_palette(materials, brightness)
+        self._effect_material = len(materials)
+        if effects:
+            materials.extend(sparkle_materials())
+        ambient, directional = LIGHTING["christmas"][brightness]
+        self._renderer = PointRenderer(materials, background=(3, 6, 9),
+            lighting=PointLighting(ambient=ambient, directional=directional, to_light=(-.66, .64, .40)))
         self._load()
 
     def _load(self):
@@ -301,13 +310,36 @@ class ChristmasSceneM8(Animation):
 
         from ..graphics3d.deform import assemble_point_groups
         from .christmas_m4_geometry import GARLAND
+        from .m8_vibrancy import luminous_field, sweep
+        from .sparkle_effects import PROFILES, Timing
 
         stage, bulbs = _stage(self.seed, self.quality)
         self._accents = _Accents(self.seed, bulbs)
-        self._work, self._regions = assemble_point_groups((*stage, *self._accents.slots()))
+        groups = (*stage, *self._accents.slots())
+        if self._effects:
+            profile = PROFILES[self._effects]
+            self._anchors = np.linspace(0, len(bulbs) - 1, min(len(bulbs), profile.twinkles // 2), dtype=int)
+            self._sparkles = luminous_field("christmas", self._effects, self.seed, len(self._anchors))
+            groups += (("luminous", self._sparkles.cloud(self._effect_material)),)
+        self._work, self._regions = assemble_point_groups(groups)
         self._work.colors = self._work.colors.copy()
         self._loaded_quality = self.quality
         self._garland = np.flatnonzero(self._work.material_ids == GARLAND)
+        if self._effects:
+            regions = self._regions
+            self._sweeps = tuple(
+                sweep(self._work, regions[index], Timing(5.48 + .074 * index, .79, 6.19),
+                      .62 * profile.gain, width=.40)
+                for index in range(len(letter_layout()))
+            )
+
+    def _update_luminous(self, seconds):
+        work, regions = self._work, self._regions
+        bulbs = work.positions[regions["bulb"]][self._anchors]
+        self._sparkles.write(work, regions["luminous"], seconds, self._camera, bulbs)
+        for glint in self._sweeps:
+            work.colors[glint.indices] = work.source.colors[glint.indices]
+            glint.apply(work, seconds)
 
     def render_at(self, target, seconds):
         from ..graphics3d.deform import Transform
@@ -339,6 +371,8 @@ class ChristmasSceneM8(Animation):
         work.colors[self._garland] = work.source.colors[self._garland] * (
             .74 + .21 * (.5 + .5 * math.sin(.84 * seconds)))
         self._accents.update(work, region, seconds, tree, values["atmosphere"], values["lamps"])
+        if self._effects:
+            self._update_luminous(seconds)
         self._renderer.render(work, self._camera, target, seconds=seconds)
 
     def draw(self, frame, elapsed):

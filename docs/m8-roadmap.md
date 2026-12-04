@@ -1,6 +1,6 @@
 # M8 implementation roadmap
 
-M8.0 produced the [visual audit](m8-visual-audit.md), [baseline manifest](../captures/m8-baseline/manifest.json), and [design guidelines](m8-visual-guidelines.md). M8.1 is approved and complete. M8.2 and M8.3 have engineering approval. M8.4 is preserved as the pre-integration reference. The [M8.5 production integration](m8.5-integration.md) is ready for review. Hands-on Windows Terminal checks and final artistic approval remain open. The M8.0 baseline production source is `ef580ca`.
+M8.0 produced the [visual audit](m8-visual-audit.md), [baseline manifest](../captures/m8-baseline/manifest.json), and [design guidelines](m8-visual-guidelines.md). M8.1 is approved and complete. M8.2 and M8.3 have engineering approval. M8.4 is preserved as the pre-integration reference and M8.5 as the production comparison reference. The [M8.6 color and effects review](m8.6-color-and-effects.md) contains both fully decoded portrait exports. Hands-on Windows Terminal checks and final artistic approval remain open. The M8.0 baseline production source is `ef580ca`.
 
 ## M8.1 — Controlled shared-renderer experiments
 
@@ -59,3 +59,7 @@ Christmas review points carried forward from M8.2:
 ## M8.5 — Artistic direction and production integration
 
 The reviewer selected Style A, Rich and Saturated, for both scenes and Prototype B, Classic Hybrid Tea, for the bouquet. The [artistic direction study](m8.5-artistic-direction.md) preserves the other treatments and flower forms. The [integration report](m8.5-integration.md) records the scene materials, cached flower deformation, visual comparisons, performance and both decoded portrait exports. Review the integrated animations and complete the live terminal checks before closing M8.
+
+## M8.6 — Color vibrancy, brightness, and visual effects
+
+The reviewer accepted the existing geometric detail and requested greater saturation, brightness, and more visible luminous effects. Both refined scenes now use Radiant and Luminous with Magical effects over the frozen M8.5 geometry. Deterministic star twinkles, glitter, bursts, short trails, and surface sweeps use the existing depth renderer. The [M8.6 report](m8.6-color-and-effects.md) records the comparisons and verification. Review both full animations and complete the remaining Windows Terminal checks before closing M8. Final artistic approval and the start of M9 remain pending.

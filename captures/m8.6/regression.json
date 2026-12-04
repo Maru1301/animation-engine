@@ -1,0 +1,113 @@
+{
+  "stills": [
+    {
+      "path": "ansi/christmas-m4-01.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/christmas-m4-02.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/christmas-m4-03.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/christmas-m4-04.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/christmas-m4-05.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/christmas-m4-06.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/christmas-m4-80x28.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/christmas-m4-240x80.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/rose-bouquet-01.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/rose-bouquet-02.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/rose-bouquet-03.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/rose-bouquet-04.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/rose-bouquet-05.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/rose-bouquet-06.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/rose-bouquet-80x28.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/rose-bouquet-240x80.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/torus-3d-01.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/torus-3d-02.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/torus-3d-03.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/torus-3d-80x28.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/torus-3d-240x80.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/m3-growth-01.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/m3-growth-02.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/m3-growth-03.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/m3-bloom-01.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/m3-bloom-02.ans",
+      "matches_manifest": true
+    },
+    {
+      "path": "ansi/m3-bloom-03.ans",
+      "matches_manifest": true
+    }
+  ],
+  "consecutive_motion_frames_matching_reference": 48
+}

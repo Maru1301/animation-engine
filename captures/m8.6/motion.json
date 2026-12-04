@@ -1,0 +1,22 @@
+{
+  "christmas": {
+    "fps": 24,
+    "frames": 72,
+    "duration_seconds": 3.0,
+    "first_second": 5.22,
+    "pixels": [
+      2160,
+      986
+    ]
+  },
+  "rose": {
+    "fps": 24,
+    "frames": 72,
+    "duration_seconds": 3.0,
+    "first_second": 2.84,
+    "pixels": [
+      2160,
+      986
+    ]
+  }
+}

@@ -412,7 +412,7 @@ def benchmark(key, reference):
     return report
 
 
-def verify_exports(output, ffmpeg, scene_filter):
+def verify_exports(output, ffmpeg, scene_filter, presentation=()):
     version = subprocess.check_output([ffmpeg, "-version"], text=True).splitlines()[0]
     report = {"ffmpeg_version": version, "fps": 24, "canvas": PORTRAIT, "font_size": 12, "quality": "high", "videos": {}}
     for key, (count, indices) in VIDEO_FRAMES.items():
@@ -420,7 +420,7 @@ def verify_exports(output, ffmpeg, scene_filter):
             continue
         video = output / f"{key}-portrait.mp4"
         command = ["-m", "terminal_animation", SCENES[key][0], "--quality", "high", "--fps", "24", "--frames", str(count),
-                   "--time", "0", "--width", "1080", "--height", "1920", "--font-size", "12", "--export", str(video),
+                   "--time", "0", "--width", "1080", "--height", "1920", "--font-size", "12", *presentation, "--export", str(video),
                    "--ffmpeg", ffmpeg]
         started = perf_counter_ns()
         subprocess.run([sys.executable, *command], check=True)
