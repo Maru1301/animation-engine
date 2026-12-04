@@ -1,0 +1,1062 @@
+{
+  "font": [
+    "Consolas",
+    "Regular"
+  ],
+  "cell_pixels": [
+    8,
+    16
+  ],
+  "grids": {
+    "80x28": {
+      "samples": {
+        "baseline": {
+          "0": {
+            "occupied": 945,
+            "reference_occupied": 953,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 8,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 6,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 0,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "1.75": {
+            "occupied": 520,
+            "reference_occupied": 523,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 3,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 2,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 0,
+            "center_blank": false,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "3.5": {
+            "occupied": 873,
+            "reference_occupied": 881,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 8,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 8,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 0,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          }
+        },
+        "A1 aspect": {
+          "0": {
+            "occupied": 947,
+            "reference_occupied": 953,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 7,
+            "outside_reference": 1,
+            "near_depth_jump_missed": 4,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 0,
+            "center_blank": true,
+            "total_samples": 18360,
+            "projected_samples": 18360
+          },
+          "1.75": {
+            "occupied": 518,
+            "reference_occupied": 523,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 5,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 3,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 0,
+            "center_blank": false,
+            "total_samples": 18360,
+            "projected_samples": 18360
+          },
+          "3.5": {
+            "occupied": 876,
+            "reference_occupied": 881,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 5,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 4,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 0,
+            "center_blank": true,
+            "total_samples": 18360,
+            "projected_samples": 18360
+          }
+        },
+        "A1 staggered": {
+          "0": {
+            "occupied": 945,
+            "reference_occupied": 953,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 8,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 6,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 0,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "1.75": {
+            "occupied": 520,
+            "reference_occupied": 523,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 3,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 2,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 0,
+            "center_blank": false,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "3.5": {
+            "occupied": 874,
+            "reference_occupied": 881,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 7,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 7,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 0,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          }
+        },
+        "A1 area-weighted": {
+          "0": {
+            "occupied": 944,
+            "reference_occupied": 953,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 9,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 7,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 0,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "1.75": {
+            "occupied": 518,
+            "reference_occupied": 523,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 5,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 4,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 0,
+            "center_blank": false,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "3.5": {
+            "occupied": 873,
+            "reference_occupied": 881,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 8,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 7,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 0,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          }
+        },
+        "A2 viewport": {
+          "0": {
+            "occupied": 945,
+            "reference_occupied": 953,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 8,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 6,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 0,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "1.75": {
+            "occupied": 520,
+            "reference_occupied": 523,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 3,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 2,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 0,
+            "center_blank": false,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "3.5": {
+            "occupied": 873,
+            "reference_occupied": 881,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 8,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 8,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 0,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          }
+        }
+      },
+      "motion": {
+        "baseline": {
+          "mean_four_neighbor_gaps": 0,
+          "median_occupancy_changes": 23.0,
+          "median_glyph_changes_both_visible": 80.5,
+          "median_glyph_changes_same_owner": 2.0
+        },
+        "A1 aspect": {
+          "mean_four_neighbor_gaps": 0,
+          "median_occupancy_changes": 22.5,
+          "median_glyph_changes_both_visible": 74.0,
+          "median_glyph_changes_same_owner": 2.0
+        },
+        "A1 staggered": {
+          "mean_four_neighbor_gaps": 0,
+          "median_occupancy_changes": 23.0,
+          "median_glyph_changes_both_visible": 79.0,
+          "median_glyph_changes_same_owner": 2.0
+        },
+        "A1 area-weighted": {
+          "mean_four_neighbor_gaps": 0,
+          "median_occupancy_changes": 23.5,
+          "median_glyph_changes_both_visible": 79.5,
+          "median_glyph_changes_same_owner": 1.0
+        },
+        "A2 viewport": {
+          "mean_four_neighbor_gaps": 0,
+          "median_occupancy_changes": 23.0,
+          "median_glyph_changes_both_visible": 80.5,
+          "median_glyph_changes_same_owner": 2.0
+        }
+      },
+      "timings": {
+        "baseline": {
+          "geometry_ms": [
+            0.038,
+            0.065
+          ],
+          "renderer_ms": [
+            3.234,
+            5.917
+          ],
+          "ansi_ms": [
+            1.343,
+            2.505
+          ],
+          "total_ms": [
+            4.667,
+            8.406
+          ]
+        },
+        "A1 aspect": {
+          "geometry_ms": [
+            0.041,
+            0.061
+          ],
+          "renderer_ms": [
+            3.747,
+            6.992
+          ],
+          "ansi_ms": [
+            1.333,
+            2.228
+          ],
+          "total_ms": [
+            5.246,
+            8.45
+          ]
+        },
+        "A1 staggered": {
+          "geometry_ms": [
+            0.034,
+            0.066
+          ],
+          "renderer_ms": [
+            3.419,
+            5.988
+          ],
+          "ansi_ms": [
+            1.334,
+            2.944
+          ],
+          "total_ms": [
+            4.731,
+            9.139
+          ]
+        },
+        "A1 area-weighted": {
+          "geometry_ms": [
+            0.037,
+            0.061
+          ],
+          "renderer_ms": [
+            3.381,
+            5.914
+          ],
+          "ansi_ms": [
+            1.397,
+            2.671
+          ],
+          "total_ms": [
+            5.114,
+            8.265
+          ]
+        },
+        "A2 viewport": {
+          "geometry_ms": [
+            0.033,
+            0.067
+          ],
+          "renderer_ms": [
+            3.925,
+            7.56
+          ],
+          "ansi_ms": [
+            1.34,
+            2.495
+          ],
+          "total_ms": [
+            5.429,
+            9.972
+          ]
+        }
+      }
+    },
+    "144x44": {
+      "samples": {
+        "baseline": {
+          "0": {
+            "occupied": 2250,
+            "reference_occupied": 2269,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 19,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 6,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 59,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "1.75": {
+            "occupied": 1227,
+            "reference_occupied": 1238,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 11,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 3,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 42,
+            "center_blank": false,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "3.5": {
+            "occupied": 2066,
+            "reference_occupied": 2077,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 11,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 3,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 115,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          }
+        },
+        "A1 aspect": {
+          "0": {
+            "occupied": 2258,
+            "reference_occupied": 2269,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 11,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 5,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 26,
+            "center_blank": true,
+            "total_samples": 18360,
+            "projected_samples": 18360
+          },
+          "1.75": {
+            "occupied": 1223,
+            "reference_occupied": 1238,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 15,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 6,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 23,
+            "center_blank": false,
+            "total_samples": 18360,
+            "projected_samples": 18360
+          },
+          "3.5": {
+            "occupied": 2059,
+            "reference_occupied": 2077,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 18,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 7,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 64,
+            "center_blank": true,
+            "total_samples": 18360,
+            "projected_samples": 18360
+          }
+        },
+        "A1 staggered": {
+          "0": {
+            "occupied": 2250,
+            "reference_occupied": 2269,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 19,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 6,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 59,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "1.75": {
+            "occupied": 1228,
+            "reference_occupied": 1238,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 10,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 3,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 45,
+            "center_blank": false,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "3.5": {
+            "occupied": 2063,
+            "reference_occupied": 2077,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 14,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 4,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 108,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          }
+        },
+        "A1 area-weighted": {
+          "0": {
+            "occupied": 2254,
+            "reference_occupied": 2269,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 15,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 7,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 51,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "1.75": {
+            "occupied": 1229,
+            "reference_occupied": 1238,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 9,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 2,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 19,
+            "center_blank": false,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "3.5": {
+            "occupied": 2066,
+            "reference_occupied": 2077,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 11,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 4,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 98,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          }
+        },
+        "A2 viewport": {
+          "0": {
+            "occupied": 2250,
+            "reference_occupied": 2269,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 19,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 6,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 59,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "1.75": {
+            "occupied": 1227,
+            "reference_occupied": 1238,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 11,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 3,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 42,
+            "center_blank": false,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "3.5": {
+            "occupied": 2066,
+            "reference_occupied": 2077,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 11,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 3,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 115,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          }
+        }
+      },
+      "motion": {
+        "baseline": {
+          "mean_four_neighbor_gaps": 0,
+          "median_occupancy_changes": 55.0,
+          "median_glyph_changes_both_visible": 272.5,
+          "median_glyph_changes_same_owner": 2.0
+        },
+        "A1 aspect": {
+          "mean_four_neighbor_gaps": 0,
+          "median_occupancy_changes": 54.0,
+          "median_glyph_changes_both_visible": 235.0,
+          "median_glyph_changes_same_owner": 2.0
+        },
+        "A1 staggered": {
+          "mean_four_neighbor_gaps": 0,
+          "median_occupancy_changes": 55.0,
+          "median_glyph_changes_both_visible": 270.5,
+          "median_glyph_changes_same_owner": 2.0
+        },
+        "A1 area-weighted": {
+          "mean_four_neighbor_gaps": 0,
+          "median_occupancy_changes": 55.0,
+          "median_glyph_changes_both_visible": 241.5,
+          "median_glyph_changes_same_owner": 2.0
+        },
+        "A2 viewport": {
+          "mean_four_neighbor_gaps": 0,
+          "median_occupancy_changes": 55.0,
+          "median_glyph_changes_both_visible": 272.5,
+          "median_glyph_changes_same_owner": 2.0
+        }
+      },
+      "timings": {
+        "baseline": {
+          "geometry_ms": [
+            0.034,
+            0.049
+          ],
+          "renderer_ms": [
+            4.117,
+            6.337
+          ],
+          "ansi_ms": [
+            2.861,
+            5.457
+          ],
+          "total_ms": [
+            7.329,
+            12.304
+          ]
+        },
+        "A1 aspect": {
+          "geometry_ms": [
+            0.038,
+            0.063
+          ],
+          "renderer_ms": [
+            4.513,
+            8.029
+          ],
+          "ansi_ms": [
+            2.938,
+            4.841
+          ],
+          "total_ms": [
+            7.529,
+            11.863
+          ]
+        },
+        "A1 staggered": {
+          "geometry_ms": [
+            0.033,
+            0.058
+          ],
+          "renderer_ms": [
+            4.177,
+            7.221
+          ],
+          "ansi_ms": [
+            2.94,
+            4.935
+          ],
+          "total_ms": [
+            7.208,
+            12.743
+          ]
+        },
+        "A1 area-weighted": {
+          "geometry_ms": [
+            0.033,
+            0.063
+          ],
+          "renderer_ms": [
+            4.412,
+            7.859
+          ],
+          "ansi_ms": [
+            3.032,
+            4.952
+          ],
+          "total_ms": [
+            7.726,
+            12.443
+          ]
+        },
+        "A2 viewport": {
+          "geometry_ms": [
+            0.04,
+            0.076
+          ],
+          "renderer_ms": [
+            4.242,
+            6.148
+          ],
+          "ansi_ms": [
+            2.994,
+            4.455
+          ],
+          "total_ms": [
+            7.561,
+            10.233
+          ]
+        }
+      }
+    },
+    "240x80": {
+      "samples": {
+        "baseline": {
+          "0": {
+            "occupied": 6842,
+            "reference_occupied": 7242,
+            "unowned_four_neighbor_gaps": 268,
+            "reference_interior_missed": 331,
+            "reference_boundary_missed": 69,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 2,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 1515,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "1.75": {
+            "occupied": 3885,
+            "reference_occupied": 3945,
+            "unowned_four_neighbor_gaps": 28,
+            "reference_interior_missed": 28,
+            "reference_boundary_missed": 32,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 9,
+            "deeper_than_reference_near_jump": 1,
+            "deeper_than_reference": 1608,
+            "center_blank": false,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "3.5": {
+            "occupied": 6362,
+            "reference_occupied": 6647,
+            "unowned_four_neighbor_gaps": 196,
+            "reference_interior_missed": 248,
+            "reference_boundary_missed": 37,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 4,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 1551,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          }
+        },
+        "A1 aspect": {
+          "0": {
+            "occupied": 6852,
+            "reference_occupied": 7242,
+            "unowned_four_neighbor_gaps": 292,
+            "reference_interior_missed": 344,
+            "reference_boundary_missed": 46,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 3,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 1454,
+            "center_blank": true,
+            "total_samples": 18360,
+            "projected_samples": 18360
+          },
+          "1.75": {
+            "occupied": 3888,
+            "reference_occupied": 3945,
+            "unowned_four_neighbor_gaps": 24,
+            "reference_interior_missed": 28,
+            "reference_boundary_missed": 30,
+            "outside_reference": 1,
+            "near_depth_jump_missed": 8,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 1599,
+            "center_blank": false,
+            "total_samples": 18360,
+            "projected_samples": 18360
+          },
+          "3.5": {
+            "occupied": 6366,
+            "reference_occupied": 6647,
+            "unowned_four_neighbor_gaps": 197,
+            "reference_interior_missed": 242,
+            "reference_boundary_missed": 39,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 4,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 1484,
+            "center_blank": true,
+            "total_samples": 18360,
+            "projected_samples": 18360
+          }
+        },
+        "A1 staggered": {
+          "0": {
+            "occupied": 6811,
+            "reference_occupied": 7242,
+            "unowned_four_neighbor_gaps": 293,
+            "reference_interior_missed": 365,
+            "reference_boundary_missed": 66,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 3,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 1467,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "1.75": {
+            "occupied": 3866,
+            "reference_occupied": 3945,
+            "unowned_four_neighbor_gaps": 54,
+            "reference_interior_missed": 54,
+            "reference_boundary_missed": 25,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 4,
+            "deeper_than_reference_near_jump": 2,
+            "deeper_than_reference": 1630,
+            "center_blank": false,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "3.5": {
+            "occupied": 6355,
+            "reference_occupied": 6647,
+            "unowned_four_neighbor_gaps": 172,
+            "reference_interior_missed": 251,
+            "reference_boundary_missed": 41,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 5,
+            "deeper_than_reference_near_jump": 1,
+            "deeper_than_reference": 1537,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          }
+        },
+        "A1 area-weighted": {
+          "0": {
+            "occupied": 6831,
+            "reference_occupied": 7242,
+            "unowned_four_neighbor_gaps": 278,
+            "reference_interior_missed": 351,
+            "reference_boundary_missed": 61,
+            "outside_reference": 1,
+            "near_depth_jump_missed": 3,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 1539,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "1.75": {
+            "occupied": 3887,
+            "reference_occupied": 3945,
+            "unowned_four_neighbor_gaps": 31,
+            "reference_interior_missed": 31,
+            "reference_boundary_missed": 27,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 4,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 1267,
+            "center_blank": false,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          },
+          "3.5": {
+            "occupied": 6288,
+            "reference_occupied": 6647,
+            "unowned_four_neighbor_gaps": 243,
+            "reference_interior_missed": 325,
+            "reference_boundary_missed": 35,
+            "outside_reference": 1,
+            "near_depth_jump_missed": 4,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 1417,
+            "center_blank": true,
+            "total_samples": 18432,
+            "projected_samples": 18432
+          }
+        },
+        "A2 viewport": {
+          "0": {
+            "occupied": 7191,
+            "reference_occupied": 7242,
+            "unowned_four_neighbor_gaps": 17,
+            "reference_interior_missed": 17,
+            "reference_boundary_missed": 35,
+            "outside_reference": 1,
+            "near_depth_jump_missed": 1,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 695,
+            "center_blank": true,
+            "total_samples": 32256,
+            "projected_samples": 32256
+          },
+          "1.75": {
+            "occupied": 3929,
+            "reference_occupied": 3945,
+            "unowned_four_neighbor_gaps": 0,
+            "reference_interior_missed": 0,
+            "reference_boundary_missed": 17,
+            "outside_reference": 1,
+            "near_depth_jump_missed": 5,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 752,
+            "center_blank": false,
+            "total_samples": 32256,
+            "projected_samples": 32256
+          },
+          "3.5": {
+            "occupied": 6611,
+            "reference_occupied": 6647,
+            "unowned_four_neighbor_gaps": 12,
+            "reference_interior_missed": 15,
+            "reference_boundary_missed": 21,
+            "outside_reference": 0,
+            "near_depth_jump_missed": 4,
+            "deeper_than_reference_near_jump": 0,
+            "deeper_than_reference": 860,
+            "center_blank": true,
+            "total_samples": 32256,
+            "projected_samples": 32256
+          }
+        }
+      },
+      "motion": {
+        "baseline": {
+          "mean_four_neighbor_gaps": 73.26,
+          "median_occupancy_changes": 329.0,
+          "median_glyph_changes_both_visible": 1537.0,
+          "median_glyph_changes_same_owner": 3.0
+        },
+        "A1 aspect": {
+          "mean_four_neighbor_gaps": 60.58,
+          "median_occupancy_changes": 292.0,
+          "median_glyph_changes_both_visible": 1410.0,
+          "median_glyph_changes_same_owner": 2.0
+        },
+        "A1 staggered": {
+          "mean_four_neighbor_gaps": 82.32,
+          "median_occupancy_changes": 365.0,
+          "median_glyph_changes_both_visible": 1543.5,
+          "median_glyph_changes_same_owner": 2.0
+        },
+        "A1 area-weighted": {
+          "mean_four_neighbor_gaps": 76.71,
+          "median_occupancy_changes": 349.0,
+          "median_glyph_changes_both_visible": 1626.0,
+          "median_glyph_changes_same_owner": 3.0
+        },
+        "A2 viewport": {
+          "mean_four_neighbor_gaps": 1.26,
+          "median_occupancy_changes": 175.0,
+          "median_glyph_changes_both_visible": 1032.0,
+          "median_glyph_changes_same_owner": 2.0
+        }
+      },
+      "timings": {
+        "baseline": {
+          "geometry_ms": [
+            0.059,
+            0.091
+          ],
+          "renderer_ms": [
+            18.929,
+            36.477
+          ],
+          "ansi_ms": [
+            15.92,
+            40.818
+          ],
+          "total_ms": [
+            35.864,
+            132.637
+          ]
+        },
+        "A1 aspect": {
+          "geometry_ms": [
+            0.06,
+            0.219
+          ],
+          "renderer_ms": [
+            18.523,
+            45.001
+          ],
+          "ansi_ms": [
+            16.559,
+            36.577
+          ],
+          "total_ms": [
+            36.753,
+            74.937
+          ]
+        },
+        "A1 staggered": {
+          "geometry_ms": [
+            0.058,
+            0.089
+          ],
+          "renderer_ms": [
+            18.974,
+            38.031
+          ],
+          "ansi_ms": [
+            16.616,
+            58.653
+          ],
+          "total_ms": [
+            35.147,
+            132.994
+          ]
+        },
+        "A1 area-weighted": {
+          "geometry_ms": [
+            0.06,
+            0.113
+          ],
+          "renderer_ms": [
+            18.482,
+            53.134
+          ],
+          "ansi_ms": [
+            17.542,
+            31.06
+          ],
+          "total_ms": [
+            37.534,
+            78.665
+          ]
+        },
+        "A2 viewport": {
+          "geometry_ms": [
+            0.058,
+            0.089
+          ],
+          "renderer_ms": [
+            27.374,
+            82.311
+          ],
+          "ansi_ms": [
+            18.27,
+            54.917
+          ],
+          "total_ms": [
+            45.919,
+            147.144
+          ]
+        }
+      }
+    }
+  },
+  "unchanged_baseline_frames": {
+    "christmas-m4": 8,
+    "rose-bouquet": 8,
+    "m3-growth": 3,
+    "m3-bloom": 3
+  }
+}

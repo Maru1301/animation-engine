@@ -1,8 +1,10 @@
 # M8 implementation roadmap
 
-M8.0 produces the [visual audit](m8-visual-audit.md), [baseline manifest](../captures/m8-baseline/manifest.json), and [design guidelines](m8-visual-guidelines.md). M8.1–M8.4 are proposed work pending review. The baseline production source is `ef580ca`.
+M8.0 produces the [visual audit](m8-visual-audit.md), [baseline manifest](../captures/m8-baseline/manifest.json), and [design guidelines](m8-visual-guidelines.md). M8.1-A is ready for review with an experimental viewport-sampling candidate. M8.1-B through M8.4 are pending. The baseline production source is `ef580ca`.
 
 ## M8.1 — Controlled shared-renderer experiments
+
+The [M8.1-A coverage experiment](m8.1-a-coverage-experiment.md) rejected same-budget redistribution and reduced the confirmed gaps by 94–100% with viewport-aware sampling. The prototype stays isolated because median frame time increased by 28% at 240 × 80. Review this tradeoff before adoption. M8.1-B (glyph calibration) and M8.1-C (highlight response) remain separate experiments.
 
 | Priority and observed problem | Likely cause and scope | Proposed experiment | Expected visual result and performance risk | Verification |
 | --- | --- | --- | --- | --- |
