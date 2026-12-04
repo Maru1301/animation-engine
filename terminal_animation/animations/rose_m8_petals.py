@@ -15,11 +15,11 @@ DENSITY = {"low": (12, 8), "medium": (16, 10), "high": (22, 14), "ultra": (30, 1
 LAYERS = ((6, .98, .47, .23, .00), (5, .76, .40, .36, .21),
           (4, .53, .31, .53, .43), (3, .33, .22, .68, .67))
 PETAL_PALETTES = {
-    "velvet": ((.13, .005, .026), (.63, .085, .128)),
-    "scarlet": ((.20, .007, .018), (.76, .128, .158)),
-    "carmine": ((.18, .009, .036), (.67, .106, .178)),
-    "rose": ((.23, .018, .046), (.80, .183, .229)),
-    "coral": ((.27, .023, .039), (.82, .213, .205)),
+    "velvet": ((.17, .010, .035), (.76, .137, .236)),
+    "scarlet": ((.27, .017, .020), (.91, .146, .107)),
+    "carmine": ((.23, .014, .049), (.82, .128, .230)),
+    "rose": ((.29, .036, .071), (.91, .251, .318)),
+    "coral": ((.30, .036, .035), (.92, .295, .206)),
 }
 
 
@@ -32,7 +32,7 @@ def _petal(u, v, angle, reach, width, height, wave, roll, opened):
     wrinkle = (sin(angle * 2.1) * v + .44 * np.cos(7.2 * v + angle)) * rim
     if opened:
         radius = .065 + reach * (.97 * u - roll * rim + .075 * v * v * u)
-        y = height * u + .40 * reach * u * (1-u) + reach * (.24 * v*v*u - .19 * rim + .19 * (u**3 - u**9))
+        y = height * u + .40 * reach * u * (1-u) + reach * (.28 * v*v*u - .23 * rim + .19 * (u**3 - u**9))
     else:
         radius = .040 + reach * (.37 * np.sin(2.42 * u) + .105 * u - .067 * rim)
         y = (.50 + .41 * reach) * u + reach * (.14 * v*v*u - .085 * rim)
@@ -78,9 +78,11 @@ def rose_rig(quality, palette, seed):
         phase = rng.uniform(0, tau)
         for i in range(count):
             angle = phase + i * tau / count + rng.uniform(-.17, .17)
-            params = (angle, reach * rng.uniform(.87, 1.12), width * rng.uniform(.84, 1.08),
-                      height * rng.uniform(.90, 1.15), rng.uniform(-.95, .95),
-                      rng.uniform(.055, .135) + .023 * (3-layer))
+            center = layer == len(LAYERS) - 1
+            params = (angle, reach * rng.uniform(.87, 1.12) * (.83 if center else 1),
+                      width * rng.uniform(.84, 1.08) * (1.16 if center else 1),
+                      height * rng.uniform(.90, 1.15) * ((.83 + .10 * i) if center else 1),
+                      rng.uniform(-.95, .95), rng.uniform(.070, .159) + .027 * (3-layer))
             for is_open, packet in ((False, closed), (True, opened)):
                 def surface(along, lateral):
                     return _petal(along, lateral, *params, is_open)
@@ -89,11 +91,13 @@ def rose_rig(quality, palette, seed):
                 dv = (surface(u, v + .001) - surface(u, v - .001)) / .002
                 positions[back, 1] -= .026
                 packet.append(np.stack((positions, du, dv), axis=1))
-            lip = .72 * np.exp(-((u - .928) / .105) ** 2) + .13 * np.abs(v) ** 6 * u
-            wash = (.16 + .43 * u + lip) * (1 - .077 * layer)
-            shade = (.76 + .24 * np.sin(2.4 * u + .7)) * (1 - .14 * v * v)
+            crest = .94 - .055 * v * v + .018 * np.sin(4 * v + angle)
+            lip = .58 * np.exp(-((u - crest) / .093) ** 2)
+            fold = np.exp(-((u - (.67 + .09 * v)) / .164) ** 2)
+            wash = (.13 + .43 * u + lip) * (1 - .046 * layer)
+            shade = (1 - .39 * fold) * (1 - .18 * v * v) * (.88 + .10 * cos(angle + .8 * layer))
             color = (dark + (light - dark) * np.minimum(wash, 1)[:, None]) * shade[:, None]
-            color[back] *= .56
+            color[back] *= .40
             hues.append(color)
             # Only the outside fragments of some lips use the smaller authored palette.
             materials.append(np.where((u > .87) & ~back, PETAL_LIP, PETAL))

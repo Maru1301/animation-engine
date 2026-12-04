@@ -9,7 +9,7 @@ from .animations import ANIMATIONS, NUMPY_ANIMATIONS, ChristmasSceneV2
 from .colors import detect_color_mode
 from .engine import AnimationEngine
 from .framebuffer import Framebuffer
-from .graphics3d.ascii import QUALITY, RAMP, np, validate_ramp, write_ascii_capture
+from .graphics3d.ascii import QUALITY, np, validate_ramp, write_ascii_capture
 from .graphics3d.frame import write_png
 from .renderer import TerminalRenderer
 
@@ -44,7 +44,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--columns", type=int, default=144, help="capture width in terminal cells")
     parser.add_argument("--rows", type=int, default=44, help="capture height in terminal cells")
     parser.add_argument("--quality", choices=QUALITY, help="geometry sampling quality (Christmas: high, rose-bouquet: medium)")
-    parser.add_argument("--ramp", default=RAMP, help="ASCII Christmas and rose-bouquet density ramp ordered from light to heavy")
+    parser.add_argument("--ramp", help="override the scene's ASCII density ramp, ordered from light to heavy")
     parser.add_argument("--tree-speed", type=float, default=6.4, metavar="DEG_PER_SEC")
     parser.add_argument("--greeting-speed", type=float, default=20.0, metavar="DEG_PER_SEC")
     parser.add_argument("--tree-direction", choices=("left", "right"), default="left")
@@ -67,12 +67,14 @@ def main(argv: list[str] | None = None) -> int:
 
     ascii_options = {}
     if name in _ASCII_CHRISTMAS or name in _ROSE_BOUQUETS:
-        try:
-            validate_ramp(args.ramp)
-        except ValueError as error:
-            parser.error(str(error))
         quality = args.quality or ("medium" if name in _ROSE_BOUQUETS else "high")
-        ascii_options = dict(quality=quality, ramp=args.ramp)
+        ascii_options = dict(quality=quality)
+        if args.ramp is not None:
+            try:
+                validate_ramp(args.ramp)
+            except ValueError as error:
+                parser.error(str(error))
+            ascii_options["ramp"] = args.ramp
     if name in _ASCII_CHRISTMAS:
         for flag, speed in (("--tree-speed", args.tree_speed), ("--greeting-speed", args.greeting_speed)):
             if not math.isfinite(speed) or not 0 <= speed <= 120:

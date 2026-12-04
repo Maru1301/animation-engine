@@ -5,12 +5,12 @@ from dataclasses import replace
 from functools import lru_cache
 
 from ..animation import Animation
-from ..graphics3d.ascii import RAMP
 from ..graphics3d.math3d import Camera3D, Mat3, Vec3
 from ..timeline import Keyframe, Timeline, Track, clip, smoothstep
 
 TITLE_START = 5.72
 HERO_TIME = 7.65
+PETAL_RAMP = " .,:;irvxuzX2S3hM#@"
 
 
 @lru_cache(maxsize=1)
@@ -26,8 +26,8 @@ def framing(columns, rows):
     """Use a closer portrait framing and retain breathing room around the title."""
     aspect = columns / rows
     landscape = min(1.0, max(0.0, (aspect - 1.13) / 1.52))
-    camera = Camera3D(Vec3(0, 5.48 + .66 * landscape, 12.12 + .48 * landscape),
-                      Vec3(0, 2.63 - .035 * landscape, .17), columns, rows,
+    camera = Camera3D(Vec3(0, 5.53 + .61 * landscape, 12.12 + .48 * landscape),
+                      Vec3(0, 2.65 - .055 * landscape, .17), columns, rows,
                       fov=19.4 + 10.7 * landscape, pixel_aspect=2)
     return camera, .86 + .14 * landscape
 
@@ -39,13 +39,13 @@ def rose_materials(ramp):
 
     materials = _materials(ramp)
     response = {
-        PETAL: dict(ambient=.80, diffuse=1.18, specular=.15, shininess=24, emission=(.018, .004, .007)),
+        PETAL: dict(ambient=.75, diffuse=1.23, specular=.12, shininess=26, emission=(.017, .004, .007)),
         LEAF: dict(ambient=.82, diffuse=1.10, specular=.09, shininess=26),
         STEM: dict(ambient=.86, diffuse=.91),
         PAPER: dict(ambient=1.08, diffuse=.98, specular=.032),
-        RIBBON: dict(ambient=.93, diffuse=1.06, specular=.47, shininess=21, emission=(.038, .006, .015)),
-        GOLD: dict(ambient=.85, diffuse=.91, specular=.12, shininess=30, emission=(.016, .008, .004)),
-        EDGE: dict(ambient=.83, diffuse=.99, tint=(.93, .76, .62), specular=.45, shininess=24,
+        RIBBON: dict(ambient=.82, diffuse=1.15, specular=.52, shininess=20, emission=(.030, .005, .013)),
+        GOLD: dict(ambient=.85, diffuse=.91, specular=.10, shininess=30, emission=(.021, .010, .004)),
+        EDGE: dict(ambient=.86, diffuse=1.03, tint=(.96, .84, .68), specular=.45, shininess=24,
                    emission=(.025, .010, .004)),
         FALLEN: dict(ambient=1.24, diffuse=.64, specular=.08),
         SPARK: dict(ambient=.94),
@@ -53,10 +53,10 @@ def rose_materials(ramp):
     for index, values in response.items():
         materials[index] = replace(materials[index], **values)
     materials.extend((
-        PointMaterial(" .,:;-+x#", ambient=.91, diffuse=1.21, specular=.20, shininess=25,
-                      emission=(.036, .012, .015)),
+        PointMaterial(" .,:;oxuX#", ambient=.98, diffuse=1.23, specular=.23, shininess=25,
+                      emission=(.058, .023, .028)),
         PointMaterial(" .,:;+x", directions="-\\|/", ambient=.88, diffuse=1.03, specular=.06),
-        PointMaterial(" .,:;-=o", tint=(.69, .58, .48), ambient=.76, diffuse=.91, specular=.13),
+        PointMaterial(" .,:;-=o", tint=(.58, .49, .38), ambient=.79, diffuse=.91, specular=.13),
     ))
     return materials
 
@@ -117,7 +117,7 @@ class _Accents:
 class RoseBouquetM8(Animation):
     """A staggered five-rose bloom evaluated at an absolute timestamp."""
 
-    def __init__(self, *, quality="medium", ramp=RAMP, seed=517):
+    def __init__(self, *, quality="medium", ramp=PETAL_RAMP, seed=517):
         from ..graphics3d.deform import assemble_point_groups
         from ..graphics3d.points import PointLighting, PointRenderer
         from .rose_m8_geometry import bouquet_parts
@@ -131,7 +131,7 @@ class RoseBouquetM8(Animation):
         self._petals = PetalWorkspace(max(len(rig.delay) for rig in self._rigs))
         self._renderer = PointRenderer(rose_materials(ramp), background=(7, 4, 9),
             lighting=PointLighting(ambient=(.37, .32, .35), directional=(1, .89, .82),
-                                   to_light=(-.59, .72, .49)))
+                                   to_light=(-.57, .61, .57)))
         self._camera, self._time = None, 0.0
 
     def render_at(self, frame, seconds):
@@ -143,7 +143,9 @@ class RoseBouquetM8(Animation):
             self._camera, self._fit = framing(*size)
 
         sway = math.sin(.48 * seconds)
-        bouquet = Transform.from_pose(rotation=Mat3.yaw_pitch(.078 * sway, .023 * sway), pivot=(0, .64, 0))
+        portrait = (1 - self._fit) / .14
+        bouquet = Transform.from_pose(rotation=Mat3.yaw_pitch(.078 * sway, .023 * sway),
+                                     scale=(1 - .055 * portrait, 1 + .11 * portrait, 1), pivot=(0, 2.15, 0))
         work, regions = self._work, self._regions
         work.evaluate(seconds, transform=bouquet, region=regions["greenery"])
         for i, (rig, (origin, size, lean, heading, start)) in enumerate(zip(self._rigs, self._heads)):
@@ -166,8 +168,9 @@ class RoseBouquetM8(Animation):
         title = regions["title"]
         show = values["title"]
         if show:
-            pose = Transform.from_pose(translation=(0, .66 - .14 * (1-show) + .025 * math.sin(1.17 * seconds), 1.27),
-                rotation=Mat3.yaw_pitch(.064 * math.sin(.72 * seconds), -.11),
+            elevation = .66 - .30 * portrait - .14 * (1 - show) + .025 * math.sin(1.17 * seconds)
+            pose = Transform.from_pose(translation=(0, elevation, 1.27),
+                rotation=Mat3.yaw_pitch(-.065 + .058 * math.sin(.72 * seconds), -.16 - .08 * portrait),
                 scale=self._fit * (.77 + .23 * show))
             work.evaluate(seconds, transform=pose, region=title)
             work.colors[title] = work.source.colors[title] * show

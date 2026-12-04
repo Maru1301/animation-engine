@@ -14,6 +14,7 @@ from terminal_animation.animations.rose_geometry import EDGE, GOLD, GREETING
 from terminal_animation.animations.rose_m8 import HERO_TIME, TITLE_START, RoseBouquetM8
 from terminal_animation.animations.rose_m8_petals import TYPE_SIDE, PetalWorkspace, rose_rig
 from terminal_animation.framebuffer import Framebuffer
+from terminal_animation.graphics3d.ascii import RAMP
 from terminal_animation.graphics3d.deform import PointWorkspace, Transform
 from terminal_animation.renderer import encode_frame
 
@@ -78,10 +79,29 @@ class RoseM8Tests(unittest.TestCase):
         scene.render_at(frame, HERO_TIME)
         self.assertEqual(original, encode_frame(frame, "truecolor"))
 
+    def test_portrait_title_has_visible_sides_and_canvas_margin(self):
+        scene = RoseBouquetM8(quality="medium")
+        title = scene._regions["title"]
+        frame = Framebuffer(154, 137)
+        for seconds in (6.12, HERO_TIME, 17.95):
+            with self.subTest(seconds=seconds):
+                scene.render_at(frame, seconds)
+                x, y, _ = scene._camera.project_points(scene._work.positions[title]).T
+                self.assertGreater(x.min(), 1)
+                self.assertLess(x.max(), frame.width - 1)
+                self.assertGreater(y.min(), 1)
+                self.assertLess(y.max(), frame.height - 1)
+                renderer = scene._renderer
+                owners = renderer._owners[np.isfinite(renderer._depth)]
+                self.assertGreater(np.count_nonzero(scene._work.material_ids[owners] == TYPE_SIDE), 10)
+
     def test_cli_saves_truecolor_capture(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "rose.ans"
-            self.assertEqual(main(["--animation", "rose-bouquet-m8", "--quality", "low",
-                                   "--capture", str(output), "--columns", "80", "--rows", "28",
-                                   "--time", "7.65"]), 0)
+            override = Path(directory) / "override.ans"
+            options = ["--animation", "rose-bouquet-m8", "--quality", "low",
+                       "--columns", "80", "--rows", "28", "--time", "7.65"]
+            self.assertEqual(main([*options, "--capture", str(output)]), 0)
             self.assertIn(b"\x1b[38;2;", output.read_bytes())
+            self.assertEqual(main([*options, "--capture", str(override), "--ramp", RAMP]), 0)
+            self.assertNotEqual(output.read_bytes(), override.read_bytes())

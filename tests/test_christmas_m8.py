@@ -13,7 +13,7 @@ from terminal_animation.__main__ import main
 from terminal_animation.animations.christmas_ascii_text import rotation_angle
 from terminal_animation.animations.christmas_m4_geometry import BEVEL, FACE, SIDE
 from terminal_animation.animations.christmas_m8 import (
-    HERO_TIME, ChristmasSceneM8, framing, letter_layout, letter_pose, reading_offsets,
+    HERO_TIME, LETTER_SCALE, ChristmasSceneM8, framing, letter_layout, letter_pose, reading_offsets,
 )
 from terminal_animation.animations.christmas_m8_geometry import canopy_geometry
 from terminal_animation.animations.christmas_text import GREETING
@@ -79,6 +79,37 @@ class ChristmasM8Tests(unittest.TestCase):
         clipped = visible(tree_and_text)
         self.assertGreater(isolated, 20)
         self.assertLess(clipped, isolated * .65)
+
+    def test_apostrophe_owns_separate_cells_at_small_grid(self):
+        scene = ChristmasSceneM8(quality="medium", adaptive=False)
+        frame = Framebuffer(80, 28)
+        scene.render_at(frame, HERO_TIME)
+        letters = GREETING.replace(" ", "")
+        index = letters.index("'")
+        owners = scene._renderer._owners.reshape(frame.height, frame.width)
+
+        def columns(letter):
+            region = scene._regions[letter]
+            return np.nonzero((owners >= region.start) & (owners < region.stop))[1]
+
+        apostrophe = columns(index)
+        self.assertGreaterEqual(len(apostrophe), 2)
+        self.assertLess(columns(index - 1).max(), apostrophe.min())
+        self.assertLess(apostrophe.max(), columns(index + 1).min())
+
+    def test_portrait_keeps_the_full_greeting_orbit_inside_the_side_edges(self):
+        scene = ChristmasSceneM8(quality="low", adaptive=False)
+        frame = Framebuffer(154, 137)
+        scene.render_at(frame, HERO_TIME)
+        camera, fit = scene._camera, scene._fit
+        for offset, (_, mesh) in zip(reading_offsets(camera, fit), letter_layout()):
+            vertices = np.array([(v.x, v.y, v.z) for v in mesh.vertices]) * LETTER_SCALE
+            for seconds in np.linspace(0, 18, 73):
+                orbit = rotation_angle(seconds, 20, "left")
+                pose = letter_pose(offset, orbit, fit, 1)
+                x = camera.project_points(vertices @ pose.basis.T + pose.offset)[:, 0]
+                self.assertGreater(x.min(), 1)
+                self.assertLess(x.max(), frame.width - 1)
 
     def test_seek_resize_and_cli_capture(self):
         scene = ChristmasSceneM8(quality="low", adaptive=False)

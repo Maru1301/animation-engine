@@ -14,9 +14,10 @@ from .christmas_text import GREETING
 
 
 ORBIT_RADIUS = 4.13
-LETTER_SCALE = (.67, 1.08, .89)
+LETTER_SCALE = (.70, 1.06, .89)
 HERO_TIME = 6.30
 GROWTH_END = 4.80
+PINE_RAMP = " .,:;ivrxzX2S3hM#@"
 
 
 @lru_cache(maxsize=1)
@@ -51,7 +52,13 @@ def letter_layout():
         width, strokes = _design(char)
         builder = MeshBuilder()
         for stroke in strokes:
-            _stroke(builder, stroke, width, .081 if char != "'" else .067)
+            if char == "'":
+                stroke_width = .094
+            elif char in "ea":
+                stroke_width = .074
+            else:
+                stroke_width = .081
+            _stroke(builder, stroke, width, stroke_width)
         shapes[char] = builder.build()
     return tuple((char, shapes[char]) for char in GREETING if char != " ")
 
@@ -61,9 +68,12 @@ def _letter_axes(offset, orbit, fit, growth):
     front = max(0.0, math.cos(angle))
     # The lower near arc clears the crown. The far arc passes through the
     # central boughs' view, with occlusion resolved in the same depth pass.
-    y = 1.29 + .14 * (1 - front) + .035 * math.sin(angle)
+    y = 1.24 + .21 * (1 - front) + .035 * math.sin(angle)
     yaw = angle - .93 * math.sin(angle) * front
     position = orbit_point(angle, y - .16 * (1 - growth), ORBIT_RADIUS)
+    # Narrow the portrait orbit laterally so side passes stay inside the frame.
+    # Keep foreground distance and rear canopy occlusion through the full turn.
+    position = Vec3(position.x * (.25 + .75 * fit), position.y, position.z)
     return position, Mat3.yaw_pitch(yaw, -.13 * front)
 
 
@@ -121,17 +131,17 @@ def _materials(ramp):
     from . import christmas_m4_geometry as ids
     from .christmas_m4 import _materials as authored_palettes
 
-    materials = authored_palettes(ramp)
+    materials = authored_palettes(RAMP if ramp is None else ramp)
     responses = {
-        ids.PINE: dict(ambient=.80, diffuse=1.16, specular=.022),
-        ids.NEEDLE: dict(ambient=.86, diffuse=1.07, specular=.014),
+        ids.PINE: dict(ambient=.78, diffuse=1.26, specular=.021),
+        ids.NEEDLE: dict(ambient=.91, diffuse=1.14, specular=.014),
         ids.BAUBLE: dict(ambient=.84, diffuse=.93, specular=.48, shininess=24),
-        ids.GARLAND: dict(ambient=.91, diffuse=.72, specular=.10),
-        ids.STAR: dict(ambient=.96, diffuse=.78, specular=.31, shininess=24, emission=(.31, .152, .02)),
+        ids.GARLAND: dict(ambient=.83, diffuse=.63, specular=.06),
+        ids.STAR: dict(ambient=.96, diffuse=.78, specular=.25, shininess=24, emission=(.24, .133, .023)),
         ids.PAPER: dict(ambient=1.13, diffuse=.85, specular=.035),
         ids.RIBBON: dict(ambient=.82, diffuse=.91, specular=.41, shininess=23),
-        ids.FACE: dict(ambient=.84, diffuse=.95, specular=.17, emission=(.116, .069, .014)),
-        ids.BEVEL: dict(ambient=.80, diffuse=1.04, specular=.54, shininess=27, emission=(.07, .036, .008)),
+        ids.FACE: dict(ambient=.76, diffuse=.79, specular=.11, emission=(.075, .053, .019)),
+        ids.BEVEL: dict(ambient=.78, diffuse=.92, specular=.42, shininess=27, emission=(.06, .036, .010)),
         ids.SIDE: dict(ambient=.78, diffuse=.84, tint=(.73, .58, .45)),
         ids.GROUND: dict(ambient=.56, diffuse=.37),
         ids.SNOW: dict(ambient=1.52),
@@ -140,6 +150,8 @@ def _materials(ramp):
     }
     for index, params in responses.items():
         materials[index] = replace(materials[index], **params)
+    if ramp is None:
+        materials[ids.PINE] = replace(materials[ids.PINE], glyphs=PINE_RAMP)
     return materials
 
 
@@ -263,7 +275,7 @@ class _Accents:
 class ChristmasSceneM8(Animation):
     """An open-branched pine with a low orbital greeting and warm accents."""
 
-    def __init__(self, *, quality="high", ramp=RAMP, tree_speed=6.4, greeting_speed=20.0,
+    def __init__(self, *, quality="high", ramp=None, tree_speed=6.4, greeting_speed=20.0,
                  tree_direction="left", greeting_direction="left", fps=30, adaptive=True, seed=2705):
         from ..graphics3d.points import PointLighting, PointRenderer
 
@@ -275,7 +287,7 @@ class ChristmasSceneM8(Animation):
         self._camera = None
         self._renderer = PointRenderer(_materials(ramp), background=(3, 6, 9),
             lighting=PointLighting(ambient=(.37, .40, .42), directional=(1, .94, .81),
-                                   to_light=(-.55, .72, .42)))
+                                   to_light=(-.68, .65, .41)))
         self._load()
 
     def _load(self):

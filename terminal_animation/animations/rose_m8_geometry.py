@@ -15,11 +15,11 @@ from .rose_m8_petals import DENSITY, LEAF_RIB, TYPE_SIDE, rose_rig
 # The highest rose and left rose frame a shallow diagonal. The two shorter
 # heads sit in front and the right shoulder avoids crowding their petals.
 FLOWERS = (
-    ((-1.66, 3.72, -.21), .90, .72, "velvet", 1.44),
-    ((-.36, 4.56, -.62), .94, .63, "scarlet", 1.82),
-    ((1.27, 4.17, -.52), .88, .76, "coral", 1.70),
-    ((-.82, 3.31, .80), .89, .91, "rose", 2.04),
-    ((.90, 3.29, .88), .90, .88, "carmine", 2.27),
+    ((-1.69, 3.73, -.28), .83, .70, "velvet", 1.44),
+    ((-.34, 4.69, -.63), .92, .87, "scarlet", 1.82),
+    ((1.29, 4.23, -.52), .88, .65, "coral", 1.70),
+    ((-.83, 3.31, .83), .91, .98, "rose", 2.04),
+    ((.91, 3.25, .94), .85, .83, "carmine", 2.27),
 )
 LEAVES = (
     ((-.60, 2.42, .08), (-2.46, 2.96, .25), .35),
@@ -33,8 +33,9 @@ LEAVES = (
 )
 
 
-def recolor(cloud, *, colors=None, reveal=None, material_ids=None):
-    return PointCloud(cloud.positions, cloud.normals, cloud.colors if colors is None else colors,
+def recolor(cloud, *, colors=None, reveal=None, material_ids=None, offset=None):
+    positions = cloud.positions if offset is None else cloud.positions + offset
+    return PointCloud(positions, cloud.normals, cloud.colors if colors is None else colors,
                       cloud.material_ids if material_ids is None else material_ids,
                       reveal_times=cloud.reveal_times if reveal is None else reveal, attributes=cloud.attributes)
 
@@ -50,7 +51,7 @@ def _title(spacing):
         paths.extend(np.asarray(stroke) + (cursor, 0) for stroke in strokes)
         cursor += width + .18
     center = (cursor - .18) / 2
-    title = extrude_strokes((path - (center, .46) for path in paths), width=.104, depth=.185,
+    title = extrude_strokes((path - (center, .46) for path in paths), width=.112, depth=.24,
                             spacing=spacing, color=(.76, .48, .235), material_id=GOLD,
                             side_material_id=EDGE)
     # Within the existing extrusion, vertical front-edge facets and deep
@@ -100,15 +101,21 @@ def bouquet_parts(quality, seed):
     wing_rows = samples[1] + 2
     bow = []
     for index, piece in enumerate(_ribbon((wide, wing_rows))):
-        colors = piece.colors * (.83, .89, 1.08)
+        colors = piece.colors * (.63, .70, .86)
+        offset = None
         if index in (1, 3):
             u, v = np.meshgrid(np.linspace(0, 2*np.pi, wide, endpoint=False),
                                np.linspace(-1, 1, wing_rows), indexing="ij")
-            rim = np.abs(v.ravel()) ** 5
-            sheen = .69 + .27 * np.maximum(np.sin(u.ravel() + index * .18), 0)
-            colors = colors * (sheen + .26 * rim)[:, None] + rim[:, None] * (.075, .033, .034)
+            rim = np.abs(v.ravel()) ** 7
+            sheen = .34 + .83 * np.maximum(np.sin(u.ravel() + index * .18), 0)
+            colors = colors * (sheen + .22 * rim)[:, None] + rim[:, None] * (.24, .092, .10)
+            offset = ((-.085 if index == 1 else .085), .055, .10)
+        elif index == 5:
+            ridge = np.exp(-((piece.positions[:, 0] + .032) / .060) ** 2)
+            colors = piece.colors * (1.04, 1.42, 1.23) + ridge[:, None] * (.25, .071, .092)
+            offset = (0, .025, .20)
         bow.append(recolor(piece, colors=colors,
-                           reveal=4.52 + .22 * np.abs(piece.positions[:, 0])))
+                           reveal=4.52 + .22 * np.abs(piece.positions[:, 0]), offset=offset))
     ribbon = merge_point_clouds(*bow)
     spacing = {"low": .065, "medium": .046, "high": .034, "ultra": .026}[quality]
     stages = [("greenery", _greenery(samples)), ("paper", paper), ("ribbon", ribbon),

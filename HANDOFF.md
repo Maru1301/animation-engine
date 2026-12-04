@@ -40,7 +40,7 @@ Check the exit code of each Python command. Inspect the PNG for visual checks. F
 
 ## Resume the work
 
-- [M8 roadmap](docs/m8-roadmap.md) records approved decisions, open work, and review gates. M8.3 is ready for human review and M8.4 is pending. Begin the next milestone after approval.
+- [M8 roadmap](docs/m8-roadmap.md) records approved decisions, open work, and review gates. M8.3 has engineering approval. The [M8.4 review package](docs/m8.4-final-polish.md) is ready for hands-on Windows Terminal checks and final artistic review. Begin the next milestone after approval.
 - [Christmas M8.2](docs/m8.2-christmas-refinement.md) and [Rose M8.3](docs/m8.3-rose-refinement.md) describe the refined scenes and link to their verification evidence. Compare against `christmas-m4` and `rose-bouquet`, respectively.
 - Keep the M8.0 baseline and M8.1 experiments available. See the roadmap before changing the shared renderer or production defaults.
 - For work that needs another handoff, record the verified commit, commands and results, artifact paths, and remaining review items in the relevant milestone document. Keep durable paths relative to the checkout.

@@ -1,0 +1,1898 @@
+{
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "pillow": "13.0.0",
+  "scenes": {
+    "christmas": {
+      "phases": [
+        {
+          "version": "before",
+          "time": 0.55,
+          "phase": "Opening",
+          "ink": 1464,
+          "sha256": "decb982199e397ed9042def036dd39be9dd8dc3ff3fc2ce0dd73b02d629d107b"
+        },
+        {
+          "version": "before",
+          "time": 2.7,
+          "phase": "Growth",
+          "ink": 1848,
+          "sha256": "4e43eed3201c3072bc55f246ec7226c2c9e5f63666ff3c9eaf9224ee5746e6f9"
+        },
+        {
+          "version": "before",
+          "time": 5.05,
+          "phase": "Greeting entry",
+          "ink": 2245,
+          "sha256": "fff031f5234f414eb147d996ec391a7d5782da2d1fde153579700e1f7d031713"
+        },
+        {
+          "version": "before",
+          "time": 6.3,
+          "phase": "Front",
+          "ink": 2327,
+          "sha256": "7e404ec6d488d36b66fd38a7a58b423a1357a880c79ba6279f3459a97cd99bbd"
+        },
+        {
+          "version": "before",
+          "time": 8.17,
+          "phase": "Atmosphere",
+          "ink": 2320,
+          "sha256": "f5dd69d5423c58cc13a306579e7d9d64739835631f82619e51a6e42b47c0e9fe"
+        },
+        {
+          "version": "before",
+          "time": 15.3,
+          "phase": "Rear orbit",
+          "ink": 2309,
+          "sha256": "37f1d649fcb7201c85f6516e8ffcbb36d0f0e976e4df19fa5e46ab9a30b5856f"
+        },
+        {
+          "version": "final",
+          "time": 0.55,
+          "phase": "Opening",
+          "ink": 1464,
+          "sha256": "76f90e696dc269fd6a3b786cf311d55def532df3b348868c8a838aa049bf1b05"
+        },
+        {
+          "version": "final",
+          "time": 2.7,
+          "phase": "Growth",
+          "ink": 1826,
+          "sha256": "8422b416a82e6d3783d749e7daa201ec44f847978f9fabfb5f45c8a1e63a7f1a"
+        },
+        {
+          "version": "final",
+          "time": 5.05,
+          "phase": "Greeting entry",
+          "ink": 2238,
+          "sha256": "2865405376079845967a0be9a302d24d2bb800a1d88b9b9a796e220e9d826fe2"
+        },
+        {
+          "version": "final",
+          "time": 6.3,
+          "phase": "Front",
+          "ink": 2317,
+          "sha256": "23df34642823f41619bb7d01f1544adda184ca156b1482c06db1229ffb88c814"
+        },
+        {
+          "version": "final",
+          "time": 8.17,
+          "phase": "Atmosphere",
+          "ink": 2313,
+          "sha256": "e33c0ea7ebc3c9f810267e7c714a35972e0c20c90535888ffb291beff344a13b"
+        },
+        {
+          "version": "final",
+          "time": 15.3,
+          "phase": "Rear orbit",
+          "ink": 2317,
+          "sha256": "5a9b23d2b247a34beff012bcbfa288194fbb99af15756360aa4c0098f0efe03c"
+        }
+      ],
+      "fixed_camera_hero_before": {
+        "samples": 91919,
+        "owned": 2327,
+        "ink": 2327,
+        "unowned_four_neighbor_holes": 40,
+        "blank_owned": 0,
+        "materials": {
+          "0": {
+            "owned": 628,
+            "glyphs": [
+              [
+                ";",
+                163
+              ],
+              [
+                "2",
+                95
+              ],
+              [
+                "i",
+                91
+              ],
+              [
+                "A",
+                65
+              ],
+              [
+                "5",
+                60
+              ],
+              [
+                "r",
+                48
+              ],
+              [
+                "s",
+                45
+              ],
+              [
+                "X",
+                41
+              ],
+              [
+                "3",
+                13
+              ],
+              [
+                ":",
+                7
+              ]
+            ],
+            "horizontal_pairs": 467,
+            "horizontal_same": 218,
+            "vertical_pairs": 426,
+            "vertical_same": 79,
+            "luminance_p10_p90": [
+              0.0381,
+              0.2321
+            ]
+          },
+          "1": {
+            "owned": 106,
+            "glyphs": [
+              [
+                "/",
+                48
+              ],
+              [
+                "|",
+                35
+              ],
+              [
+                "-",
+                22
+              ],
+              [
+                "\\",
+                1
+              ]
+            ],
+            "horizontal_pairs": 35,
+            "horizontal_same": 28,
+            "vertical_pairs": 21,
+            "vertical_same": 14,
+            "luminance_p10_p90": [
+              0.0477,
+              0.2114
+            ]
+          },
+          "2": {
+            "owned": 10,
+            "glyphs": [
+              [
+                ".",
+                6
+              ],
+              [
+                ",",
+                4
+              ]
+            ],
+            "horizontal_pairs": 3,
+            "horizontal_same": 0,
+            "vertical_pairs": 3,
+            "vertical_same": 3,
+            "luminance_p10_p90": [
+              0.036,
+              0.0777
+            ]
+          },
+          "3": {
+            "owned": 56,
+            "glyphs": [
+              [
+                ":",
+                37
+              ],
+              [
+                ",",
+                15
+              ],
+              [
+                "+",
+                2
+              ],
+              [
+                ".",
+                2
+              ]
+            ],
+            "horizontal_pairs": 36,
+            "horizontal_same": 32,
+            "vertical_pairs": 4,
+            "vertical_same": 2,
+            "luminance_p10_p90": [
+              0.0944,
+              0.293
+            ]
+          },
+          "4": {
+            "owned": 49,
+            "glyphs": [
+              [
+                ".",
+                22
+              ],
+              [
+                ":",
+                17
+              ],
+              [
+                "+",
+                5
+              ],
+              [
+                "O",
+                3
+              ],
+              [
+                "8",
+                1
+              ],
+              [
+                "o",
+                1
+              ]
+            ],
+            "horizontal_pairs": 28,
+            "horizontal_same": 17,
+            "vertical_pairs": 15,
+            "vertical_same": 6,
+            "luminance_p10_p90": [
+              0.0382,
+              0.1843
+            ]
+          },
+          "5": {
+            "owned": 23,
+            "glyphs": [
+              [
+                "&",
+                10
+              ],
+              [
+                "#",
+                10
+              ],
+              [
+                "X",
+                3
+              ]
+            ],
+            "horizontal_pairs": 17,
+            "horizontal_same": 10,
+            "vertical_pairs": 11,
+            "vertical_same": 5,
+            "luminance_p10_p90": [
+              0.3879,
+              0.6844
+            ]
+          },
+          "6": {
+            "owned": 130,
+            "glyphs": [
+              [
+                ":",
+                65
+              ],
+              [
+                ",",
+                52
+              ],
+              [
+                ";",
+                13
+              ]
+            ],
+            "horizontal_pairs": 87,
+            "horizontal_same": 62,
+            "vertical_pairs": 86,
+            "vertical_same": 64,
+            "luminance_p10_p90": [
+              0.0729,
+              0.1567
+            ]
+          },
+          "7": {
+            "owned": 73,
+            "glyphs": [
+              [
+                "*",
+                38
+              ],
+              [
+                "#",
+                14
+              ],
+              [
+                "+",
+                11
+              ],
+              [
+                "=",
+                6
+              ],
+              [
+                "%",
+                2
+              ],
+              [
+                "@",
+                1
+              ],
+              [
+                ":",
+                1
+              ]
+            ],
+            "horizontal_pairs": 44,
+            "horizontal_same": 33,
+            "vertical_pairs": 43,
+            "vertical_same": 37,
+            "luminance_p10_p90": [
+              0.3035,
+              0.5705
+            ]
+          },
+          "8": {
+            "owned": 302,
+            "glyphs": [
+              [
+                "#",
+                203
+              ],
+              [
+                "%",
+                72
+              ],
+              [
+                "x",
+                27
+              ]
+            ],
+            "horizontal_pairs": 165,
+            "horizontal_same": 165,
+            "vertical_pairs": 186,
+            "vertical_same": 186,
+            "luminance_p10_p90": [
+              0.4802,
+              0.6032
+            ]
+          },
+          "9": {
+            "owned": 133,
+            "glyphs": [
+              [
+                "%",
+                42
+              ],
+              [
+                "+",
+                41
+              ],
+              [
+                "X",
+                17
+              ],
+              [
+                "@",
+                17
+              ],
+              [
+                "#",
+                9
+              ],
+              [
+                "&",
+                7
+              ]
+            ],
+            "horizontal_pairs": 25,
+            "horizontal_same": 20,
+            "vertical_pairs": 43,
+            "vertical_same": 39,
+            "luminance_p10_p90": [
+              0.2203,
+              0.7001
+            ]
+          },
+          "10": {
+            "owned": 95,
+            "glyphs": [
+              [
+                ",",
+                56
+              ],
+              [
+                ";",
+                20
+              ],
+              [
+                "-",
+                16
+              ],
+              [
+                ":",
+                3
+              ]
+            ],
+            "horizontal_pairs": 17,
+            "horizontal_same": 12,
+            "vertical_pairs": 41,
+            "vertical_same": 38,
+            "luminance_p10_p90": [
+              0.1101,
+              0.3399
+            ]
+          },
+          "11": {
+            "owned": 687,
+            "glyphs": [
+              [
+                ".",
+                687
+              ]
+            ],
+            "horizontal_pairs": 398,
+            "horizontal_same": 398,
+            "vertical_pairs": 389,
+            "vertical_same": 389,
+            "luminance_p10_p90": [
+              0.0062,
+              0.0319
+            ]
+          },
+          "12": {
+            "owned": 26,
+            "glyphs": [
+              [
+                ".",
+                26
+              ]
+            ],
+            "horizontal_pairs": 0,
+            "horizontal_same": 0,
+            "vertical_pairs": 0,
+            "vertical_same": 0,
+            "luminance_p10_p90": [
+              0.1259,
+              0.1259
+            ]
+          },
+          "13": {
+            "owned": 8,
+            "glyphs": [
+              [
+                "+",
+                3
+              ],
+              [
+                ".",
+                3
+              ],
+              [
+                "*",
+                2
+              ]
+            ],
+            "horizontal_pairs": 2,
+            "horizontal_same": 1,
+            "vertical_pairs": 0,
+            "vertical_same": 0,
+            "luminance_p10_p90": [
+              0.2141,
+              0.6718
+            ]
+          },
+          "14": {
+            "owned": 1,
+            "glyphs": [
+              [
+                ".",
+                1
+              ]
+            ],
+            "horizontal_pairs": 0,
+            "horizontal_same": 0,
+            "vertical_pairs": 0,
+            "vertical_same": 0,
+            "luminance_p10_p90": [
+              0.2327,
+              0.2327
+            ]
+          }
+        }
+      },
+      "fixed_camera_hero_final": {
+        "samples": 91848,
+        "owned": 2317,
+        "ink": 2317,
+        "unowned_four_neighbor_holes": 41,
+        "blank_owned": 0,
+        "materials": {
+          "0": {
+            "owned": 611,
+            "glyphs": [
+              [
+                ":",
+                133
+              ],
+              [
+                ";",
+                75
+              ],
+              [
+                "X",
+                70
+              ],
+              [
+                "i",
+                66
+              ],
+              [
+                "z",
+                59
+              ],
+              [
+                "r",
+                55
+              ],
+              [
+                "x",
+                50
+              ],
+              [
+                "v",
+                43
+              ],
+              [
+                "2",
+                29
+              ],
+              [
+                ",",
+                25
+              ],
+              [
+                "S",
+                6
+              ]
+            ],
+            "horizontal_pairs": 450,
+            "horizontal_same": 183,
+            "vertical_pairs": 409,
+            "vertical_same": 75,
+            "luminance_p10_p90": [
+              0.0334,
+              0.3473
+            ]
+          },
+          "1": {
+            "owned": 117,
+            "glyphs": [
+              [
+                "/",
+                57
+              ],
+              [
+                "|",
+                37
+              ],
+              [
+                "-",
+                21
+              ],
+              [
+                "\\",
+                2
+              ]
+            ],
+            "horizontal_pairs": 37,
+            "horizontal_same": 29,
+            "vertical_pairs": 22,
+            "vertical_same": 13,
+            "luminance_p10_p90": [
+              0.0569,
+              0.2465
+            ]
+          },
+          "2": {
+            "owned": 16,
+            "glyphs": [
+              [
+                ",",
+                9
+              ],
+              [
+                ".",
+                7
+              ]
+            ],
+            "horizontal_pairs": 6,
+            "horizontal_same": 3,
+            "vertical_pairs": 4,
+            "vertical_same": 4,
+            "luminance_p10_p90": [
+              0.036,
+              0.1088
+            ]
+          },
+          "3": {
+            "owned": 61,
+            "glyphs": [
+              [
+                ":",
+                31
+              ],
+              [
+                ",",
+                23
+              ],
+              [
+                ".",
+                7
+              ]
+            ],
+            "horizontal_pairs": 40,
+            "horizontal_same": 32,
+            "vertical_pairs": 3,
+            "vertical_same": 2,
+            "luminance_p10_p90": [
+              0.0801,
+              0.2534
+            ]
+          },
+          "4": {
+            "owned": 52,
+            "glyphs": [
+              [
+                ".",
+                23
+              ],
+              [
+                ":",
+                16
+              ],
+              [
+                "+",
+                8
+              ],
+              [
+                "O",
+                3
+              ],
+              [
+                "o",
+                1
+              ],
+              [
+                "8",
+                1
+              ]
+            ],
+            "horizontal_pairs": 30,
+            "horizontal_same": 18,
+            "vertical_pairs": 18,
+            "vertical_same": 10,
+            "luminance_p10_p90": [
+              0.0382,
+              0.2297
+            ]
+          },
+          "5": {
+            "owned": 23,
+            "glyphs": [
+              [
+                "&",
+                10
+              ],
+              [
+                "#",
+                10
+              ],
+              [
+                "X",
+                3
+              ]
+            ],
+            "horizontal_pairs": 17,
+            "horizontal_same": 10,
+            "vertical_pairs": 11,
+            "vertical_same": 5,
+            "luminance_p10_p90": [
+              0.3541,
+              0.6971
+            ]
+          },
+          "6": {
+            "owned": 121,
+            "glyphs": [
+              [
+                ":",
+                72
+              ],
+              [
+                ",",
+                45
+              ],
+              [
+                ";",
+                4
+              ]
+            ],
+            "horizontal_pairs": 80,
+            "horizontal_same": 58,
+            "vertical_pairs": 76,
+            "vertical_same": 60,
+            "luminance_p10_p90": [
+              0.074,
+              0.1429
+            ]
+          },
+          "7": {
+            "owned": 74,
+            "glyphs": [
+              [
+                "*",
+                28
+              ],
+              [
+                "+",
+                21
+              ],
+              [
+                "#",
+                16
+              ],
+              [
+                "=",
+                7
+              ],
+              [
+                "%",
+                1
+              ],
+              [
+                ":",
+                1
+              ]
+            ],
+            "horizontal_pairs": 43,
+            "horizontal_same": 34,
+            "vertical_pairs": 44,
+            "vertical_same": 37,
+            "luminance_p10_p90": [
+              0.2274,
+              0.5464
+            ]
+          },
+          "8": {
+            "owned": 298,
+            "glyphs": [
+              [
+                "x",
+                165
+              ],
+              [
+                "#",
+                110
+              ],
+              [
+                "*",
+                23
+              ]
+            ],
+            "horizontal_pairs": 169,
+            "horizontal_same": 169,
+            "vertical_pairs": 188,
+            "vertical_same": 188,
+            "luminance_p10_p90": [
+              0.3793,
+              0.5245
+            ]
+          },
+          "9": {
+            "owned": 130,
+            "glyphs": [
+              [
+                "+",
+                52
+              ],
+              [
+                "%",
+                44
+              ],
+              [
+                "@",
+                18
+              ],
+              [
+                "#",
+                6
+              ],
+              [
+                "X",
+                6
+              ],
+              [
+                "&",
+                4
+              ]
+            ],
+            "horizontal_pairs": 27,
+            "horizontal_same": 21,
+            "vertical_pairs": 47,
+            "vertical_same": 40,
+            "luminance_p10_p90": [
+              0.2139,
+              0.6988
+            ]
+          },
+          "10": {
+            "owned": 95,
+            "glyphs": [
+              [
+                ",",
+                51
+              ],
+              [
+                "-",
+                31
+              ],
+              [
+                ";",
+                8
+              ],
+              [
+                ":",
+                5
+              ]
+            ],
+            "horizontal_pairs": 18,
+            "horizontal_same": 16,
+            "vertical_pairs": 49,
+            "vertical_same": 43,
+            "luminance_p10_p90": [
+              0.1101,
+              0.3556
+            ]
+          },
+          "11": {
+            "owned": 684,
+            "glyphs": [
+              [
+                ".",
+                684
+              ]
+            ],
+            "horizontal_pairs": 394,
+            "horizontal_same": 394,
+            "vertical_pairs": 385,
+            "vertical_same": 385,
+            "luminance_p10_p90": [
+              0.0056,
+              0.0298
+            ]
+          },
+          "12": {
+            "owned": 26,
+            "glyphs": [
+              [
+                ".",
+                26
+              ]
+            ],
+            "horizontal_pairs": 0,
+            "horizontal_same": 0,
+            "vertical_pairs": 0,
+            "vertical_same": 0,
+            "luminance_p10_p90": [
+              0.1259,
+              0.1259
+            ]
+          },
+          "13": {
+            "owned": 8,
+            "glyphs": [
+              [
+                "+",
+                3
+              ],
+              [
+                ".",
+                3
+              ],
+              [
+                "*",
+                2
+              ]
+            ],
+            "horizontal_pairs": 2,
+            "horizontal_same": 1,
+            "vertical_pairs": 0,
+            "vertical_same": 0,
+            "luminance_p10_p90": [
+              0.2141,
+              0.6718
+            ]
+          },
+          "14": {
+            "owned": 1,
+            "glyphs": [
+              [
+                ".",
+                1
+              ]
+            ],
+            "horizontal_pairs": 0,
+            "horizontal_same": 0,
+            "vertical_pairs": 0,
+            "vertical_same": 0,
+            "luminance_p10_p90": [
+              0.2327,
+              0.2327
+            ]
+          }
+        }
+      }
+    },
+    "rose": {
+      "phases": [
+        {
+          "version": "before",
+          "time": 0.55,
+          "phase": "Opening",
+          "ink": 63,
+          "sha256": "0ace736e1d13da565f63be50839362f89a6c46801428629666238413d0d1bb46"
+        },
+        {
+          "version": "before",
+          "time": 2.7,
+          "phase": "Buds",
+          "ink": 827,
+          "sha256": "9ac8c36e7c45544e1ba20d4e8e311eb2e73a9b1cebde8afca8e457cd5813ae81"
+        },
+        {
+          "version": "before",
+          "time": 3.4,
+          "phase": "Bloom",
+          "ink": 972,
+          "sha256": "777f98bad1232a3239834bd6f77cc57f2a05c1043c464e0fbf4eb98c8e8141ad"
+        },
+        {
+          "version": "before",
+          "time": 6.12,
+          "phase": "Greeting entry",
+          "ink": 1474,
+          "sha256": "967e7ca4176331bf8b9571ec3a84e8ad65963688751a7c619b3f6851b8af059b"
+        },
+        {
+          "version": "before",
+          "time": 7.65,
+          "phase": "Mature",
+          "ink": 1566,
+          "sha256": "de9e4b4aedd4e235cbd359a1e2b382c23237b7e70bb3d5378fb575212555d683"
+        },
+        {
+          "version": "before",
+          "time": 8.2,
+          "phase": "Falling petals",
+          "ink": 1577,
+          "sha256": "2e7fee24afcf1b39b462f625539ba4cafaeeb9735ed4806d0b1c6d5b7e7db1a4"
+        },
+        {
+          "version": "final",
+          "time": 0.55,
+          "phase": "Opening",
+          "ink": 65,
+          "sha256": "0a97f5f0ed0251bd416ab850b4dce0552093b9d794bd98aef987ec2cc0744879"
+        },
+        {
+          "version": "final",
+          "time": 2.7,
+          "phase": "Buds",
+          "ink": 823,
+          "sha256": "e893043ebdebe32dcf3be781973e3fce1932a5d4768077f03b27ac765dcea40f"
+        },
+        {
+          "version": "final",
+          "time": 3.4,
+          "phase": "Bloom",
+          "ink": 970,
+          "sha256": "7fc5e415d3aefad2562b62e926690cca928e965267567d1462d43c0c1887af79"
+        },
+        {
+          "version": "final",
+          "time": 6.12,
+          "phase": "Greeting entry",
+          "ink": 1494,
+          "sha256": "4f5b311b390ffb2a1fe1f3cafebec654bac8583e20ec5057f065143403d13b39"
+        },
+        {
+          "version": "final",
+          "time": 7.65,
+          "phase": "Mature",
+          "ink": 1588,
+          "sha256": "7f5517393fddf4ba8de7c24688adc0f610cf39a0a19f15f2d444e750767f1417"
+        },
+        {
+          "version": "final",
+          "time": 8.2,
+          "phase": "Falling petals",
+          "ink": 1610,
+          "sha256": "03f497df1e15ec6a12925c77d8ef6b3482e89c242ed4a9a41fcd807282e5bee4"
+        }
+      ],
+      "fixed_camera_hero_before": {
+        "samples": 50037,
+        "owned": 1566,
+        "ink": 1566,
+        "unowned_four_neighbor_holes": 3,
+        "blank_owned": 0,
+        "materials": {
+          "0": {
+            "owned": 555,
+            "glyphs": [
+              [
+                "X",
+                89
+              ],
+              [
+                "2",
+                89
+              ],
+              [
+                "A",
+                76
+              ],
+              [
+                "s",
+                72
+              ],
+              [
+                "5",
+                54
+              ],
+              [
+                "r",
+                50
+              ],
+              [
+                "3",
+                33
+              ],
+              [
+                ";",
+                33
+              ],
+              [
+                "i",
+                31
+              ],
+              [
+                "h",
+                19
+              ],
+              [
+                "M",
+                5
+              ],
+              [
+                ":",
+                4
+              ]
+            ],
+            "horizontal_pairs": 405,
+            "horizontal_same": 157,
+            "vertical_pairs": 351,
+            "vertical_same": 96,
+            "luminance_p10_p90": [
+              0.0634,
+              0.2724
+            ]
+          },
+          "1": {
+            "owned": 86,
+            "glyphs": [
+              [
+                "-",
+                38
+              ],
+              [
+                "i",
+                20
+              ],
+              [
+                ";",
+                19
+              ],
+              [
+                ",",
+                4
+              ],
+              [
+                "r",
+                4
+              ],
+              [
+                ":",
+                1
+              ]
+            ],
+            "horizontal_pairs": 58,
+            "horizontal_same": 24,
+            "vertical_pairs": 36,
+            "vertical_same": 19,
+            "luminance_p10_p90": [
+              0.0991,
+              0.2228
+            ]
+          },
+          "2": {
+            "owned": 40,
+            "glyphs": [
+              [
+                ",",
+                15
+              ],
+              [
+                ":",
+                14
+              ],
+              [
+                ".",
+                11
+              ]
+            ],
+            "horizontal_pairs": 25,
+            "horizontal_same": 8,
+            "vertical_pairs": 20,
+            "vertical_same": 16,
+            "luminance_p10_p90": [
+              0.0387,
+              0.1245
+            ]
+          },
+          "3": {
+            "owned": 179,
+            "glyphs": [
+              [
+                "r",
+                67
+              ],
+              [
+                "i",
+                50
+              ],
+              [
+                ";",
+                41
+              ],
+              [
+                "s",
+                21
+              ]
+            ],
+            "horizontal_pairs": 156,
+            "horizontal_same": 133,
+            "vertical_pairs": 133,
+            "vertical_same": 101,
+            "luminance_p10_p90": [
+              0.068,
+              0.1933
+            ]
+          },
+          "4": {
+            "owned": 64,
+            "glyphs": [
+              [
+                ":",
+                24
+              ],
+              [
+                ";",
+                12
+              ],
+              [
+                "i",
+                10
+              ],
+              [
+                "r",
+                9
+              ],
+              [
+                "s",
+                4
+              ],
+              [
+                "X",
+                2
+              ],
+              [
+                ",",
+                2
+              ],
+              [
+                "A",
+                1
+              ]
+            ],
+            "horizontal_pairs": 53,
+            "horizontal_same": 30,
+            "vertical_pairs": 36,
+            "vertical_same": 6,
+            "luminance_p10_p90": [
+              0.0585,
+              0.248
+            ]
+          },
+          "5": {
+            "owned": 108,
+            "glyphs": [
+              [
+                "x",
+                108
+              ]
+            ],
+            "horizontal_pairs": 47,
+            "horizontal_same": 47,
+            "vertical_pairs": 39,
+            "vertical_same": 39,
+            "luminance_p10_p90": [
+              0.405,
+              0.4054
+            ]
+          },
+          "6": {
+            "owned": 169,
+            "glyphs": [
+              [
+                "+",
+                59
+              ],
+              [
+                ":",
+                55
+              ],
+              [
+                "=",
+                37
+              ],
+              [
+                ";",
+                18
+              ]
+            ],
+            "horizontal_pairs": 83,
+            "horizontal_same": 49,
+            "vertical_pairs": 64,
+            "vertical_same": 46,
+            "luminance_p10_p90": [
+              0.1313,
+              0.4391
+            ]
+          },
+          "7": {
+            "owned": 29,
+            "glyphs": [
+              [
+                ",",
+                22
+              ],
+              [
+                ":",
+                7
+              ]
+            ],
+            "horizontal_pairs": 19,
+            "horizontal_same": 14,
+            "vertical_pairs": 12,
+            "vertical_same": 11,
+            "luminance_p10_p90": [
+              0.0937,
+              0.1586
+            ]
+          },
+          "8": {
+            "owned": 14,
+            "glyphs": [
+              [
+                ".",
+                14
+              ]
+            ],
+            "horizontal_pairs": 0,
+            "horizontal_same": 0,
+            "vertical_pairs": 0,
+            "vertical_same": 0,
+            "luminance_p10_p90": [
+              0.0034,
+              0.005
+            ]
+          },
+          "9": {
+            "owned": 294,
+            "glyphs": [
+              [
+                ":",
+                103
+              ],
+              [
+                ";",
+                82
+              ],
+              [
+                ",",
+                71
+              ],
+              [
+                "-",
+                33
+              ],
+              [
+                "+",
+                5
+              ]
+            ],
+            "horizontal_pairs": 141,
+            "horizontal_same": 74,
+            "vertical_pairs": 94,
+            "vertical_same": 38,
+            "luminance_p10_p90": [
+              0.0843,
+              0.3269
+            ]
+          },
+          "10": {
+            "owned": 6,
+            "glyphs": [
+              [
+                "-",
+                6
+              ]
+            ],
+            "horizontal_pairs": 2,
+            "horizontal_same": 2,
+            "vertical_pairs": 0,
+            "vertical_same": 0,
+            "luminance_p10_p90": [
+              0.1842,
+              0.1842
+            ]
+          },
+          "11": {
+            "owned": 22,
+            "glyphs": [
+              [
+                ";",
+                12
+              ],
+              [
+                ",",
+                6
+              ],
+              [
+                ":",
+                4
+              ]
+            ],
+            "horizontal_pairs": 6,
+            "horizontal_same": 5,
+            "vertical_pairs": 1,
+            "vertical_same": 0,
+            "luminance_p10_p90": [
+              0.0819,
+              0.2948
+            ]
+          }
+        }
+      },
+      "fixed_camera_hero_final": {
+        "samples": 52129,
+        "owned": 1588,
+        "ink": 1588,
+        "unowned_four_neighbor_holes": 2,
+        "blank_owned": 0,
+        "materials": {
+          "0": {
+            "owned": 575,
+            "glyphs": [
+              [
+                "r",
+                110
+              ],
+              [
+                "v",
+                108
+              ],
+              [
+                "i",
+                90
+              ],
+              [
+                ";",
+                67
+              ],
+              [
+                "x",
+                66
+              ],
+              [
+                "u",
+                48
+              ],
+              [
+                ":",
+                41
+              ],
+              [
+                "z",
+                27
+              ],
+              [
+                "X",
+                13
+              ],
+              [
+                "2",
+                3
+              ],
+              [
+                "S",
+                1
+              ],
+              [
+                ",",
+                1
+              ]
+            ],
+            "horizontal_pairs": 430,
+            "horizontal_same": 136,
+            "vertical_pairs": 374,
+            "vertical_same": 88,
+            "luminance_p10_p90": [
+              0.049,
+              0.2612
+            ]
+          },
+          "1": {
+            "owned": 87,
+            "glyphs": [
+              [
+                "-",
+                48
+              ],
+              [
+                "i",
+                18
+              ],
+              [
+                ";",
+                17
+              ],
+              [
+                ",",
+                2
+              ],
+              [
+                "r",
+                2
+              ]
+            ],
+            "horizontal_pairs": 62,
+            "horizontal_same": 35,
+            "vertical_pairs": 36,
+            "vertical_same": 23,
+            "luminance_p10_p90": [
+              0.1077,
+              0.2038
+            ]
+          },
+          "2": {
+            "owned": 44,
+            "glyphs": [
+              [
+                ":",
+                16
+              ],
+              [
+                ",",
+                15
+              ],
+              [
+                ".",
+                13
+              ]
+            ],
+            "horizontal_pairs": 25,
+            "horizontal_same": 9,
+            "vertical_pairs": 24,
+            "vertical_same": 20,
+            "luminance_p10_p90": [
+              0.0387,
+              0.1339
+            ]
+          },
+          "3": {
+            "owned": 183,
+            "glyphs": [
+              [
+                "r",
+                53
+              ],
+              [
+                "i",
+                47
+              ],
+              [
+                "s",
+                46
+              ],
+              [
+                ";",
+                36
+              ],
+              [
+                "X",
+                1
+              ]
+            ],
+            "horizontal_pairs": 160,
+            "horizontal_same": 125,
+            "vertical_pairs": 134,
+            "vertical_same": 105,
+            "luminance_p10_p90": [
+              0.0686,
+              0.223
+            ]
+          },
+          "4": {
+            "owned": 75,
+            "glyphs": [
+              [
+                ":",
+                24
+              ],
+              [
+                ";",
+                15
+              ],
+              [
+                ",",
+                10
+              ],
+              [
+                "r",
+                8
+              ],
+              [
+                "s",
+                6
+              ],
+              [
+                "i",
+                6
+              ],
+              [
+                "A",
+                3
+              ],
+              [
+                "X",
+                2
+              ],
+              [
+                "h",
+                1
+              ]
+            ],
+            "horizontal_pairs": 63,
+            "horizontal_same": 26,
+            "vertical_pairs": 42,
+            "vertical_same": 8,
+            "luminance_p10_p90": [
+              0.0435,
+              0.318
+            ]
+          },
+          "5": {
+            "owned": 132,
+            "glyphs": [
+              [
+                "#",
+                132
+              ]
+            ],
+            "horizontal_pairs": 62,
+            "horizontal_same": 62,
+            "vertical_pairs": 54,
+            "vertical_same": 54,
+            "luminance_p10_p90": [
+              0.4723,
+              0.475
+            ]
+          },
+          "6": {
+            "owned": 160,
+            "glyphs": [
+              [
+                ":",
+                68
+              ],
+              [
+                "+",
+                63
+              ],
+              [
+                ";",
+                19
+              ],
+              [
+                "=",
+                10
+              ]
+            ],
+            "horizontal_pairs": 74,
+            "horizontal_same": 46,
+            "vertical_pairs": 61,
+            "vertical_same": 45,
+            "luminance_p10_p90": [
+              0.1449,
+              0.4338
+            ]
+          },
+          "7": {
+            "owned": 29,
+            "glyphs": [
+              [
+                ",",
+                22
+              ],
+              [
+                ":",
+                7
+              ]
+            ],
+            "horizontal_pairs": 19,
+            "horizontal_same": 14,
+            "vertical_pairs": 12,
+            "vertical_same": 12,
+            "luminance_p10_p90": [
+              0.0937,
+              0.1568
+            ]
+          },
+          "8": {
+            "owned": 14,
+            "glyphs": [
+              [
+                ".",
+                14
+              ]
+            ],
+            "horizontal_pairs": 0,
+            "horizontal_same": 0,
+            "vertical_pairs": 0,
+            "vertical_same": 0,
+            "luminance_p10_p90": [
+              0.0034,
+              0.005
+            ]
+          },
+          "9": {
+            "owned": 259,
+            "glyphs": [
+              [
+                ";",
+                79
+              ],
+              [
+                ":",
+                77
+              ],
+              [
+                "o",
+                63
+              ],
+              [
+                "x",
+                31
+              ],
+              [
+                ",",
+                9
+              ]
+            ],
+            "horizontal_pairs": 123,
+            "horizontal_same": 60,
+            "vertical_pairs": 78,
+            "vertical_same": 27,
+            "luminance_p10_p90": [
+              0.1086,
+              0.3773
+            ]
+          },
+          "10": {
+            "owned": 6,
+            "glyphs": [
+              [
+                "-",
+                5
+              ],
+              [
+                "/",
+                1
+              ]
+            ],
+            "horizontal_pairs": 2,
+            "horizontal_same": 2,
+            "vertical_pairs": 0,
+            "vertical_same": 0,
+            "luminance_p10_p90": [
+              0.1689,
+              0.1689
+            ]
+          },
+          "11": {
+            "owned": 24,
+            "glyphs": [
+              [
+                ",",
+                15
+              ],
+              [
+                ":",
+                9
+              ]
+            ],
+            "horizontal_pairs": 4,
+            "horizontal_same": 3,
+            "vertical_pairs": 4,
+            "vertical_same": 4,
+            "luminance_p10_p90": [
+              0.0717,
+              0.2191
+            ]
+          }
+        }
+      }
+    }
+  },
+  "controls_and_baselines": {
+    "stills": [
+      {
+        "path": "ansi/christmas-m4-01.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/christmas-m4-02.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/christmas-m4-03.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/christmas-m4-04.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/christmas-m4-05.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/christmas-m4-06.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/christmas-m4-80x28.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/christmas-m4-240x80.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/rose-bouquet-01.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/rose-bouquet-02.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/rose-bouquet-03.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/rose-bouquet-04.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/rose-bouquet-05.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/rose-bouquet-06.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/rose-bouquet-80x28.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/rose-bouquet-240x80.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/torus-3d-01.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/torus-3d-02.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/torus-3d-03.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/torus-3d-80x28.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/torus-3d-240x80.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/m3-growth-01.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/m3-growth-02.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/m3-growth-03.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/m3-bloom-01.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/m3-bloom-02.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/m3-bloom-03.ans",
+        "matches_manifest": true
+      }
+    ],
+    "consecutive_motion_frames_matching_reference": 48
+  }
+}

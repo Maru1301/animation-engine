@@ -1,6 +1,6 @@
 # M8 implementation roadmap
 
-M8.0 produces the [visual audit](m8-visual-audit.md), [baseline manifest](../captures/m8-baseline/manifest.json), and [design guidelines](m8-visual-guidelines.md). M8.1 is approved and complete. M8.2 is approved from an engineering perspective. M8.3 is ready for human review. M8.4 is pending. The baseline production source is `ef580ca`.
+M8.0 produced the [visual audit](m8-visual-audit.md), [baseline manifest](../captures/m8-baseline/manifest.json), and [design guidelines](m8-visual-guidelines.md). M8.1 is approved and complete. M8.2 and M8.3 have engineering approval. The [M8.4 review package](m8.4-final-polish.md) is ready. Hands-on Windows Terminal checks and final artistic approval remain open. The M8.0 baseline production source is `ef580ca`.
 
 ## M8.1 — Controlled shared-renderer experiments
 
@@ -32,7 +32,7 @@ M8.1 is closed. Reopen a shared-renderer experiment only when new evidence demon
 
 ## M8.3 — Rose bouquet artistic refinement
 
-`rose-bouquet-m8` is ready for review with the original `rose-bouquet` available as its historical baseline. The [M8.3 report](m8.3-rose-refinement.md) records the visual and performance review. The table records the initial artistic priorities.
+`rose-bouquet-m8` has engineering approval. It preserves hierarchical geometry, independent petal deformation, cached surface derivatives, deterministic animation, and scene-specific materials. `rose-bouquet` is the historical baseline. The [M8.3 report](m8.3-rose-refinement.md) records the original visual and performance review. The table records the initial artistic priorities.
 
 | Priority and observed problem | Likely cause and scope | Proposed experiment | Expected visual result and performance risk | Verification |
 | --- | --- | --- | --- | --- |
@@ -40,6 +40,8 @@ M8.1 is closed. Reopen a shared-renderer experiment only when new evidence demon
 | P2. The ribbon and wrapping lose separation, and the title appears abruptly and rivals the bouquet. | Fold normals, low contrast among nearby values, and a hard title gate ahead of the scale track. Rose composition, materials, and animation. | Set one clear fold key light and reserve highlights for the ribbon loop and knot. Compare a short continuous entrance and narrower spacing/weight choices for **FOR YOU**. Keep falling petals sparse near the reading zone. | Better separation from the bouquet and a smoother title handoff. Changes to lighting and timing are cheap. More layered geometry and more active particles increase render cost. | Inspect consecutive frames around 2.70 s and around the completed portrait. Verify exact text readability, safe margins, subtle title entrance, and the simultaneous falling-petal silhouette. |
 
 ## M8.4 — Verification and final polish
+
+The [final polish report](m8.4-final-polish.md) records the diagnosed losses between geometry, shading, cell ownership, and glyph rasterization. The scene-level changes address canopy separation and greeting readability, rose layers and ribbon structure, and portrait framing. The package includes both full portrait exports, comparative evidence, and the remaining review checklist. Final M8 artistic approval requires human inspection of the final animations.
 
 Christmas review points carried forward from M8.2:
 
@@ -52,4 +54,4 @@ Christmas review points carried forward from M8.2:
 2. Keep the raw ANSI, native graphical glyph previews, contact sheets, and short playback clips. Review growth, bloom, orbit, and falling effects as sequences. Assess character shape and cadence in a live Windows Terminal during human review.
 3. Preserve the regression tests for strings, orbit direction, occlusion, and deterministic capture. Byte equality applies to preserved baselines and repeat captures of the same revision. Use geometry, glyph, occupancy, and visual comparisons to review intentional revisions.
 4. Run the existing tests and repeat stage benchmarks with the same settings and alternating runs where practical. Record median and p95 per stage, along with per-case geometry budgets and live terminal throughput. Review regressions alongside the visual change that caused them.
-5. Record outcomes for the seven weighted rubric criteria and retain the accepted captures. Human review is the approval gate for the final artistic result.
+5. Record observations for the ten artistic criteria in the M8.4 review and retain the reviewed captures. Human review is the approval gate for the final artistic result.

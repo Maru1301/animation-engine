@@ -64,9 +64,11 @@ def _sample(branch, counts, *, secondary=False):
     da = _shoot(branch, t, theta + .001) - _shoot(branch, t, theta - .001)
     normals = np.cross(dt, da)
     facing = np.sin(theta)
-    exposure = (.49 + .42 * (facing * .5 + .5) + .25 * t)
-    exposure *= branch.tone * (1 + .11 * np.sin(12 * t + branch.yaw))
-    colors = np.asarray((.018, .224, .103)) * exposure[..., None]
+    crown = np.clip(.45 + .55 * facing, 0, 1) ** 1.5
+    exposed = np.clip((t - .22) / .65, 0, 1)
+    exposure = branch.tone * (.48 + .68 * crown + .32 * exposed)
+    shadow, sunlit = np.asarray(((.021, .181, .118), (.058, .295, .142)))
+    colors = (shadow + crown[..., None] * (sunlit - shadow)) * exposure[..., None]
     # Mark only exposed ends and outward-facing side shoots with stroke glyphs.
     needle = (t > (.77 if secondary else .89)) & (np.cos(theta) > .68)
     reveals = branch.birth + branch.duration * (.76 * t + .24 * t ** 2)
@@ -134,7 +136,7 @@ def canopy_geometry(seed, quality):
             length = reach * (.97 + .13 * cos(3 * yaw + tier) + rng.uniform(-.09, .12))
             branch = Branch((.06 * cos(yaw), height + rng.uniform(-.11, .11), .06 * sin(yaw)),
                             yaw, length, rng.uniform(.24, .48), rng.uniform(-.25, .25),
-                            max(.16, reach * rng.uniform(.30, .38)), max(.107, .178 * length),
+                            max(.16, reach * rng.uniform(.27, .35)), max(.095, .144 * length),
                             .52 + tier * .43 + rng.uniform(0, .19), .96 + .16 * length,
                             rng.uniform(.90, 1.14))
             ring.append(branch)
@@ -143,7 +145,7 @@ def canopy_geometry(seed, quality):
                 child_reach = length * rng.uniform(.26, .42) * (1 - .35 * t)
                 child = Branch(tuple(branch.center(np.array(t))), yaw + side * rng.uniform(.66, 1.20),
                                child_reach, rng.uniform(.07, .24), rng.uniform(-.12, .12),
-                               max(.074, child_reach * .37), max(.075, child_reach * .24),
+                               max(.074, child_reach * .34), max(.066, child_reach * .20),
                                branch.birth + branch.duration * t + rng.uniform(.05, .20), .69,
                                rng.uniform(.83, 1.17))
                 pieces.append(_sample(child, (max(8, counts[0] // 2), max(6, counts[1] // 2)),

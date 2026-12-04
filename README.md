@@ -377,11 +377,18 @@ ANSI output also matched the M6 reference at 80 by 28, 144 by 44, and
 
 ## M8 visual quality
 
-M8.0 is ready for review. The M7 baseline covers Christmas, the rose
-bouquet, the torus, and both M3 demos with 27 stills and 160 motion
-frames across three grid sizes. The audit records baseline performance and
-explains how to reproduce the captures.
+M8.4 adds scene-level visual polish to `christmas-m8` and `rose-bouquet-m8`.
+Final artistic approval is pending. The report includes the diagnostic views,
+before-and-after captures, decoded portrait exports, and live review steps.
 
+Start terminal playback at medium quality on a 144 × 44 grid with a 30 FPS
+target. For detailed 1080 × 1920 portrait exports, use `--quality high
+--font-size 12` with Consolas and `--fps 24` for video. At smaller viewing
+sizes, 15 px keeps the individual glyphs easier to see. The CLI defaults still apply
+when no options are specified.
+
+- [M8.4 final polish and verification](docs/m8.4-final-polish.md)
+- [Final Christmas portrait](captures/m8.4/christmas-portrait.mp4) and [final Rose portrait](captures/m8.4/rose-portrait.mp4)
 - [M8 visual audit and baseline captures](docs/m8-visual-audit.md)
 - [M8 roadmap and experiment priorities](docs/m8-roadmap.md)
 - [Visual design guidelines](docs/m8-visual-guidelines.md)
