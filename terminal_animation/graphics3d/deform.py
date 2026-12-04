@@ -66,10 +66,11 @@ def orbit_y(angle: float, radius: float, *, center: ArrayLike = (0, 0, 0)) -> Tr
 
 
 def _unit_into(destination, vectors):
-    lengths = np.linalg.norm(vectors, axis=1, keepdims=True)
+    lengths = np.einsum('ij,ij->i', vectors, vectors)
+    np.sqrt(lengths, out=lengths)
     if not np.isfinite(lengths).all() or np.any(lengths == 0):
         raise ValueError("Transformed normals must be finite and nonzero")
-    np.divide(vectors, lengths, out=destination)
+    np.divide(vectors, lengths[:, None], out=destination)
 
 
 class PointWorkspace:

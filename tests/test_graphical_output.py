@@ -57,6 +57,26 @@ class GlyphImageTests(unittest.TestCase):
         self.assertNotEqual(base.crop(banner).tobytes(), edited.crop(banner).tobytes())
         self.assertEqual(frame.get(3, 3), ("X", (255, 170, 80)))
 
+    def test_cropped_glow_matches_full_canvas_at_center_and_edges(self):
+        from PIL import Image, ImageChops, ImageFilter
+
+        painter = GlyphImage(19, glow=.8)
+        frame = Framebuffer(30, 24)
+        size = (frame.width * painter.cell_width, frame.height * painter.cell_height)
+
+        def full_glow(image, light):
+            blur = light.filter(ImageFilter.GaussianBlur(painter.cell_width * .55))
+            return Image.blend(image, ImageChops.add(image, blur), painter.glow * .60)
+
+        for x, y in ((16, 12), (0, 0), (frame.width - 1, frame.height - 1)):
+            with self.subTest(cell=(x, y)):
+                frame.clear(background=(12, 8, 15))
+                frame.put(x, y, "X", (244, 180, 224), background=(12, 8, 15))
+                actual = painter.render(frame, size)
+                with patch.object(painter, "_apply_glow", side_effect=full_glow):
+                    expected = painter.render(frame, size)
+                self.assertTrue(expected.tobytes() == actual.tobytes())
+
     def test_export_samples_absolute_time_and_repeats_png_bytes(self):
         from PIL import Image
 
@@ -131,6 +151,8 @@ class GlyphImageTests(unittest.TestCase):
                 expected = painter.render(frame, size)
                 self.assertTrue(expected.tobytes() == pygame.image.tobytes(surface, "RGB"))
                 if len(sizes) == 1:
+                    pygame.display.set_mode((36, 28), pygame.RESIZABLE)
+                    render(frame)
                     pygame.display.set_mode((200, 120), pygame.RESIZABLE)
                 else:
                     pygame.event.post(pygame.event.Event(pygame.QUIT))

@@ -82,6 +82,18 @@ class PointCloudTests(unittest.TestCase):
         renderer.render(cloud, camera, target, seconds=0)
         self.assertEqual(target.get(5, 5)[0], "a")
 
+    def test_fully_clipped_frame_clears_the_previous_depth_and_ink(self):
+        target = Framebuffer(10, 10)
+        camera = Camera3D(Vec3(0, 0, 6), Vec3(0, 0, 0), 10, 10)
+        cloud = PointCloud([[0, 0, 0]], [[0, 0, 1]], [[1, 1, 1]], [0], reveal_times=[1])
+        renderer = PointRenderer([PointMaterial("x")])
+        renderer.render(cloud, camera, target, seconds=1)
+        self.assertEqual(target.get(5, 5)[0], "x")
+        renderer.render(cloud, camera, target, seconds=0)
+        self.assertEqual(target.get(5, 5)[0], " ")
+        self.assertTrue(np.isinf(renderer._depth).all())
+        self.assertTrue(np.all(renderer._owners == len(cloud.positions)))
+
     def test_material_can_select_tangent_glyphs_and_scene_light(self):
         cloud = PointCloud([[0, 0, 0]], [[0, 0, 1]], [[1, 1, 1]], [0],
                            attributes={"tangent": [[0, 1, 0]]})

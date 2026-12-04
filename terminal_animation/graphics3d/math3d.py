@@ -109,11 +109,16 @@ class Camera3D:
         axes = (self.right, self.up, self.forward)
         basis = np.asarray([(v.x, v.y, v.z) for v in axes], dtype=np.float32)
         eye = np.asarray((self.eye.x, self.eye.y, self.eye.z), dtype=np.float32)
-        x, y, depth = ((points - eye) @ basis.T).T
+        projected = (points - eye) @ basis.T
+        x, y, depth = projected.T
         scale = np.full_like(depth, np.nan)
         np.divide(self.focal, depth, out=scale, where=depth > 0.05)
-        return np.column_stack((self.width / 2 + x * scale * self.pixel_aspect,
-                                self.height / 2 - y * scale, depth))
+        x *= scale
+        x *= self.pixel_aspect
+        x += self.width / 2
+        y *= scale
+        np.subtract(self.height / 2, y, out=y)
+        return projected
 
     def ray(self, x: float, y: float) -> Vec3:
         """Direction with unit forward component, so t is camera-space depth."""

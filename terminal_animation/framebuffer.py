@@ -36,6 +36,11 @@ class Framebuffer:
             cell = (glyph, color) if background is None else (glyph, color, background)
             self._rows[y][x] = cell
 
+    def _write_visible(self, rows, columns, glyphs, colors, background: Color) -> None:
+        """Write clipped cells from the validated point renderer in one call."""
+        for row, column, glyph, rgb in zip(rows, columns, glyphs, colors):
+            self._rows[row][column] = (glyph, tuple(rgb), background)
+
     def get(self, x: int, y: int) -> Cell:
         if not (0 <= x < self.width and 0 <= y < self.height):
             raise IndexError("Cell is outside the framebuffer")

@@ -98,6 +98,12 @@ class PointRenderer:
         self._opaque = np.asarray([m.opacity > 0 for m in self.materials])
         self._directional_material = np.asarray([m.directions is not None for m in self.materials])
         self._has_directions = self._directional_material.any()
+        self._ramp_lengths = np.array([len(m.glyphs) for m in self.materials], dtype=np.intp)
+        longest = int(self._ramp_lengths.max())
+        ramps = b"".join(m.glyphs.encode("ascii").ljust(longest) for m in self.materials)
+        self._ramps = np.frombuffer(ramps, dtype=np.uint8).reshape(-1, longest)
+        slopes = b"".join((m.directions or "    ").encode("ascii") for m in self.materials)
+        self._slopes = np.frombuffer(slopes, dtype=np.uint8).reshape(-1, 4)
         self._ambient = np.asarray(lighting.ambient, dtype=np.float32)
         self._directional = np.asarray(lighting.directional, dtype=np.float32)
         direction = np.asarray(lighting.to_light, dtype=np.float64)
@@ -122,21 +128,20 @@ class PointRenderer:
             basis = np.asarray([(v.x, v.y, v.z) for v in (rotation.x, rotation.y, rotation.z)],
                                dtype=np.float32)
             positions = positions @ basis
-        projected = camera.project_points(positions[accepted])
+        projected = camera.project_points(positions if len(accepted) == len(positions) else positions[accepted])
         x, y, z = projected.T
         valid = np.isfinite(x) & np.isfinite(y) & (x >= 0) & (x < camera.width) & (y >= 0) & (y < camera.height)
         cells = y[valid].astype(np.intp) * camera.width + x[valid].astype(np.intp)
         depths = z[valid]
         indices = accepted[valid]
-        if not len(indices):
-            return
-
         size = camera.width * camera.height
         if self._depth.size != size:
             self._depth = np.empty(size, dtype=np.float32)
             self._owners = np.empty(size, dtype=np.intp)
         self._depth.fill(np.inf)
         self._owners.fill(len(cloud.positions))
+        if not len(indices):
+            return
         np.minimum.at(self._depth, cells, depths)
         nearest = depths == self._depth[cells]
         # At equal depth, keep the first submitted point deterministically.
@@ -150,16 +155,16 @@ class PointRenderer:
         quantized = np.rint(colors * 255).astype(np.uint8)
         directions = self._directions(cloud, chosen, camera, positions, basis)
 
-        for cell, material, light, rgb, direction in zip(
-            touched.tolist(), materials.tolist(), luminance.tolist(), quantized.tolist(), directions.tolist()
-        ):
-            ink = self.materials[material]
-            glyph = ink.glyphs[min(len(ink.glyphs) - 1, int(light * len(ink.glyphs)))]
-            if glyph != " " and direction >= 0 and ink.directions is not None:
-                glyph = ink.directions[direction]
-            if glyph != " ":
-                row, column = divmod(cell, target.width)
-                target.put(column, row, glyph, tuple(rgb), background=self.background)
+        lengths = self._ramp_lengths[materials]
+        density = np.minimum(lengths - 1, (luminance * lengths).astype(np.intp))
+        glyphs = self._ramps[materials, density]
+        visible = glyphs != ord(" ")
+        directional = visible & (directions >= 0)
+        glyphs[directional] = self._slopes[materials[directional], directions[directional]]
+
+        ink = glyphs[visible].tobytes().decode("ascii")
+        rows, columns = np.divmod(touched[visible], target.width)
+        target._write_visible(rows.tolist(), columns.tolist(), ink, quantized[visible].tolist(), self.background)
 
     def _shade(self, cloud, chosen, materials, camera, positions, basis):
         normal = cloud.normals[chosen]

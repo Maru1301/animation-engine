@@ -42,6 +42,11 @@ class WindowOutput:
     def render(self, frame: Framebuffer) -> None:
         pygame = self._pygame
         surface = pygame.display.get_surface()
-        image = self._painter.render(frame, surface.get_size())
+        size = surface.get_size()
+        columns, rows = self._painter.grid_size(*size)
+        # A resize can land while the scene is still drawing the previous grid.
+        if frame.width > columns or frame.height > rows:
+            return
+        image = self._painter.render(frame, size)
         surface.blit(pygame.image.frombytes(image.tobytes(), image.size, "RGB"), (0, 0))
         pygame.display.flip()

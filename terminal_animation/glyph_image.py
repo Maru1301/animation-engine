@@ -95,10 +95,28 @@ class GlyphImage:
                 if glow_layer is not None:
                     glow_layer.paste(ink, box, mask)
         if glow_layer is not None:
-            blur = glow_layer.filter(self._filter.GaussianBlur(radius=cw * .55))
-            result = self._image.blend(result, self._chops.add(result, blur), self.glow * .60)
+            result = self._apply_glow(result, glow_layer)
         if self.overlays:
             draw = self._draw.Draw(result)
             for index, text in enumerate(self.overlays, start=1):
                 draw.text((cw, ch * index), text, _FOREGROUND, font=self._font, anchor="ls")
         return result
+
+    def _apply_glow(self, image, light):
+        bounds = light.getbbox()
+        if bounds is None:
+            return image
+        radius = self.cell_width * .55
+        # Leave a black apron beyond the support of Pillow's three box passes.
+        padding = ceil(4 * radius) + 3
+        x0, y0, x1, y1 = bounds
+        box = (max(0, x0 - padding), max(0, y0 - padding),
+               min(image.width, x1 + padding), min(image.height, y1 + padding))
+        area = (box[2] - box[0]) * (box[3] - box[1])
+        if area >= image.width * image.height * .85:
+            blur = light.filter(self._filter.GaussianBlur(radius))
+            return self._image.blend(image, self._chops.add(image, blur), self.glow * .60)
+        base = image.crop(box)
+        blur = light.crop(box).filter(self._filter.GaussianBlur(radius))
+        image.paste(self._image.blend(base, self._chops.add(base, blur), self.glow * .60), box)
+        return image

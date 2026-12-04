@@ -291,6 +291,47 @@ The [growth](captures/m3-growth.png) and [bloom](captures/m3-bloom.png)
 demos use the same timeline and point renderer. The strips show 0.75,
 1.85, and 3.50 seconds at 48 by 28 cells.
 
+## Measure performance
+
+Run the benchmark from the project folder with NumPy installed. Glyph
+mode also needs Pillow.
+
+```powershell
+python -m benchmarks.benchmark christmas-m4 --quality high --width 240 --height 80
+python -m benchmarks.benchmark rose-bouquet --quality medium --start 1.8 --width 144 --height 44
+python -m benchmarks.benchmark rose-bouquet --backend glyph --width 1080 --height 1920 --glow 0.18 --start 5.3
+```
+
+For ANSI, width and height are character cells. For glyph output they
+are pixels. The benchmark advances the scene in fixed 1/30-second
+increments after warmup. It reports median and 95th-percentile times for
+geometry updates, the point renderer, and presentation. ANSI presentation
+includes encoding into a memory sink. Glyph presentation includes Pillow
+drawing and RGB conversion. Reported FPS is uncapped and excludes terminal
+or window display throughput.
+
+The Windows comparison alternated 24 frames per version in a single
+process after six warmup frames per version. Values are median wall-clock
+milliseconds. The runner was under variable load.
+
+| Workload | Geometry, M6 → M7 | Point renderer, M6 → M7 | Presentation, M6 → M7 | Total, M6 → M7 |
+| --- | ---: | ---: | ---: | ---: |
+| Christmas high, 240 by 80 ANSI cells | 76 → 54 | 461 → 383 | 59 → 81 | 672 → 569 |
+| Roses medium, 1080 by 1920 glyphs with glow | 17 → 15 | 35 → 22 | 579 → 472 | 664 → 514 |
+
+The full-frame medians are measured independently of the per-stage
+medians. Both workloads remained above the 33.3 ms frame budget in this
+run.
+
+For live playback, use a smaller grid or a lower supported quality preset
+if frames miss the 30 FPS budget. For a tall graphical preview, glow is
+optional and defaults to zero. Enable it on exports when you want a halo.
+
+M7 reproduced the [landscape Christmas PNG](captures/m6/christmas-landscape.png)
+and [portrait rose PNG](captures/m6/rose-portrait.png) byte for byte.
+ANSI output also matched the M6 reference at 80 by 28, 144 by 44, and
+240 by 80 cells for the sampled torus, M3 bloom, Christmas, and rose frames.
+
 ## Run tests
 
 ```powershell
