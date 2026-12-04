@@ -1,6 +1,6 @@
 # M8 implementation roadmap
 
-M8.0 produces the [visual audit](m8-visual-audit.md), [baseline manifest](../captures/m8-baseline/manifest.json), and [design guidelines](m8-visual-guidelines.md). M8.1-A and M8.1-B are approved. M8.1-C is ready for human review. M8.2 through M8.4 are pending. The baseline production source is `ef580ca`.
+M8.0 produces the [visual audit](m8-visual-audit.md), [baseline manifest](../captures/m8-baseline/manifest.json), and [design guidelines](m8-visual-guidelines.md). M8.1 is approved and complete. M8.2 is ready for human review. M8.3 and M8.4 are pending. The baseline production source is `ef580ca`.
 
 ## M8.1 — Controlled shared-renderer experiments
 
@@ -8,7 +8,7 @@ The [M8.1-A coverage experiment](m8.1-a-coverage-experiment.md) is approved. Sam
 
 The [M8.1-B glyph experiment](m8.1-b-glyph-experiment.md) is approved. The live renderer retains handwritten palettes and deterministic absolute-time rendering. Font coverage calibration remains an offline material-authoring and diagnostic tool. The perceptual lookup and fixed dither were rejected. Revisit either approach only with new evidence.
 
-The [M8.1-C lighting experiment](m8.1-c-lighting-experiment.md) tested material response first. The shared shoulder removed clipped output highlights and weakened some focal accents. The recommendation keeps the shared renderer and carries the material findings into the scene passes.
+The [M8.1-C lighting experiment](m8.1-c-lighting-experiment.md) tested material response first. The shared shoulder removed clipped output highlights and weakened some focal accents. The approved decision keeps the shared renderer, carries material guidance into the scene passes, and retains the shoulder as a diagnostic. The A1, A2, glyph and lighting artifacts remain available.
 
 The table records the original investigation criteria for the completed M8.1 experiments.
 
@@ -18,9 +18,11 @@ The table records the original investigation criteria for the completed M8.1 exp
 | P2. Repeated glyph bands on the torus and noisy substitution during motion | Index-based density on handwritten ramps, one point per cell, and changing visibility winners. Shared glyph mapping and font-dependent presentation. | Compare a measured Consolas ink-coverage ramp with the existing ramp under the same colors and normals. Test a fixed spatial pattern only if hard bands remain. Use the existing material ramps as opt-in comparison inputs. | More consistent perceived density, quieter transitions, and preserved small contour marks. Lookup cost should be small. Additional dithering can raise glyph churn or introduce a visible lattice. | Lock the torus camera and sample times. Inspect native-size ANSI and PNG frames, measure stable-owner glyph changes, and review moving bands. Repeat in a second terminal font to distinguish renderer gains from a Consolas-only match. |
 | P3. Similar brightness among the star, lettering, and ornaments | Scene material values feed a hard shared RGB clip before sRGB conversion. Scope starts in scene materials. A shared highlight curve is conditional. | Compare a small material exposure and roughness pass first. If the rounded torus highlight also loses structure, test hue-preserving highlight compression as a separate shared experiment. | Better material separation with some headroom for bright edges. Exposure tuning is cheap. Per-sample tone mapping adds work and could dull small highlights. | Inspect highlight shape and clipped channels at the same camera and times. Compare artwork at native cells and its intended scaled output. Keep the change only when it improves the lighting without flattening dark detail. |
 
-The decision gate after M8.1-C is human review. The next scene passes apply the accepted evidence to Christmas and rose artistry.
+M8.1 is closed. Reopen a shared-renderer experiment only when new evidence demonstrates a significant limitation.
 
 ## M8.2 — Christmas artistic refinement
+
+The new `christmas-m8` scene is ready for review. The scope and evidence are documented in the [M8.2 refinement report](m8.2-christmas-refinement.md). The table records the initial artistic priorities.
 
 | Priority and observed problem | Likely cause and scope | Proposed experiment | Expected visual result and performance risk | Verification |
 | --- | --- | --- | --- | --- |

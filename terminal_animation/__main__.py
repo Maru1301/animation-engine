@@ -14,7 +14,7 @@ from .graphics3d.frame import write_png
 from .renderer import TerminalRenderer
 
 
-_ASCII_CHRISTMAS = {"christmas-v3", "christmas-v4", "christmas-m4"}
+_ASCII_CHRISTMAS = {"christmas-v3", "christmas-v4", "christmas-m4", "christmas-m8"}
 _ASCII_CAPTURES = _ASCII_CHRISTMAS | NUMPY_ANIMATIONS
 
 

@@ -39,6 +39,7 @@ If your installation exposes the Windows Python launcher, you can use `py -3.11 
 | High-definition 3D ASCII Christmas scene | `christmas-v3` |
 | Sculpted pine and foreground greeting preview | `christmas-v4` |
 | Progressively growing Christmas tree on the shared point renderer (NumPy) | `christmas-m4` |
+| Refined procedural Christmas pine and orbital greeting (NumPy) | `christmas-m8` |
 | Blooming rose bouquet with animated lettering (NumPy) | `rose-bouquet` |
 
 The Christmas scenes and NumPy demos default to 30 FPS. The other animations default to 45 FPS. Use `--fps` with an integer from 30 through 60. Color detection uses true color when Windows Terminal or `COLORTERM` advertises support and otherwise uses ANSI 256-color. Set `--color 256` or `--color truecolor` to override detection.
@@ -158,6 +159,27 @@ The [narrow frame](captures/rose-bouquet/narrow.png) uses medium quality
 at 80 by 28. The [large frame](captures/rose-bouquet/hd.png) uses ultra
 at 240 by 80.
 
+## Refined Christmas scene
+
+`christmas-m8` uses a seeded tree of primary boughs and secondary shoots,
+a lower orbit for extruded gold lettering, and brief sparkle bursts.
+Use `christmas-m4` for the original composition.
+
+```powershell
+python main.py --animation christmas-m8 --fps 30
+python main.py --animation christmas-m8 --capture merry.ans --columns 144 --rows 44 --time 6.3
+python main.py --animation christmas-m8 --export merry.mp4 --width 1080 --height 1920 --font-size 15 --frames 600 --fps 24
+```
+
+The scene uses NumPy. Graphical export uses Pillow, and MP4 requires
+FFmpeg with libx264. Start at 144 × 44 cells or larger for the greeting.
+Use `--quality medium` for lower render cost. Captures and exports pin the
+selected preset.
+
+[Refinement report](docs/m8.2-christmas-refinement.md) ·
+[Portrait still](captures/m8.2/portrait.png) ·
+[25-second portrait animation](captures/m8.2/portrait.mp4)
+
 ## Graphical playback and offline export
 
 Install the optional packages for graphical output. Pillow draws the glyphs
@@ -188,7 +210,7 @@ Put FFmpeg on `PATH` or pass `--ffmpeg PATH`. The existing `--capture`
 option exports the ANSI and text formats.
 
 Pixel export supports `torus-3d`, `m3-growth`, `m3-bloom`,
-`christmas-v3`, `christmas-v4`, `christmas-m4`, and `rose-bouquet`.
+`christmas-v3`, `christmas-v4`, `christmas-m4`, `christmas-m8`, and `rose-bouquet`.
 Inspect the [landscape Christmas PNG](captures/m6/christmas-landscape.png),
 [portrait rose PNG](captures/m6/rose-portrait.png), and
 [portrait MP4](captures/m6/rose-portrait.mp4).
