@@ -1,0 +1,1469 @@
+{
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "pillow": "13.0.0",
+  "font": [
+    "Consolas",
+    "Regular"
+  ],
+  "seed": 517,
+  "native_grid": [
+    72,
+    44
+  ],
+  "high_grid": [
+    144,
+    88
+  ],
+  "roses": {
+    "m84": {
+      "petal_samples": 5796,
+      "fixture_samples": 695,
+      "petals": 18,
+      "views": {
+        "bud": {
+          "top": {
+            "native": {
+              "owned_cells": 315,
+              "petals_with_six_owned_cells": 17,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                7.7,
+                3.72
+              ],
+              "median_projected_lip_thickness_cells": 1.6,
+              "median_lip_view_cosine": 0.48
+            },
+            "high": {
+              "owned_cells": 1092,
+              "petals_with_six_owned_cells": 18,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                15.39,
+                7.62
+              ],
+              "median_projected_lip_thickness_cells": 3.28,
+              "median_lip_view_cosine": 0.48
+            },
+            "ansi_sha256": "693b0aa5655e3919d020f5d10e5f8a5926275008611eb291952d33c6ac1d97c7"
+          },
+          "front": {
+            "native": {
+              "owned_cells": 274,
+              "petals_with_six_owned_cells": 8,
+              "petals_with_owned_cells": 10,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                8.48,
+                3.52
+              ],
+              "median_projected_lip_thickness_cells": 2.56,
+              "median_lip_view_cosine": 0.39
+            },
+            "high": {
+              "owned_cells": 959,
+              "petals_with_six_owned_cells": 15,
+              "petals_with_owned_cells": 17,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                14.74,
+                6.13
+              ],
+              "median_projected_lip_thickness_cells": 3.97,
+              "median_lip_view_cosine": 0.47
+            },
+            "ansi_sha256": "402692e7e852c8d206edb6828cd9af986a5788c2b314766160c2588d828a905a"
+          },
+          "side": {
+            "native": {
+              "owned_cells": 259,
+              "petals_with_six_owned_cells": 6,
+              "petals_with_owned_cells": 9,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                10.82,
+                3.48
+              ],
+              "median_projected_lip_thickness_cells": 2.73,
+              "median_lip_view_cosine": 0.6
+            },
+            "high": {
+              "owned_cells": 914,
+              "petals_with_six_owned_cells": 13,
+              "petals_with_owned_cells": 17,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                18.88,
+                6.29
+              ],
+              "median_projected_lip_thickness_cells": 4.09,
+              "median_lip_view_cosine": 0.6
+            },
+            "ansi_sha256": "6e7282321815cee1f65f797b85ec39ce8752ffb427dc43ffbd42ab1ec1f5d336"
+          },
+          "quarter": {
+            "native": {
+              "owned_cells": 291,
+              "petals_with_six_owned_cells": 11,
+              "petals_with_owned_cells": 14,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                10.17,
+                3.93
+              ],
+              "median_projected_lip_thickness_cells": 2.38,
+              "median_lip_view_cosine": 0.42
+            },
+            "high": {
+              "owned_cells": 1016,
+              "petals_with_six_owned_cells": 17,
+              "petals_with_owned_cells": 17,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                17.06,
+                6.76
+              ],
+              "median_projected_lip_thickness_cells": 4.07,
+              "median_lip_view_cosine": 0.42
+            },
+            "ansi_sha256": "1190eed498ecd2900e50e0a7d0a0eae37b964e11aef80e63f581d588afa16f4f"
+          }
+        },
+        "partial": {
+          "top": {
+            "native": {
+              "owned_cells": 610,
+              "petals_with_six_owned_cells": 18,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                8.92,
+                4.4
+              ],
+              "median_projected_lip_thickness_cells": 0.92,
+              "median_lip_view_cosine": 0.43
+            },
+            "high": {
+              "owned_cells": 1833,
+              "petals_with_six_owned_cells": 18,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                17.83,
+                8.81
+              ],
+              "median_projected_lip_thickness_cells": 1.84,
+              "median_lip_view_cosine": 0.43
+            },
+            "ansi_sha256": "6f0088ba11c3491fa1be32db81bb2318abf3523faf53190fb9feaf6ee37e4461"
+          },
+          "front": {
+            "native": {
+              "owned_cells": 274,
+              "petals_with_six_owned_cells": 12,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                8.95,
+                3.15
+              ],
+              "median_projected_lip_thickness_cells": 1.11,
+              "median_lip_view_cosine": 0.65
+            },
+            "high": {
+              "owned_cells": 958,
+              "petals_with_six_owned_cells": 18,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                16.97,
+                5.56
+              ],
+              "median_projected_lip_thickness_cells": 2.15,
+              "median_lip_view_cosine": 0.64
+            },
+            "ansi_sha256": "61d59c00a95e8f266f9f9f1363757a1cc130ff1e2b395f40d6e404ee57a18987"
+          },
+          "side": {
+            "native": {
+              "owned_cells": 275,
+              "petals_with_six_owned_cells": 9,
+              "petals_with_owned_cells": 14,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                10.05,
+                3.09
+              ],
+              "median_projected_lip_thickness_cells": 0.94,
+              "median_lip_view_cosine": 0.66
+            },
+            "high": {
+              "owned_cells": 947,
+              "petals_with_six_owned_cells": 15,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                16.47,
+                5.12
+              ],
+              "median_projected_lip_thickness_cells": 1.88,
+              "median_lip_view_cosine": 0.66
+            },
+            "ansi_sha256": "28a6d272a1ac92a5d61cd81b8025f9b4ca954c27b912e583401c888cff26cd2c"
+          },
+          "quarter": {
+            "native": {
+              "owned_cells": 384,
+              "petals_with_six_owned_cells": 18,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                9.88,
+                3.47
+              ],
+              "median_projected_lip_thickness_cells": 0.91,
+              "median_lip_view_cosine": 0.42
+            },
+            "high": {
+              "owned_cells": 1287,
+              "petals_with_six_owned_cells": 18,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                19.77,
+                6.95
+              ],
+              "median_projected_lip_thickness_cells": 1.82,
+              "median_lip_view_cosine": 0.42
+            },
+            "ansi_sha256": "924700571a21c77b300cb30756d084b8961fa55cafdc9bc0b0590e1341509724"
+          }
+        },
+        "open": {
+          "top": {
+            "native": {
+              "owned_cells": 846,
+              "petals_with_six_owned_cells": 18,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                11.12,
+                5.97
+              ],
+              "median_projected_lip_thickness_cells": 1.04,
+              "median_lip_view_cosine": 0.39
+            },
+            "high": {
+              "owned_cells": 2362,
+              "petals_with_six_owned_cells": 18,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                22.24,
+                11.94
+              ],
+              "median_projected_lip_thickness_cells": 2.08,
+              "median_lip_view_cosine": 0.39
+            },
+            "ansi_sha256": "44b25335c68528c77c2a93fd3bd31f3f84d47d2da70f988805281b8672cd324a"
+          },
+          "front": {
+            "native": {
+              "owned_cells": 434,
+              "petals_with_six_owned_cells": 14,
+              "petals_with_owned_cells": 16,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                9.75,
+                5.64
+              ],
+              "median_projected_lip_thickness_cells": 2.57,
+              "median_lip_view_cosine": 0.48
+            },
+            "high": {
+              "owned_cells": 1331,
+              "petals_with_six_owned_cells": 17,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                22.69,
+                8.84
+              ],
+              "median_projected_lip_thickness_cells": 3.84,
+              "median_lip_view_cosine": 0.49
+            },
+            "ansi_sha256": "1d96ecb2198d6f1e44fb49a6cc873b1af78cf65e945bbc59c1bc6120cfbf5992"
+          },
+          "side": {
+            "native": {
+              "owned_cells": 405,
+              "petals_with_six_owned_cells": 10,
+              "petals_with_owned_cells": 17,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                12.14,
+                5.31
+              ],
+              "median_projected_lip_thickness_cells": 2.85,
+              "median_lip_view_cosine": 0.52
+            },
+            "high": {
+              "owned_cells": 1225,
+              "petals_with_six_owned_cells": 17,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                21.94,
+                8.9
+              ],
+              "median_projected_lip_thickness_cells": 4.46,
+              "median_lip_view_cosine": 0.51
+            },
+            "ansi_sha256": "8131a153ac3dbf0e9cc4c0368c7957ef137d6e2256104597d1a06ae3b0ec4cf7"
+          },
+          "quarter": {
+            "native": {
+              "owned_cells": 601,
+              "petals_with_six_owned_cells": 18,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                12.68,
+                5.8
+              ],
+              "median_projected_lip_thickness_cells": 1.89,
+              "median_lip_view_cosine": 0.5
+            },
+            "high": {
+              "owned_cells": 1807,
+              "petals_with_six_owned_cells": 18,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                25.35,
+                11.6
+              ],
+              "median_projected_lip_thickness_cells": 3.77,
+              "median_lip_view_cosine": 0.5
+            },
+            "ansi_sha256": "5514f014fe7cd330b289e2679d5ea36e254db49e8fe688dc36b532bbfeee7e58"
+          }
+        }
+      }
+    },
+    "a": {
+      "petal_samples": 5900,
+      "fixture_samples": 695,
+      "petals": 23,
+      "views": {
+        "bud": {
+          "top": {
+            "native": {
+              "owned_cells": 250,
+              "petals_with_six_owned_cells": 17,
+              "petals_with_owned_cells": 22,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                10.54,
+                3.41
+              ],
+              "median_projected_lip_thickness_cells": 1.77,
+              "median_lip_view_cosine": 0.63
+            },
+            "high": {
+              "owned_cells": 902,
+              "petals_with_six_owned_cells": 23,
+              "petals_with_owned_cells": 23,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                19.71,
+                6.83
+              ],
+              "median_projected_lip_thickness_cells": 3.5,
+              "median_lip_view_cosine": 0.62
+            },
+            "ansi_sha256": "939b16d26deb83fcbeb2630c41c0cb8470a9b91ef94a20bea4dc22f2411daa38"
+          },
+          "front": {
+            "native": {
+              "owned_cells": 231,
+              "petals_with_six_owned_cells": 7,
+              "petals_with_owned_cells": 10,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                7.92,
+                3.39
+              ],
+              "median_projected_lip_thickness_cells": 2.22,
+              "median_lip_view_cosine": 0.51
+            },
+            "high": {
+              "owned_cells": 846,
+              "petals_with_six_owned_cells": 13,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                19.27,
+                6.36
+              ],
+              "median_projected_lip_thickness_cells": 4.03,
+              "median_lip_view_cosine": 0.6
+            },
+            "ansi_sha256": "f0baf7215536cc33dc4db9e900a57534e0a66655ad96fd4270e7f61a0cc46bac"
+          },
+          "side": {
+            "native": {
+              "owned_cells": 241,
+              "petals_with_six_owned_cells": 7,
+              "petals_with_owned_cells": 10,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                9.03,
+                3.1
+              ],
+              "median_projected_lip_thickness_cells": 1.73,
+              "median_lip_view_cosine": 0.49
+            },
+            "high": {
+              "owned_cells": 876,
+              "petals_with_six_owned_cells": 14,
+              "petals_with_owned_cells": 21,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                12.12,
+                6.11
+              ],
+              "median_projected_lip_thickness_cells": 4.21,
+              "median_lip_view_cosine": 0.46
+            },
+            "ansi_sha256": "bf4a33c2a21eef353373d77a40a3fc5e6daebc9bd8d6eef1de92593dbcfb67a4"
+          },
+          "quarter": {
+            "native": {
+              "owned_cells": 222,
+              "petals_with_six_owned_cells": 8,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                8.92,
+                3.28
+              ],
+              "median_projected_lip_thickness_cells": 2.27,
+              "median_lip_view_cosine": 0.68
+            },
+            "high": {
+              "owned_cells": 826,
+              "petals_with_six_owned_cells": 19,
+              "petals_with_owned_cells": 22,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                16.52,
+                6.8
+              ],
+              "median_projected_lip_thickness_cells": 4.25,
+              "median_lip_view_cosine": 0.59
+            },
+            "ansi_sha256": "d4720330410803c191ae7a0577addeb1b73404071b4a2579824be5ef84afdf66"
+          }
+        },
+        "partial": {
+          "top": {
+            "native": {
+              "owned_cells": 554,
+              "petals_with_six_owned_cells": 23,
+              "petals_with_owned_cells": 23,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                11.93,
+                5.48
+              ],
+              "median_projected_lip_thickness_cells": 1.37,
+              "median_lip_view_cosine": 0.46
+            },
+            "high": {
+              "owned_cells": 1818,
+              "petals_with_six_owned_cells": 23,
+              "petals_with_owned_cells": 23,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                23.87,
+                10.95
+              ],
+              "median_projected_lip_thickness_cells": 2.73,
+              "median_lip_view_cosine": 0.46
+            },
+            "ansi_sha256": "b9d438845de48175d5262e105d884ebd0828f68e2cc6c037b1f081c61d58cd9f"
+          },
+          "front": {
+            "native": {
+              "owned_cells": 309,
+              "petals_with_six_owned_cells": 12,
+              "petals_with_owned_cells": 14,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                11.44,
+                3.07
+              ],
+              "median_projected_lip_thickness_cells": 1.4,
+              "median_lip_view_cosine": 0.52
+            },
+            "high": {
+              "owned_cells": 1116,
+              "petals_with_six_owned_cells": 19,
+              "petals_with_owned_cells": 22,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                21.48,
+                5.85
+              ],
+              "median_projected_lip_thickness_cells": 2.93,
+              "median_lip_view_cosine": 0.51
+            },
+            "ansi_sha256": "96e103dae190330c397d099a7eed9c9c8b5c56ac52f6ecbec36213c1da6561f7"
+          },
+          "side": {
+            "native": {
+              "owned_cells": 310,
+              "petals_with_six_owned_cells": 8,
+              "petals_with_owned_cells": 15,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                15.41,
+                2.57
+              ],
+              "median_projected_lip_thickness_cells": 1.27,
+              "median_lip_view_cosine": 0.44
+            },
+            "high": {
+              "owned_cells": 1118,
+              "petals_with_six_owned_cells": 21,
+              "petals_with_owned_cells": 23,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                21.74,
+                5.72
+              ],
+              "median_projected_lip_thickness_cells": 2.92,
+              "median_lip_view_cosine": 0.48
+            },
+            "ansi_sha256": "191e5b83775cdb1c6de9fc76eb472282b1f0df1055393ca4e55622b60152e04c"
+          },
+          "quarter": {
+            "native": {
+              "owned_cells": 343,
+              "petals_with_six_owned_cells": 15,
+              "petals_with_owned_cells": 21,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                13.1,
+                3.31
+              ],
+              "median_projected_lip_thickness_cells": 1.2,
+              "median_lip_view_cosine": 0.59
+            },
+            "high": {
+              "owned_cells": 1230,
+              "petals_with_six_owned_cells": 21,
+              "petals_with_owned_cells": 23,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                24.49,
+                6.87
+              ],
+              "median_projected_lip_thickness_cells": 2.64,
+              "median_lip_view_cosine": 0.51
+            },
+            "ansi_sha256": "b01eee8822f37f1b65ca18a87117c3214dec40b330438c80702901ed37c1a2ad"
+          }
+        },
+        "open": {
+          "top": {
+            "native": {
+              "owned_cells": 1029,
+              "petals_with_six_owned_cells": 23,
+              "petals_with_owned_cells": 23,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                17.7,
+                7.84
+              ],
+              "median_projected_lip_thickness_cells": 1.6,
+              "median_lip_view_cosine": 0.56
+            },
+            "high": {
+              "owned_cells": 2809,
+              "petals_with_six_owned_cells": 23,
+              "petals_with_owned_cells": 23,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                35.4,
+                15.67
+              ],
+              "median_projected_lip_thickness_cells": 3.19,
+              "median_lip_view_cosine": 0.56
+            },
+            "ansi_sha256": "d61b0f91169c2f09e5ff25f65e12d5bdbf964cb1ad892fc0cc93ef76274fb17c"
+          },
+          "front": {
+            "native": {
+              "owned_cells": 493,
+              "petals_with_six_owned_cells": 14,
+              "petals_with_owned_cells": 18,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                17.09,
+                4.32
+              ],
+              "median_projected_lip_thickness_cells": 2.07,
+              "median_lip_view_cosine": 0.4
+            },
+            "high": {
+              "owned_cells": 1544,
+              "petals_with_six_owned_cells": 22,
+              "petals_with_owned_cells": 23,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                34.19,
+                7.54
+              ],
+              "median_projected_lip_thickness_cells": 4.0,
+              "median_lip_view_cosine": 0.44
+            },
+            "ansi_sha256": "d985d0388c5a314ebeb0629cbac977052ccfb62d44a55174bbb1f3e359f13099"
+          },
+          "side": {
+            "native": {
+              "owned_cells": 488,
+              "petals_with_six_owned_cells": 13,
+              "petals_with_owned_cells": 19,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                17.19,
+                3.97
+              ],
+              "median_projected_lip_thickness_cells": 1.93,
+              "median_lip_view_cosine": 0.39
+            },
+            "high": {
+              "owned_cells": 1522,
+              "petals_with_six_owned_cells": 21,
+              "petals_with_owned_cells": 23,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                28.48,
+                7.71
+              ],
+              "median_projected_lip_thickness_cells": 3.85,
+              "median_lip_view_cosine": 0.39
+            },
+            "ansi_sha256": "130125fc316349b606ae284bb45ccaecc2494222b1873d532215c72f11489e6b"
+          },
+          "quarter": {
+            "native": {
+              "owned_cells": 644,
+              "petals_with_six_owned_cells": 21,
+              "petals_with_owned_cells": 21,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                17.47,
+                4.85
+              ],
+              "median_projected_lip_thickness_cells": 2.07,
+              "median_lip_view_cosine": 0.48
+            },
+            "high": {
+              "owned_cells": 1900,
+              "petals_with_six_owned_cells": 23,
+              "petals_with_owned_cells": 23,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                36.36,
+                9.44
+              ],
+              "median_projected_lip_thickness_cells": 4.07,
+              "median_lip_view_cosine": 0.48
+            },
+            "ansi_sha256": "3920ac4cf003d3a9b9476240c994a636ec19ce15f053aeb4e8dd6df66f932836"
+          }
+        }
+      }
+    },
+    "b": {
+      "petal_samples": 5794,
+      "fixture_samples": 695,
+      "petals": 26,
+      "views": {
+        "bud": {
+          "top": {
+            "native": {
+              "owned_cells": 255,
+              "petals_with_six_owned_cells": 15,
+              "petals_with_owned_cells": 24,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                9.71,
+                4.66
+              ],
+              "median_projected_lip_thickness_cells": 2.09,
+              "median_lip_view_cosine": 0.61
+            },
+            "high": {
+              "owned_cells": 939,
+              "petals_with_six_owned_cells": 26,
+              "petals_with_owned_cells": 26,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                18.93,
+                8.73
+              ],
+              "median_projected_lip_thickness_cells": 3.65,
+              "median_lip_view_cosine": 0.61
+            },
+            "ansi_sha256": "cbdf91369699134c6f274deaedfdd4293c2d568432684bc50ca37ff5a1a98daf"
+          },
+          "front": {
+            "native": {
+              "owned_cells": 233,
+              "petals_with_six_owned_cells": 9,
+              "petals_with_owned_cells": 16,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                10.19,
+                3.24
+              ],
+              "median_projected_lip_thickness_cells": 2.26,
+              "median_lip_view_cosine": 0.53
+            },
+            "high": {
+              "owned_cells": 850,
+              "petals_with_six_owned_cells": 17,
+              "petals_with_owned_cells": 24,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                18.08,
+                6.64
+              ],
+              "median_projected_lip_thickness_cells": 4.59,
+              "median_lip_view_cosine": 0.48
+            },
+            "ansi_sha256": "29be8d38e72dd16728826ce26b695e1d339d69f02dc26d6de62f724f931dff1c"
+          },
+          "side": {
+            "native": {
+              "owned_cells": 239,
+              "petals_with_six_owned_cells": 8,
+              "petals_with_owned_cells": 12,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                8.15,
+                3.08
+              ],
+              "median_projected_lip_thickness_cells": 2.2,
+              "median_lip_view_cosine": 0.48
+            },
+            "high": {
+              "owned_cells": 881,
+              "petals_with_six_owned_cells": 17,
+              "petals_with_owned_cells": 22,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                14.32,
+                6.61
+              ],
+              "median_projected_lip_thickness_cells": 4.84,
+              "median_lip_view_cosine": 0.48
+            },
+            "ansi_sha256": "20e6fd56531440aa388cdb31c56538dac47e1a4b777fa758b0face69dfa588fd"
+          },
+          "quarter": {
+            "native": {
+              "owned_cells": 241,
+              "petals_with_six_owned_cells": 9,
+              "petals_with_owned_cells": 20,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                9.29,
+                3.98
+              ],
+              "median_projected_lip_thickness_cells": 2.15,
+              "median_lip_view_cosine": 0.73
+            },
+            "high": {
+              "owned_cells": 876,
+              "petals_with_six_owned_cells": 22,
+              "petals_with_owned_cells": 25,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                15.34,
+                7.14
+              ],
+              "median_projected_lip_thickness_cells": 4.34,
+              "median_lip_view_cosine": 0.54
+            },
+            "ansi_sha256": "05eccd64c4e38050298797cc67381df1625ecd2f6ec5387de95a9e7f39a61d26"
+          }
+        },
+        "partial": {
+          "top": {
+            "native": {
+              "owned_cells": 620,
+              "petals_with_six_owned_cells": 25,
+              "petals_with_owned_cells": 26,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                10.5,
+                5.94
+              ],
+              "median_projected_lip_thickness_cells": 1.26,
+              "median_lip_view_cosine": 0.48
+            },
+            "high": {
+              "owned_cells": 1918,
+              "petals_with_six_owned_cells": 26,
+              "petals_with_owned_cells": 26,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                20.71,
+                11.48
+              ],
+              "median_projected_lip_thickness_cells": 2.53,
+              "median_lip_view_cosine": 0.49
+            },
+            "ansi_sha256": "de89d041e63cb7c9b3a05febc3bbf932cf8317e9d738cc0df7fae093944d6abe"
+          },
+          "front": {
+            "native": {
+              "owned_cells": 319,
+              "petals_with_six_owned_cells": 10,
+              "petals_with_owned_cells": 20,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                12.01,
+                3.05
+              ],
+              "median_projected_lip_thickness_cells": 1.32,
+              "median_lip_view_cosine": 0.5
+            },
+            "high": {
+              "owned_cells": 1160,
+              "petals_with_six_owned_cells": 22,
+              "petals_with_owned_cells": 26,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                19.58,
+                6.36
+              ],
+              "median_projected_lip_thickness_cells": 3.2,
+              "median_lip_view_cosine": 0.45
+            },
+            "ansi_sha256": "b79f3dd00e3aaa633145dcf0810c40c8448a232a72c296de990277e1415b276d"
+          },
+          "side": {
+            "native": {
+              "owned_cells": 338,
+              "petals_with_six_owned_cells": 13,
+              "petals_with_owned_cells": 16,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                11.99,
+                2.96
+              ],
+              "median_projected_lip_thickness_cells": 1.41,
+              "median_lip_view_cosine": 0.44
+            },
+            "high": {
+              "owned_cells": 1197,
+              "petals_with_six_owned_cells": 21,
+              "petals_with_owned_cells": 25,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                15.68,
+                5.93
+              ],
+              "median_projected_lip_thickness_cells": 3.0,
+              "median_lip_view_cosine": 0.44
+            },
+            "ansi_sha256": "d569efd9afb71bc6aeea669c2ec8fe8ac39332f06c68972fb8cb0df77d450d8f"
+          },
+          "quarter": {
+            "native": {
+              "owned_cells": 385,
+              "petals_with_six_owned_cells": 16,
+              "petals_with_owned_cells": 22,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                13.23,
+                3.93
+              ],
+              "median_projected_lip_thickness_cells": 1.34,
+              "median_lip_view_cosine": 0.53
+            },
+            "high": {
+              "owned_cells": 1340,
+              "petals_with_six_owned_cells": 24,
+              "petals_with_owned_cells": 26,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                20.91,
+                7.28
+              ],
+              "median_projected_lip_thickness_cells": 2.74,
+              "median_lip_view_cosine": 0.51
+            },
+            "ansi_sha256": "84d11ca9922b4d50c3bb617a29eefc1b7c1a5b5930a99fa59130d6c4bd978130"
+          }
+        },
+        "open": {
+          "top": {
+            "native": {
+              "owned_cells": 1133,
+              "petals_with_six_owned_cells": 26,
+              "petals_with_owned_cells": 26,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                18.1,
+                8.6
+              ],
+              "median_projected_lip_thickness_cells": 1.63,
+              "median_lip_view_cosine": 0.65
+            },
+            "high": {
+              "owned_cells": 2877,
+              "petals_with_six_owned_cells": 26,
+              "petals_with_owned_cells": 26,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                36.19,
+                17.21
+              ],
+              "median_projected_lip_thickness_cells": 3.26,
+              "median_lip_view_cosine": 0.65
+            },
+            "ansi_sha256": "e8143ad3884df858bdb629ce686ef1448c988ea62cd94cc94a43992160e07fc8"
+          },
+          "front": {
+            "native": {
+              "owned_cells": 593,
+              "petals_with_six_owned_cells": 20,
+              "petals_with_owned_cells": 22,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                15.26,
+                4.55
+              ],
+              "median_projected_lip_thickness_cells": 2.09,
+              "median_lip_view_cosine": 0.43
+            },
+            "high": {
+              "owned_cells": 1788,
+              "petals_with_six_owned_cells": 26,
+              "petals_with_owned_cells": 26,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                34.19,
+                8.89
+              ],
+              "median_projected_lip_thickness_cells": 4.11,
+              "median_lip_view_cosine": 0.44
+            },
+            "ansi_sha256": "91950c3e4ebc83cebbe107638cde0af0f57c349e4cf74b37db3f41551a1c1f79"
+          },
+          "side": {
+            "native": {
+              "owned_cells": 613,
+              "petals_with_six_owned_cells": 18,
+              "petals_with_owned_cells": 22,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                16.02,
+                4.63
+              ],
+              "median_projected_lip_thickness_cells": 2.25,
+              "median_lip_view_cosine": 0.39
+            },
+            "high": {
+              "owned_cells": 1816,
+              "petals_with_six_owned_cells": 26,
+              "petals_with_owned_cells": 26,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                32.79,
+                8.42
+              ],
+              "median_projected_lip_thickness_cells": 4.32,
+              "median_lip_view_cosine": 0.41
+            },
+            "ansi_sha256": "18191d2cf9b376efc1250bcce287b6d500955f0279f09aa1be5a30b656e449c1"
+          },
+          "quarter": {
+            "native": {
+              "owned_cells": 782,
+              "petals_with_six_owned_cells": 21,
+              "petals_with_owned_cells": 24,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                16.56,
+                5.37
+              ],
+              "median_projected_lip_thickness_cells": 2.11,
+              "median_lip_view_cosine": 0.48
+            },
+            "high": {
+              "owned_cells": 2127,
+              "petals_with_six_owned_cells": 26,
+              "petals_with_owned_cells": 26,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                33.29,
+                10.83
+              ],
+              "median_projected_lip_thickness_cells": 3.87,
+              "median_lip_view_cosine": 0.45
+            },
+            "ansi_sha256": "6d316cec11c6ad4a417ea1c57da5d14156ed2f2057f1f6a51fa3c8188c0d759b"
+          }
+        }
+      }
+    },
+    "c": {
+      "petal_samples": 5817,
+      "fixture_samples": 695,
+      "petals": 35,
+      "views": {
+        "bud": {
+          "top": {
+            "native": {
+              "owned_cells": 295,
+              "petals_with_six_owned_cells": 14,
+              "petals_with_owned_cells": 30,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                7.81,
+                4.74
+              ],
+              "median_projected_lip_thickness_cells": 2.1,
+              "median_lip_view_cosine": 0.54
+            },
+            "high": {
+              "owned_cells": 1050,
+              "petals_with_six_owned_cells": 34,
+              "petals_with_owned_cells": 35,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                17.46,
+                8.35
+              ],
+              "median_projected_lip_thickness_cells": 3.36,
+              "median_lip_view_cosine": 0.53
+            },
+            "ansi_sha256": "d19e5798bc97e25c2aba43f1b59c65a6f00a73c4357e28a760d2e86dcea23dcc"
+          },
+          "front": {
+            "native": {
+              "owned_cells": 276,
+              "petals_with_six_owned_cells": 11,
+              "petals_with_owned_cells": 17,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                9.7,
+                3.48
+              ],
+              "median_projected_lip_thickness_cells": 2.37,
+              "median_lip_view_cosine": 0.67
+            },
+            "high": {
+              "owned_cells": 987,
+              "petals_with_six_owned_cells": 24,
+              "petals_with_owned_cells": 34,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                16.75,
+                6.74
+              ],
+              "median_projected_lip_thickness_cells": 4.65,
+              "median_lip_view_cosine": 0.54
+            },
+            "ansi_sha256": "7b9ff42463932125923745610794b84bc4cf34a1a10fa5e7ce9d5c43aede3eae"
+          },
+          "side": {
+            "native": {
+              "owned_cells": 263,
+              "petals_with_six_owned_cells": 8,
+              "petals_with_owned_cells": 13,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                6.54,
+                3.37
+              ],
+              "median_projected_lip_thickness_cells": 2.4,
+              "median_lip_view_cosine": 0.45
+            },
+            "high": {
+              "owned_cells": 934,
+              "petals_with_six_owned_cells": 20,
+              "petals_with_owned_cells": 32,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                14.21,
+                6.72
+              ],
+              "median_projected_lip_thickness_cells": 4.05,
+              "median_lip_view_cosine": 0.52
+            },
+            "ansi_sha256": "f5bb8caf49603c9aca7d8527b30deff510d62351d543df49c080a9db5f00df0f"
+          },
+          "quarter": {
+            "native": {
+              "owned_cells": 290,
+              "petals_with_six_owned_cells": 13,
+              "petals_with_owned_cells": 26,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                7.5,
+                3.94
+              ],
+              "median_projected_lip_thickness_cells": 2.47,
+              "median_lip_view_cosine": 0.59
+            },
+            "high": {
+              "owned_cells": 1053,
+              "petals_with_six_owned_cells": 31,
+              "petals_with_owned_cells": 34,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                15.61,
+                7.27
+              ],
+              "median_projected_lip_thickness_cells": 4.57,
+              "median_lip_view_cosine": 0.46
+            },
+            "ansi_sha256": "f8729b6cc733599e6e52d9bd5b3e82bf84fd8a11f3c65dc4017abeb979b7df95"
+          }
+        },
+        "partial": {
+          "top": {
+            "native": {
+              "owned_cells": 636,
+              "petals_with_six_owned_cells": 32,
+              "petals_with_owned_cells": 35,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                9.96,
+                5.08
+              ],
+              "median_projected_lip_thickness_cells": 1.13,
+              "median_lip_view_cosine": 0.4
+            },
+            "high": {
+              "owned_cells": 1978,
+              "petals_with_six_owned_cells": 35,
+              "petals_with_owned_cells": 35,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                19.98,
+                10.14
+              ],
+              "median_projected_lip_thickness_cells": 2.28,
+              "median_lip_view_cosine": 0.4
+            },
+            "ansi_sha256": "2aba3c79c081fa55adf0b1d795e829756ed70dd6897efa36ce331b21ad61fda7"
+          },
+          "front": {
+            "native": {
+              "owned_cells": 345,
+              "petals_with_six_owned_cells": 14,
+              "petals_with_owned_cells": 22,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                11.72,
+                2.65
+              ],
+              "median_projected_lip_thickness_cells": 1.43,
+              "median_lip_view_cosine": 0.49
+            },
+            "high": {
+              "owned_cells": 1190,
+              "petals_with_six_owned_cells": 29,
+              "petals_with_owned_cells": 35,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                18.69,
+                5.32
+              ],
+              "median_projected_lip_thickness_cells": 2.83,
+              "median_lip_view_cosine": 0.49
+            },
+            "ansi_sha256": "3cd7ca09b317946674f182dec0b4e8b538865ad98caba9011bc9770127b924eb"
+          },
+          "side": {
+            "native": {
+              "owned_cells": 318,
+              "petals_with_six_owned_cells": 11,
+              "petals_with_owned_cells": 17,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                11.75,
+                2.51
+              ],
+              "median_projected_lip_thickness_cells": 1.57,
+              "median_lip_view_cosine": 0.53
+            },
+            "high": {
+              "owned_cells": 1106,
+              "petals_with_six_owned_cells": 25,
+              "petals_with_owned_cells": 32,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                19.14,
+                5.21
+              ],
+              "median_projected_lip_thickness_cells": 3.06,
+              "median_lip_view_cosine": 0.51
+            },
+            "ansi_sha256": "f7bccc85a96176bd132aa12b013e4d80d82789f41459be6d23dc349fd96d3a8a"
+          },
+          "quarter": {
+            "native": {
+              "owned_cells": 404,
+              "petals_with_six_owned_cells": 22,
+              "petals_with_owned_cells": 28,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                9.72,
+                3.6
+              ],
+              "median_projected_lip_thickness_cells": 1.53,
+              "median_lip_view_cosine": 0.55
+            },
+            "high": {
+              "owned_cells": 1377,
+              "petals_with_six_owned_cells": 32,
+              "petals_with_owned_cells": 35,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                18.71,
+                7.32
+              ],
+              "median_projected_lip_thickness_cells": 2.68,
+              "median_lip_view_cosine": 0.51
+            },
+            "ansi_sha256": "573165f225db9fb48ffa79c61ab95717964e761ac9e342038e2b8d1abc65b24e"
+          }
+        },
+        "open": {
+          "top": {
+            "native": {
+              "owned_cells": 1192,
+              "petals_with_six_owned_cells": 35,
+              "petals_with_owned_cells": 35,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                17.91,
+                8.63
+              ],
+              "median_projected_lip_thickness_cells": 1.77,
+              "median_lip_view_cosine": 0.53
+            },
+            "high": {
+              "owned_cells": 2915,
+              "petals_with_six_owned_cells": 35,
+              "petals_with_owned_cells": 35,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                35.82,
+                17.25
+              ],
+              "median_projected_lip_thickness_cells": 3.53,
+              "median_lip_view_cosine": 0.53
+            },
+            "ansi_sha256": "6597d4a5335a8761e3af9b4ea569bf362fd738b9ec267126c3afc8d6224dd184"
+          },
+          "front": {
+            "native": {
+              "owned_cells": 508,
+              "petals_with_six_owned_cells": 17,
+              "petals_with_owned_cells": 28,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                19.49,
+                4.66
+              ],
+              "median_projected_lip_thickness_cells": 2.77,
+              "median_lip_view_cosine": 0.38
+            },
+            "high": {
+              "owned_cells": 1485,
+              "petals_with_six_owned_cells": 31,
+              "petals_with_owned_cells": 35,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                33.35,
+                8.82
+              ],
+              "median_projected_lip_thickness_cells": 4.97,
+              "median_lip_view_cosine": 0.38
+            },
+            "ansi_sha256": "7326f4771b498ae024062b3495e95224e3dcc0d89695213ecdaf81f5af74e76f"
+          },
+          "side": {
+            "native": {
+              "owned_cells": 474,
+              "petals_with_six_owned_cells": 17,
+              "petals_with_owned_cells": 22,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                17.39,
+                4.84
+              ],
+              "median_projected_lip_thickness_cells": 2.96,
+              "median_lip_view_cosine": 0.42
+            },
+            "high": {
+              "owned_cells": 1425,
+              "petals_with_six_owned_cells": 29,
+              "petals_with_owned_cells": 34,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                30.51,
+                8.61
+              ],
+              "median_projected_lip_thickness_cells": 4.52,
+              "median_lip_view_cosine": 0.4
+            },
+            "ansi_sha256": "88e3b8d663af6baf487c259fe8163c97b9866f13ec6abd85d926b79af92823bc"
+          },
+          "quarter": {
+            "native": {
+              "owned_cells": 749,
+              "petals_with_six_owned_cells": 27,
+              "petals_with_owned_cells": 33,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                14.41,
+                5.25
+              ],
+              "median_projected_lip_thickness_cells": 2.31,
+              "median_lip_view_cosine": 0.48
+            },
+            "high": {
+              "owned_cells": 2000,
+              "petals_with_six_owned_cells": 35,
+              "petals_with_owned_cells": 35,
+              "petal_samples_outside_frame": 0,
+              "median_lip_bounds_columns_rows": [
+                31.9,
+                10.42
+              ],
+              "median_projected_lip_thickness_cells": 4.22,
+              "median_lip_view_cosine": 0.45
+            },
+            "ansi_sha256": "6a6b0fed5fcfb08645a94897d325a16435178cbc2ba47c030b6215f5a9e7a80d"
+          }
+        }
+      }
+    }
+  },
+  "density_control": {
+    "a": [
+      {
+        "profile": "matched",
+        "petal_samples": 5900,
+        "unowned_four_neighbor_holes": 110,
+        "owned_cells": 1900,
+        "petals_with_six_owned_cells": 23,
+        "petals_with_owned_cells": 23,
+        "petal_samples_outside_frame": 0,
+        "median_lip_bounds_columns_rows": [
+          36.36,
+          9.44
+        ],
+        "median_projected_lip_thickness_cells": 4.07,
+        "median_lip_view_cosine": 0.48
+      },
+      {
+        "profile": "dense",
+        "petal_samples": 11625,
+        "unowned_four_neighbor_holes": 58,
+        "owned_cells": 2209,
+        "petals_with_six_owned_cells": 21,
+        "petals_with_owned_cells": 23,
+        "petal_samples_outside_frame": 0,
+        "median_lip_bounds_columns_rows": [
+          35.09,
+          9.8
+        ],
+        "median_projected_lip_thickness_cells": 4.55,
+        "median_lip_view_cosine": 0.49
+      }
+    ],
+    "b": [
+      {
+        "profile": "matched",
+        "petal_samples": 5794,
+        "unowned_four_neighbor_holes": 145,
+        "owned_cells": 2127,
+        "petals_with_six_owned_cells": 26,
+        "petals_with_owned_cells": 26,
+        "petal_samples_outside_frame": 0,
+        "median_lip_bounds_columns_rows": [
+          33.29,
+          10.83
+        ],
+        "median_projected_lip_thickness_cells": 3.87,
+        "median_lip_view_cosine": 0.45
+      },
+      {
+        "profile": "dense",
+        "petal_samples": 11592,
+        "unowned_four_neighbor_holes": 101,
+        "owned_cells": 2612,
+        "petals_with_six_owned_cells": 25,
+        "petals_with_owned_cells": 26,
+        "petal_samples_outside_frame": 0,
+        "median_lip_bounds_columns_rows": [
+          33.48,
+          10.96
+        ],
+        "median_projected_lip_thickness_cells": 4.01,
+        "median_lip_view_cosine": 0.46
+      }
+    ],
+    "c": [
+      {
+        "profile": "matched",
+        "petal_samples": 5817,
+        "unowned_four_neighbor_holes": 115,
+        "owned_cells": 2000,
+        "petals_with_six_owned_cells": 35,
+        "petals_with_owned_cells": 35,
+        "petal_samples_outside_frame": 0,
+        "median_lip_bounds_columns_rows": [
+          31.9,
+          10.42
+        ],
+        "median_projected_lip_thickness_cells": 4.22,
+        "median_lip_view_cosine": 0.45
+      },
+      {
+        "profile": "dense",
+        "petal_samples": 11531,
+        "unowned_four_neighbor_holes": 99,
+        "owned_cells": 2453,
+        "petals_with_six_owned_cells": 35,
+        "petals_with_owned_cells": 35,
+        "petal_samples_outside_frame": 0,
+        "median_lip_bounds_columns_rows": [
+          32.15,
+          10.48
+        ],
+        "median_projected_lip_thickness_cells": 4.21,
+        "median_lip_view_cosine": 0.42
+      }
+    ]
+  },
+  "checks": {
+    "pose_seed_pairs_with_identical_geometry_normals_and_ansi": 117
+  }
+}
