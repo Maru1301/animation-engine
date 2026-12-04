@@ -1,0 +1,8 @@
+{
+  "decoded_frames": 480,
+  "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 5920 kb/s, 24 fps, 24 tbr, 12288 tbn (default)",
+  "frames": 480,
+  "fps": 24,
+  "seconds": 20.0,
+  "encode_seconds": 96.598
+}

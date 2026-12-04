@@ -1,0 +1,925 @@
+{
+  "reference": "be7ed4f59ac7ddd52b300139ce182c2d853de380",
+  "v1_tag": "v1-archive",
+  "author": "@dwcminh.ascii",
+  "artworks": {
+    "betta-fish": {
+      "still": "captures/reference-analysis/betta-fish-3.png",
+      "clip": "captures/reference-analysis/betta-fish-motion.mp4",
+      "phases": [
+        1.5,
+        4.65,
+        9.0,
+        16.8
+      ],
+      "font": "C:\\WINDOWS\\Fonts\\consola.ttf",
+      "native": {
+        "grid": [
+          113,
+          103
+        ],
+        "cell": [
+          7,
+          10
+        ],
+        "font_px": 11,
+        "canvas": [
+          791,
+          1030
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          66.1,
+          73.1
+        ],
+        "cell_generation_ms": [
+          28.362,
+          33.281
+        ],
+        "pixel_paint_ms": [
+          0.0,
+          0.0
+        ],
+        "presentation_ms": [
+          13.893,
+          16.425
+        ],
+        "draw_ms": [
+          42.367,
+          47.825
+        ],
+        "nonblank_cell_fraction": [
+          0.222,
+          0.263
+        ],
+        "submitted_surface_samples": [
+          34876.0,
+          34882.0
+        ]
+      },
+      "matched": {
+        "grid": [
+          88,
+          74
+        ],
+        "cell": [
+          9,
+          14
+        ],
+        "font_px": 15,
+        "canvas": [
+          792,
+          1036
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          69.1,
+          77.1
+        ],
+        "cell_generation_ms": [
+          27.353,
+          30.021
+        ],
+        "pixel_paint_ms": [
+          0.0,
+          0.0
+        ],
+        "presentation_ms": [
+          13.438,
+          15.034
+        ],
+        "draw_ms": [
+          40.77,
+          44.048
+        ],
+        "nonblank_cell_fraction": [
+          0.231,
+          0.29
+        ],
+        "submitted_surface_samples": [
+          34876.0,
+          34882.0
+        ]
+      },
+      "source": "BETTA-FISH/betta_fish.py"
+    },
+    "capybara": {
+      "still": "captures/reference-analysis/capybara-3.png",
+      "clip": "captures/reference-analysis/capybara-motion.mp4",
+      "phases": [
+        1.8,
+        7.0,
+        12.8,
+        15.15
+      ],
+      "font": "C:\\WINDOWS\\Fonts\\consola.ttf",
+      "native": {
+        "grid": [
+          113,
+          103
+        ],
+        "cell": [
+          7,
+          10
+        ],
+        "font_px": 11,
+        "canvas": [
+          791,
+          1030
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          66.0,
+          94.3
+        ],
+        "cell_generation_ms": [
+          26.231,
+          31.774
+        ],
+        "pixel_paint_ms": [
+          0.0,
+          0.0
+        ],
+        "presentation_ms": [
+          13.51,
+          14.604
+        ],
+        "draw_ms": [
+          39.865,
+          45.648
+        ],
+        "nonblank_cell_fraction": [
+          0.386,
+          0.421
+        ],
+        "submitted_surface_samples": [
+          44244.5,
+          49891.45
+        ]
+      },
+      "matched": {
+        "grid": [
+          88,
+          74
+        ],
+        "cell": [
+          9,
+          14
+        ],
+        "font_px": 15,
+        "canvas": [
+          792,
+          1036
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          67.4,
+          94.3
+        ],
+        "cell_generation_ms": [
+          24.815,
+          30.021
+        ],
+        "pixel_paint_ms": [
+          0.0,
+          0.0
+        ],
+        "presentation_ms": [
+          13.687,
+          14.944
+        ],
+        "draw_ms": [
+          38.495,
+          43.521
+        ],
+        "nonblank_cell_fraction": [
+          0.419,
+          0.447
+        ],
+        "submitted_surface_samples": [
+          44244.5,
+          49891.45
+        ]
+      },
+      "source": "CAPYBARA/capybara.py"
+    },
+    "duo-owl": {
+      "still": "captures/reference-analysis/duo-owl-3.png",
+      "clip": "captures/reference-analysis/duo-owl-motion.mp4",
+      "phases": [
+        2.4,
+        6.6,
+        10.8,
+        16.7
+      ],
+      "font": "C:\\WINDOWS\\Fonts\\consola.ttf",
+      "native": {
+        "grid": [
+          88,
+          74
+        ],
+        "cell": [
+          9,
+          14
+        ],
+        "font_px": 15,
+        "canvas": [
+          792,
+          1036
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          65.2,
+          71.2
+        ],
+        "cell_generation_ms": [
+          10.009,
+          11.164
+        ],
+        "pixel_paint_ms": [
+          0.0,
+          0.0
+        ],
+        "presentation_ms": [
+          13.63,
+          14.786
+        ],
+        "draw_ms": [
+          23.9,
+          25.715
+        ],
+        "nonblank_cell_fraction": [
+          0.389,
+          0.407
+        ],
+        "submitted_surface_samples": [
+          31505.5,
+          32949.0
+        ]
+      },
+      "matched": {
+        "grid": [
+          88,
+          74
+        ],
+        "cell": [
+          9,
+          14
+        ],
+        "font_px": 15,
+        "canvas": [
+          792,
+          1036
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          66.6,
+          75.6
+        ],
+        "cell_generation_ms": [
+          9.787,
+          10.956
+        ],
+        "pixel_paint_ms": [
+          0.0,
+          0.0
+        ],
+        "presentation_ms": [
+          14.02,
+          15.077
+        ],
+        "draw_ms": [
+          23.557,
+          25.965
+        ],
+        "nonblank_cell_fraction": [
+          0.389,
+          0.407
+        ],
+        "submitted_surface_samples": [
+          31505.5,
+          32949.0
+        ]
+      },
+      "source": "DUO-OWL/duo_owl.py"
+    },
+    "eiffel-tower": {
+      "still": "captures/reference-analysis/eiffel-tower-3.png",
+      "clip": "captures/reference-analysis/eiffel-tower-motion.mp4",
+      "phases": [
+        2.4,
+        6.4,
+        11.5,
+        16.6
+      ],
+      "font": "C:\\WINDOWS\\Fonts\\consola.ttf",
+      "native": {
+        "grid": [
+          88,
+          74
+        ],
+        "cell": [
+          9,
+          14
+        ],
+        "font_px": 15,
+        "canvas": [
+          792,
+          1036
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          73.2,
+          82.9
+        ],
+        "cell_generation_ms": [
+          8.97,
+          15.6
+        ],
+        "pixel_paint_ms": [
+          0.0,
+          0.0
+        ],
+        "presentation_ms": [
+          16.127,
+          18.206
+        ],
+        "draw_ms": [
+          25.944,
+          30.259
+        ],
+        "nonblank_cell_fraction": [
+          0.209,
+          0.259
+        ],
+        "submitted_surface_samples": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "grid": [
+          88,
+          74
+        ],
+        "cell": [
+          9,
+          14
+        ],
+        "font_px": 15,
+        "canvas": [
+          792,
+          1036
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          72.2,
+          84.4
+        ],
+        "cell_generation_ms": [
+          8.58,
+          14.658
+        ],
+        "pixel_paint_ms": [
+          0.0,
+          0.0
+        ],
+        "presentation_ms": [
+          15.889,
+          17.681
+        ],
+        "draw_ms": [
+          25.414,
+          29.715
+        ],
+        "nonblank_cell_fraction": [
+          0.209,
+          0.259
+        ],
+        "submitted_surface_samples": [
+          0.0,
+          0.0
+        ]
+      },
+      "source": "EIFFEL-TOWER/eiffel_tower.py"
+    },
+    "heart": {
+      "still": "captures/reference-analysis/heart-3.png",
+      "clip": "captures/reference-analysis/heart-motion.mp4",
+      "phases": [
+        2.6,
+        6.6,
+        10.3,
+        15.5
+      ],
+      "font": "C:\\WINDOWS\\Fonts\\consolab.ttf",
+      "native": {
+        "grid": [
+          88,
+          74
+        ],
+        "cell": [
+          9,
+          14
+        ],
+        "font_px": 15,
+        "canvas": [
+          792,
+          1036
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          66.1,
+          73.9
+        ],
+        "cell_generation_ms": [
+          7.699,
+          9.53
+        ],
+        "pixel_paint_ms": [
+          0.0,
+          0.0
+        ],
+        "presentation_ms": [
+          12.402,
+          13.562
+        ],
+        "draw_ms": [
+          19.945,
+          22.24
+        ],
+        "nonblank_cell_fraction": [
+          0.305,
+          0.312
+        ],
+        "submitted_surface_samples": [
+          40662.5,
+          48999.0
+        ]
+      },
+      "matched": {
+        "grid": [
+          88,
+          74
+        ],
+        "cell": [
+          9,
+          14
+        ],
+        "font_px": 15,
+        "canvas": [
+          792,
+          1036
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          85.5,
+          93.6
+        ],
+        "cell_generation_ms": [
+          7.357,
+          8.822
+        ],
+        "pixel_paint_ms": [
+          0.0,
+          0.0
+        ],
+        "presentation_ms": [
+          12.168,
+          13.026
+        ],
+        "draw_ms": [
+          19.144,
+          21.275
+        ],
+        "nonblank_cell_fraction": [
+          0.305,
+          0.312
+        ],
+        "submitted_surface_samples": [
+          40662.5,
+          48999.0
+        ]
+      },
+      "source": "HEART/heart.py"
+    },
+    "poolrooms": {
+      "still": "captures/reference-analysis/poolrooms-3.png",
+      "clip": "captures/reference-analysis/poolrooms-motion.mp4",
+      "phases": [
+        0.0,
+        5.2,
+        9.05,
+        15.5
+      ],
+      "font": "C:\\WINDOWS\\Fonts\\consola.ttf",
+      "native": {
+        "grid": [
+          99,
+          86
+        ],
+        "cell": [
+          8,
+          12
+        ],
+        "font_px": 13,
+        "canvas": [
+          792,
+          1032
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          87.3,
+          103.1
+        ],
+        "cell_generation_ms": [
+          4.313,
+          5.964
+        ],
+        "pixel_paint_ms": [
+          67.785,
+          76.487
+        ],
+        "presentation_ms": [
+          11.033,
+          13.509
+        ],
+        "draw_ms": [
+          84.284,
+          92.712
+        ],
+        "nonblank_cell_fraction": [
+          0.345,
+          0.377
+        ],
+        "submitted_surface_samples": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "grid": [
+          88,
+          74
+        ],
+        "cell": [
+          9,
+          14
+        ],
+        "font_px": 15,
+        "canvas": [
+          792,
+          1036
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          88.5,
+          121.2
+        ],
+        "cell_generation_ms": [
+          3.919,
+          4.758
+        ],
+        "pixel_paint_ms": [
+          70.624,
+          84.333
+        ],
+        "presentation_ms": [
+          11.235,
+          14.652
+        ],
+        "draw_ms": [
+          85.807,
+          102.174
+        ],
+        "nonblank_cell_fraction": [
+          0.366,
+          0.401
+        ],
+        "submitted_surface_samples": [
+          0.0,
+          0.0
+        ]
+      },
+      "source": "POOLROOMS/poolrooms.py"
+    },
+    "rose-bouquet": {
+      "still": "captures/reference-analysis/rose-bouquet-4.png",
+      "clip": "captures/reference-analysis/rose-bouquet-motion.mp4",
+      "phases": [
+        2.8,
+        6.7,
+        13.6,
+        15.3
+      ],
+      "font": "C:\\WINDOWS\\Fonts\\consola.ttf",
+      "native": {
+        "grid": [
+          113,
+          105
+        ],
+        "cell": [
+          7,
+          10
+        ],
+        "font_px": 11,
+        "canvas": [
+          791,
+          1050
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          81.7,
+          92.4
+        ],
+        "cell_generation_ms": [
+          17.063,
+          22.025
+        ],
+        "pixel_paint_ms": [
+          0.0,
+          0.0
+        ],
+        "presentation_ms": [
+          12.88,
+          14.402
+        ],
+        "draw_ms": [
+          30.081,
+          35.178
+        ],
+        "nonblank_cell_fraction": [
+          0.311,
+          0.327
+        ],
+        "submitted_surface_samples": [
+          69732.0,
+          69732.0
+        ]
+      },
+      "matched": {
+        "grid": [
+          88,
+          74
+        ],
+        "cell": [
+          9,
+          14
+        ],
+        "font_px": 15,
+        "canvas": [
+          792,
+          1036
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          89.8,
+          98.8
+        ],
+        "cell_generation_ms": [
+          14.243,
+          16.711
+        ],
+        "pixel_paint_ms": [
+          0.0,
+          0.0
+        ],
+        "presentation_ms": [
+          11.777,
+          13.26
+        ],
+        "draw_ms": [
+          26.069,
+          29.137
+        ],
+        "nonblank_cell_fraction": [
+          0.37,
+          0.381
+        ],
+        "submitted_surface_samples": [
+          69732.0,
+          69732.0
+        ]
+      },
+      "source": "ROSE-BOUQUET/rose_bouquet.py"
+    },
+    "snow-globe": {
+      "still": "captures/reference-analysis/snow-globe-4.png",
+      "clip": "captures/reference-analysis/snow-globe-motion.mp4",
+      "phases": [
+        3.0,
+        7.0,
+        11.9,
+        16.1
+      ],
+      "font": "C:\\WINDOWS\\Fonts\\consola.ttf",
+      "native": {
+        "grid": [
+          112,
+          104
+        ],
+        "cell": [
+          7,
+          10
+        ],
+        "font_px": 11,
+        "canvas": [
+          784,
+          1040
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          106.1,
+          120.0
+        ],
+        "cell_generation_ms": [
+          17.925,
+          23.928
+        ],
+        "pixel_paint_ms": [
+          0.0,
+          0.0
+        ],
+        "presentation_ms": [
+          10.323,
+          11.862
+        ],
+        "draw_ms": [
+          28.888,
+          34.939
+        ],
+        "nonblank_cell_fraction": [
+          0.477,
+          0.504
+        ],
+        "submitted_surface_samples": [
+          77518.0,
+          102705.7
+        ]
+      },
+      "matched": {
+        "grid": [
+          88,
+          74
+        ],
+        "cell": [
+          9,
+          14
+        ],
+        "font_px": 15,
+        "canvas": [
+          792,
+          1036
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          108.0,
+          123.1
+        ],
+        "cell_generation_ms": [
+          15.158,
+          19.643
+        ],
+        "pixel_paint_ms": [
+          0.0,
+          0.0
+        ],
+        "presentation_ms": [
+          9.943,
+          10.958
+        ],
+        "draw_ms": [
+          24.878,
+          30.164
+        ],
+        "nonblank_cell_fraction": [
+          0.582,
+          0.609
+        ],
+        "submitted_surface_samples": [
+          77518.0,
+          102705.7
+        ]
+      },
+      "source": "SNOW-GLOBE/snow_globe.py"
+    },
+    "universe": {
+      "still": "captures/reference-analysis/universe-4.png",
+      "clip": "captures/reference-analysis/universe-motion.mp4",
+      "phases": [
+        2.4,
+        7.1,
+        17.0,
+        27.1
+      ],
+      "font": "C:\\WINDOWS\\Fonts\\consola.ttf",
+      "native": {
+        "grid": [
+          88,
+          74
+        ],
+        "cell": [
+          9,
+          14
+        ],
+        "font_px": 15,
+        "canvas": [
+          792,
+          1036
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          60.5,
+          77.6
+        ],
+        "cell_generation_ms": [
+          16.958,
+          31.044
+        ],
+        "pixel_paint_ms": [
+          0.0,
+          0.0
+        ],
+        "presentation_ms": [
+          14.324,
+          15.787
+        ],
+        "draw_ms": [
+          31.8,
+          45.736
+        ],
+        "nonblank_cell_fraction": [
+          0.221,
+          0.84
+        ],
+        "submitted_surface_samples": [
+          0.0,
+          0.0
+        ]
+      },
+      "matched": {
+        "grid": [
+          88,
+          74
+        ],
+        "cell": [
+          9,
+          14
+        ],
+        "font_px": 15,
+        "canvas": [
+          792,
+          1036
+        ],
+        "frames_per_repeat": 16,
+        "repeats": 3,
+        "working_set_mib": [
+          62.0,
+          77.6
+        ],
+        "cell_generation_ms": [
+          16.974,
+          30.567
+        ],
+        "pixel_paint_ms": [
+          0.0,
+          0.0
+        ],
+        "presentation_ms": [
+          13.965,
+          15.361
+        ],
+        "draw_ms": [
+          32.447,
+          45.004
+        ],
+        "nonblank_cell_fraction": [
+          0.221,
+          0.84
+        ],
+        "submitted_surface_samples": [
+          0.0,
+          0.0
+        ]
+      },
+      "source": "UNIVERSE/universe.py"
+    }
+  }
+}

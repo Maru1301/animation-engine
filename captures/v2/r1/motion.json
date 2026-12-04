@@ -1,0 +1,12 @@
+{
+  "decoded_frames": 96,
+  "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 972x600, 3440 kb/s, 24 fps, 24 tbr, 12288 tbn (default)",
+  "fps": 24,
+  "windows": [
+    2.8,
+    5.46,
+    10.21,
+    15.96
+  ],
+  "frames_per_window": 24
+}

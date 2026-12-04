@@ -1,0 +1,21 @@
+# Reference quality baseline
+
+All nine artworks were rendered from `be7ed4f59ac7ddd52b300139ce182c2d853de380`. This R0 baseline indexes and rechecks that visual evidence. The pinned source and artwork-level credits are documented in the M8.R catalog. The new gallery retains the author's screen credits. [R0 gallery](../../captures/v2/r0/reference-gallery.jpg) · [Machine-readable settings and timings](../../captures/v2/r0/baseline.json) · [M8.R catalog with source lines](../reference-analysis/artwork-catalog.md) · [Decoded reference motion](../../captures/reference-analysis/decoded-motion-contact.jpg)
+
+| Reference | Native canvas, grid, cell | Observed visual benchmark and rendering choices |
+| --- | --- | --- |
+| Betta Fish | 791 × 1030, 113 × 103, 7 × 10 | Saturated color waves follow the fin folds and curved silhouette. Directional hem glyphs remain readable beside denser internal ink. Fin/body surfaces share depth, while timed bursts and dual halos frame the turns. |
+| Capybara | 791 × 1030, 113 × 103, 7 × 10 | Warm fur and fruit retain soft volume, ear/lid movements read quickly, and water reflections and smoke add scene depth. Baked implicit geometry and depth/part glyphs keep contours coherent. |
+| Duo Owl | 792 × 1036, 88 × 74, 9 × 14 | Clear green silhouette and bright eyes support the wink and turn. Textured glyph bands, bright construction edges and celebratory layers stay subordinate to the face. |
+| Eiffel Tower | 792 × 1036, 88 × 74, 9 × 14 | Orientation is carried by thin structural characters. The street, reflection, searchlight and fireworks occupy distinct layers. Cool construction gives way to warm finished lighting and still regions stay sharp. |
+| Heart | 792 × 1036, 88 × 74, 9 × 14 | A red mathematical line grows into a dense volume. Direction and density follow measured curve segments. Sparkles and a white sweep draw the eye against sparse axes. |
+| Poolrooms | 792 × 1032, 99 × 86, 8 × 12 | Teal reflected light, haze, caustics, perspective scale and drift create atmosphere. The visible pixel painting is an intentional hybrid underlay and the least suitable direct target for a pure-glyph rose. |
+| Rose Bouquet | 791 × 1050, 113 × 105, 7 × 10 | Saturated crimsons, pink lips, green leaves and broad halo coexist with sharp characters. Shade-dependent letter variation and near-part depth contours make blooms read. Small star and text layers stay distinct from the subject while geometry grows and turns. |
+| Snow Globe | 784 × 1040, 112 × 104, 7 × 10 | Dark enclosure, cold glass edges, warm windows and a bright, finite construction star create visual pacing. Directional limb strokes and air layers establish depth around the cabin. |
+| Universe | 792 × 1036, 88 × 74, 9 × 14 | Launch choreography and scale transitions preserve focal hierarchy. Per-cell ray visibility, luminous plume and stellar effects use bright cores and readable character fields. |
+
+Native font requests were 11 px for the 7 × 10 pieces, 13 px for the 8 × 12 piece, and 15 px for 9 × 14. The Windows environment resolved Consolas, with a bold request for Heart and regular for the other artwork grids. The pinned programs target 30 FPS in their interactive launchers. M8.R motion excerpts were encoded at 24 FPS, and native headless draw medians ranged from 19.95 ms for Heart to 84.28 ms for Poolrooms. These workloads vary widely. Referring to the JSON gives per-artwork native and matched p50/p95 measurements, cell density, and memory. [Measured baselines](../../captures/v2/r0/baseline.json) · [M8.R measurement method](../reference-analysis/overview.md#rendered-reproduction-and-measured-workloads)
+
+## Quality gate for Rose
+
+Review full-size and reduced portraits alongside comparable growth, mature, and title phases. Look for recognizable curls and centers, visually separate flowers even where they touch, saturated readable shadows, variation of ink texture, crisp single glyphs, and thin contours that communicate depth. Constrain glow to highlights and preserve the gold phrase and wrapping as secondary elements. Watch the full sequence for continuous growth and unfolding, quiet intervals, clearly timed stars, falling petals, and an expressive camera. Require owner approval from the visual package. Timing and color statistics support the review.
