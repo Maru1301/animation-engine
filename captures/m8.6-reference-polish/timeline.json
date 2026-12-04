@@ -1,0 +1,209 @@
+{
+  "reference": "61b9917",
+  "checks": {
+    "christmas-baseline-144x44": {
+      "step_frames": 1,
+      "seek_hashes": {
+        "0": "0b2d103e8fd9850c817faa030e4e1d39fc08ef0ebdf463f1b364a5afbba1a7fd",
+        "24": "b4ade215d1ec1368bd607b41bface8770bba1a20572c20713b238867997e3f35",
+        "120": "65cb2aed0be7fdefb00a95d5718bdcb3c7f1d63fc62e65d9191f2ea7535daa02",
+        "144": "85ad24e89ac670b7e25e99b86417d8d4e7ffd9b921154a1cfcc348f7c6bea1e2",
+        "240": "813c98257591078b74e1d91177f41a3f589aca08f33900021ae65fcbd8ede1f3",
+        "300": "8a09c97dd89e0fe62964a076677424d9cd650b2e37b46e3f00ab62777d8239ca",
+        "360": "067b46d2681563ca102e5823355f72e7e74b22046e9bfb76c0b687fc3fb5690f"
+      },
+      "frames_checked": 600,
+      "original_geometry_matches": true,
+      "title_winner_changes": 0,
+      "max_title_changes_per_frame": 0,
+      "max_title_changes_seconds": 0.0
+    },
+    "christmas-baseline-154x137": {
+      "step_frames": 12,
+      "seek_hashes": {
+        "0": "d0551c77aa53900099ba2c30e2135d3fdcaa427a9ed2916cc21fe48c4cf52b0a",
+        "24": "2298cf60dcf1f90dc6d7f519cdc510db842edfa53fb77a27f808de5d6c08023d",
+        "120": "9a08b4e34879629f16277915490046b1642d69373c09c3bd6395ec81f6666ab0",
+        "144": "cf300c6efec5d9375e86a7228dd9e4b5f49ca7348f56b03ddea96abe7917f0cb",
+        "240": "c666847687a482438733ce06f728b9246b450accc09e22f7f200a365a2d64e2e",
+        "300": "88a11774ad2292d8154fdcb9829246ff422c4ae8dc2db29ccf6bd1e9ec0c4255",
+        "360": "3c7708258446787bca23cc81140afd6963252bd0f846bba100fd8f840f9258bc"
+      },
+      "frames_checked": 50,
+      "original_geometry_matches": true,
+      "title_winner_changes": 0,
+      "max_title_changes_per_frame": 0,
+      "max_title_changes_seconds": 0.0
+    },
+    "christmas-finite-144x44": {
+      "step_frames": 1,
+      "seek_hashes": {
+        "0": "0b2d103e8fd9850c817faa030e4e1d39fc08ef0ebdf463f1b364a5afbba1a7fd",
+        "24": "b4ade215d1ec1368bd607b41bface8770bba1a20572c20713b238867997e3f35",
+        "120": "65cb2aed0be7fdefb00a95d5718bdcb3c7f1d63fc62e65d9191f2ea7535daa02",
+        "144": "b52bc32dc0ede464597323d15976f2f9538d6f09da5ed82f4f0fd6eee42dfc9b",
+        "240": "813c98257591078b74e1d91177f41a3f589aca08f33900021ae65fcbd8ede1f3",
+        "300": "086db1856d5e988c5e17a76701766e0c1c86ae77fad7042cde732533fa137ce7",
+        "360": "067b46d2681563ca102e5823355f72e7e74b22046e9bfb76c0b687fc3fb5690f"
+      },
+      "frames_checked": 600,
+      "original_geometry_matches": true,
+      "title_winner_changes": 127,
+      "max_title_changes_per_frame": 11,
+      "max_title_changes_seconds": 13.208333333333334
+    },
+    "christmas-finite-154x137": {
+      "step_frames": 12,
+      "seek_hashes": {
+        "0": "d0551c77aa53900099ba2c30e2135d3fdcaa427a9ed2916cc21fe48c4cf52b0a",
+        "24": "2298cf60dcf1f90dc6d7f519cdc510db842edfa53fb77a27f808de5d6c08023d",
+        "120": "9a08b4e34879629f16277915490046b1642d69373c09c3bd6395ec81f6666ab0",
+        "144": "7420aa8844071739ab1d4a977bdc516f905a2296495b6026b620ce14452dd493",
+        "240": "c666847687a482438733ce06f728b9246b450accc09e22f7f200a365a2d64e2e",
+        "300": "8e48f03fabf8e7909aa97f98efef5c0f3c52b8175511eebed09a7a08516862ae",
+        "360": "3c7708258446787bca23cc81140afd6963252bd0f846bba100fd8f840f9258bc"
+      },
+      "frames_checked": 50,
+      "original_geometry_matches": true,
+      "title_winner_changes": 0,
+      "max_title_changes_per_frame": 0,
+      "max_title_changes_seconds": 0.0
+    },
+    "christmas-local-144x44": {
+      "step_frames": 1,
+      "seek_hashes": {
+        "0": "0b2d103e8fd9850c817faa030e4e1d39fc08ef0ebdf463f1b364a5afbba1a7fd",
+        "24": "b4ade215d1ec1368bd607b41bface8770bba1a20572c20713b238867997e3f35",
+        "120": "65cb2aed0be7fdefb00a95d5718bdcb3c7f1d63fc62e65d9191f2ea7535daa02",
+        "144": "855f888dbbe554125a338d27c63cd62d74b34c222d1bba2604464aa5fc69c451",
+        "240": "813c98257591078b74e1d91177f41a3f589aca08f33900021ae65fcbd8ede1f3",
+        "300": "8a09c97dd89e0fe62964a076677424d9cd650b2e37b46e3f00ab62777d8239ca",
+        "360": "067b46d2681563ca102e5823355f72e7e74b22046e9bfb76c0b687fc3fb5690f"
+      },
+      "frames_checked": 600,
+      "original_geometry_matches": true,
+      "title_winner_changes": 0,
+      "max_title_changes_per_frame": 0,
+      "max_title_changes_seconds": 0.0
+    },
+    "christmas-local-154x137": {
+      "step_frames": 12,
+      "seek_hashes": {
+        "0": "d0551c77aa53900099ba2c30e2135d3fdcaa427a9ed2916cc21fe48c4cf52b0a",
+        "24": "2298cf60dcf1f90dc6d7f519cdc510db842edfa53fb77a27f808de5d6c08023d",
+        "120": "9a08b4e34879629f16277915490046b1642d69373c09c3bd6395ec81f6666ab0",
+        "144": "edc9ff7a346b16cda7378995f405bf12a9768b06b8cb32ccc17e2b066ddbe1a9",
+        "240": "c666847687a482438733ce06f728b9246b450accc09e22f7f200a365a2d64e2e",
+        "300": "88a11774ad2292d8154fdcb9829246ff422c4ae8dc2db29ccf6bd1e9ec0c4255",
+        "360": "3c7708258446787bca23cc81140afd6963252bd0f846bba100fd8f840f9258bc"
+      },
+      "frames_checked": 50,
+      "original_geometry_matches": true,
+      "title_winner_changes": 0,
+      "max_title_changes_per_frame": 0,
+      "max_title_changes_seconds": 0.0
+    },
+    "rose-baseline-144x44": {
+      "step_frames": 1,
+      "seek_hashes": {
+        "0": "ff1cb72a1bf2e3abfda77546be72f06b5cff6dc94fdf4c4a840c01d03b44b91a",
+        "24": "d3e69fbcae1ec424ff1a31fe3a021a10154925cc542d838bdeb0d224882c5cc4",
+        "120": "f10409c641bada1acc0062e92a15c07ebf824a089520bc10ff99a1dfd9d222d7",
+        "144": "bd5f8e7b13b90524e2414838a971851c49ccb04ca5834871641315cb41766e52",
+        "240": "e4287ab7b2b8ad0d25075f7a456052076abdf42609a8b96fdf04f91d4998d4c7",
+        "300": "652507df009bbbc70ffb2b213a915ce71ef9806c408dba65ddbf3c47ff432ad1",
+        "360": "4caa9835696b834c9779961f42192a5f4fb8518d053d4e7684a9ca22a77ed15d"
+      },
+      "frames_checked": 432,
+      "original_geometry_matches": true,
+      "title_winner_changes": 0,
+      "max_title_changes_per_frame": 0,
+      "max_title_changes_seconds": 0.0
+    },
+    "rose-baseline-154x137": {
+      "step_frames": 12,
+      "seek_hashes": {
+        "0": "855ff54179c90a0bc2e81b7765a1afd748846b808ef3a5de78299c9fa96571bc",
+        "24": "8f17b76c28343ae2483f633f37f312da05005f259773bbeb1b229e533aa2f894",
+        "120": "ba4c39043067737e48f0783c249c9056e6a34dac6885af8ea130965595067099",
+        "144": "18682e56f493195d8cc9f3d469664a5c8b7f4d2b470a90a95efbd853ecc8f2b6",
+        "240": "de7121c29c1988a6e9dc15a6a5cec91d5e8d844501a51e0f40d64767b8d7e9c8",
+        "300": "ea6a6fb1704f0699078b7c5ed3f62b187e9bb3cecab9a709ad2960a6c06cc63c",
+        "360": "564630fcfac6d862eed5a506b78530fbd79e05c85bc5fd87b35a2fbf2f6c2465"
+      },
+      "frames_checked": 36,
+      "original_geometry_matches": true,
+      "title_winner_changes": 0,
+      "max_title_changes_per_frame": 0,
+      "max_title_changes_seconds": 0.0
+    },
+    "rose-finite-144x44": {
+      "step_frames": 1,
+      "seek_hashes": {
+        "0": "ff1cb72a1bf2e3abfda77546be72f06b5cff6dc94fdf4c4a840c01d03b44b91a",
+        "24": "d3e69fbcae1ec424ff1a31fe3a021a10154925cc542d838bdeb0d224882c5cc4",
+        "120": "1b6c4bf402835ab526936dc35580d1815ce2a790ecfe380367e433a3b4423c17",
+        "144": "728490df5cc1231ec051efb56ac9b8f48f0b7c9876265d7fea839c397a12df8c",
+        "240": "f13966541b31f4630362f127389b7092e572b239b713f649d721e8a23b4ed8f4",
+        "300": "bc09bc709403b51d81c2aa61f3337b446c443a450fbcec8c1ac8c12bc428b74c",
+        "360": "4caa9835696b834c9779961f42192a5f4fb8518d053d4e7684a9ca22a77ed15d"
+      },
+      "frames_checked": 432,
+      "original_geometry_matches": true,
+      "title_winner_changes": 0,
+      "max_title_changes_per_frame": 0,
+      "max_title_changes_seconds": 0.0
+    },
+    "rose-finite-154x137": {
+      "step_frames": 12,
+      "seek_hashes": {
+        "0": "855ff54179c90a0bc2e81b7765a1afd748846b808ef3a5de78299c9fa96571bc",
+        "24": "8f17b76c28343ae2483f633f37f312da05005f259773bbeb1b229e533aa2f894",
+        "120": "7617fc082875bd33e506bff82b145773dad718a80b7ca9513628d4aa0ebc5704",
+        "144": "0b66a2e687621e277f857176590e38e062b86b1f0ff6864979f960660a542710",
+        "240": "b3a5f0d8dccb0a8e2b5f0518a39ea3df2de7dcce56b11783ae7800181560cc97",
+        "300": "9d46ca6dc5ddf0cdc12c158cd2ce3caba26f17a4509888d5fee9c0848586485e",
+        "360": "564630fcfac6d862eed5a506b78530fbd79e05c85bc5fd87b35a2fbf2f6c2465"
+      },
+      "frames_checked": 36,
+      "original_geometry_matches": true,
+      "title_winner_changes": 0,
+      "max_title_changes_per_frame": 0,
+      "max_title_changes_seconds": 0.0
+    },
+    "rose-local-144x44": {
+      "step_frames": 1,
+      "seek_hashes": {
+        "0": "ff1cb72a1bf2e3abfda77546be72f06b5cff6dc94fdf4c4a840c01d03b44b91a",
+        "24": "d3e69fbcae1ec424ff1a31fe3a021a10154925cc542d838bdeb0d224882c5cc4",
+        "120": "f10409c641bada1acc0062e92a15c07ebf824a089520bc10ff99a1dfd9d222d7",
+        "144": "bd5f8e7b13b90524e2414838a971851c49ccb04ca5834871641315cb41766e52",
+        "240": "e4287ab7b2b8ad0d25075f7a456052076abdf42609a8b96fdf04f91d4998d4c7",
+        "300": "652507df009bbbc70ffb2b213a915ce71ef9806c408dba65ddbf3c47ff432ad1",
+        "360": "4caa9835696b834c9779961f42192a5f4fb8518d053d4e7684a9ca22a77ed15d"
+      },
+      "frames_checked": 432,
+      "original_geometry_matches": true,
+      "title_winner_changes": 0,
+      "max_title_changes_per_frame": 0,
+      "max_title_changes_seconds": 0.0
+    },
+    "rose-local-154x137": {
+      "step_frames": 12,
+      "seek_hashes": {
+        "0": "855ff54179c90a0bc2e81b7765a1afd748846b808ef3a5de78299c9fa96571bc",
+        "24": "8f17b76c28343ae2483f633f37f312da05005f259773bbeb1b229e533aa2f894",
+        "120": "ba4c39043067737e48f0783c249c9056e6a34dac6885af8ea130965595067099",
+        "144": "18682e56f493195d8cc9f3d469664a5c8b7f4d2b470a90a95efbd853ecc8f2b6",
+        "240": "de7121c29c1988a6e9dc15a6a5cec91d5e8d844501a51e0f40d64767b8d7e9c8",
+        "300": "ea6a6fb1704f0699078b7c5ed3f62b187e9bb3cecab9a709ad2960a6c06cc63c",
+        "360": "564630fcfac6d862eed5a506b78530fbd79e05c85bc5fd87b35a2fbf2f6c2465"
+      },
+      "frames_checked": 36,
+      "original_geometry_matches": true,
+      "title_winner_changes": 0,
+      "max_title_changes_per_frame": 0,
+      "max_title_changes_seconds": 0.0
+    }
+  }
+}

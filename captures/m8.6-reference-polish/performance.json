@@ -1,0 +1,910 @@
+{
+  "christmas-a": {
+    "baseline": [
+      {
+        "scene_geometry_and_effects_ms": [
+          4.357,
+          5.446
+        ],
+        "renderer_and_material_study_ms": [
+          8.769,
+          14.884
+        ],
+        "presentation_ms": [
+          18.332,
+          22.518
+        ],
+        "total_ms": [
+          31.352,
+          36.541
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.33,
+          4.801
+        ],
+        "renderer_and_material_study_ms": [
+          8.308,
+          14.086
+        ],
+        "presentation_ms": [
+          17.42,
+          18.775
+        ],
+        "total_ms": [
+          29.879,
+          36.566
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.502,
+          5.536
+        ],
+        "renderer_and_material_study_ms": [
+          8.395,
+          14.659
+        ],
+        "presentation_ms": [
+          17.984,
+          25.097
+        ],
+        "total_ms": [
+          31.368,
+          40.225
+        ]
+      }
+    ],
+    "single": [
+      {
+        "scene_geometry_and_effects_ms": [
+          4.153,
+          4.863
+        ],
+        "renderer_and_material_study_ms": [
+          8.036,
+          13.964
+        ],
+        "presentation_ms": [
+          99.614,
+          102.018
+        ],
+        "total_ms": [
+          111.741,
+          120.511
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.236,
+          4.936
+        ],
+        "renderer_and_material_study_ms": [
+          8.531,
+          14.555
+        ],
+        "presentation_ms": [
+          99.674,
+          108.172
+        ],
+        "total_ms": [
+          113.734,
+          122.14
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.159,
+          5.13
+        ],
+        "renderer_and_material_study_ms": [
+          9.035,
+          15.726
+        ],
+        "presentation_ms": [
+          100.629,
+          106.309
+        ],
+        "total_ms": [
+          114.507,
+          125.56
+        ]
+      }
+    ],
+    "tight": [
+      {
+        "scene_geometry_and_effects_ms": [
+          4.334,
+          5.963
+        ],
+        "renderer_and_material_study_ms": [
+          8.174,
+          13.932
+        ],
+        "presentation_ms": [
+          54.238,
+          64.37
+        ],
+        "total_ms": [
+          68.456,
+          76.877
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          3.905,
+          4.967
+        ],
+        "renderer_and_material_study_ms": [
+          8.682,
+          14.94
+        ],
+        "presentation_ms": [
+          52.497,
+          66.214
+        ],
+        "total_ms": [
+          66.658,
+          78.913
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          3.927,
+          4.562
+        ],
+        "renderer_and_material_study_ms": [
+          8.046,
+          15.916
+        ],
+        "presentation_ms": [
+          53.035,
+          61.517
+        ],
+        "total_ms": [
+          65.571,
+          80.526
+        ]
+      }
+    ],
+    "dual": [
+      {
+        "scene_geometry_and_effects_ms": [
+          3.818,
+          5.091
+        ],
+        "renderer_and_material_study_ms": [
+          8.348,
+          14.066
+        ],
+        "presentation_ms": [
+          66.313,
+          76.952
+        ],
+        "total_ms": [
+          78.849,
+          89.29
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          3.944,
+          4.634
+        ],
+        "renderer_and_material_study_ms": [
+          8.453,
+          15.164
+        ],
+        "presentation_ms": [
+          68.248,
+          82.329
+        ],
+        "total_ms": [
+          81.439,
+          96.528
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.063,
+          5.866
+        ],
+        "renderer_and_material_study_ms": [
+          8.156,
+          14.016
+        ],
+        "presentation_ms": [
+          67.751,
+          85.299
+        ],
+        "total_ms": [
+          80.128,
+          103.772
+        ]
+      }
+    ]
+  },
+  "christmas-b": {
+    "baseline": [
+      {
+        "scene_geometry_and_effects_ms": [
+          4.397,
+          5.405
+        ],
+        "renderer_and_material_study_ms": [
+          8.274,
+          14.202
+        ],
+        "presentation_ms": [
+          18.034,
+          18.697
+        ],
+        "total_ms": [
+          31.02,
+          35.154
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.538,
+          5.137
+        ],
+        "renderer_and_material_study_ms": [
+          8.454,
+          15.701
+        ],
+        "presentation_ms": [
+          17.483,
+          18.964
+        ],
+        "total_ms": [
+          30.602,
+          37.513
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.413,
+          4.836
+        ],
+        "renderer_and_material_study_ms": [
+          8.447,
+          14.219
+        ],
+        "presentation_ms": [
+          17.269,
+          18.905
+        ],
+        "total_ms": [
+          30.173,
+          36.545
+        ]
+      }
+    ],
+    "finite": [
+      {
+        "scene_geometry_and_effects_ms": [
+          4.349,
+          5.546
+        ],
+        "renderer_and_material_study_ms": [
+          8.548,
+          15.773
+        ],
+        "presentation_ms": [
+          17.401,
+          18.371
+        ],
+        "total_ms": [
+          30.718,
+          37.082
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.441,
+          5.555
+        ],
+        "renderer_and_material_study_ms": [
+          8.428,
+          14.633
+        ],
+        "presentation_ms": [
+          17.314,
+          18.215
+        ],
+        "total_ms": [
+          30.484,
+          35.882
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.185,
+          5.059
+        ],
+        "renderer_and_material_study_ms": [
+          9.223,
+          14.866
+        ],
+        "presentation_ms": [
+          17.425,
+          18.43
+        ],
+        "total_ms": [
+          30.914,
+          35.514
+        ]
+      }
+    ]
+  },
+  "christmas-c": {
+    "baseline": [
+      {
+        "scene_geometry_and_effects_ms": [
+          3.887,
+          4.032
+        ],
+        "renderer_and_material_study_ms": [
+          8.253,
+          13.506
+        ],
+        "presentation_ms": [
+          17.988,
+          19.321
+        ],
+        "total_ms": [
+          30.215,
+          35.506
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          3.782,
+          4.114
+        ],
+        "renderer_and_material_study_ms": [
+          8.455,
+          14.25
+        ],
+        "presentation_ms": [
+          18.191,
+          19.014
+        ],
+        "total_ms": [
+          30.635,
+          36.605
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          3.873,
+          5.207
+        ],
+        "renderer_and_material_study_ms": [
+          8.117,
+          14.157
+        ],
+        "presentation_ms": [
+          18.65,
+          21.821
+        ],
+        "total_ms": [
+          30.884,
+          38.169
+        ]
+      }
+    ],
+    "local": [
+      {
+        "scene_geometry_and_effects_ms": [
+          4.041,
+          4.889
+        ],
+        "renderer_and_material_study_ms": [
+          9.194,
+          14.734
+        ],
+        "presentation_ms": [
+          19.522,
+          25.13
+        ],
+        "total_ms": [
+          32.673,
+          40.993
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          3.712,
+          4.097
+        ],
+        "renderer_and_material_study_ms": [
+          8.811,
+          14.555
+        ],
+        "presentation_ms": [
+          17.935,
+          18.719
+        ],
+        "total_ms": [
+          30.822,
+          36.213
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          3.857,
+          4.359
+        ],
+        "renderer_and_material_study_ms": [
+          8.499,
+          14.378
+        ],
+        "presentation_ms": [
+          18.775,
+          19.851
+        ],
+        "total_ms": [
+          31.142,
+          37.593
+        ]
+      }
+    ]
+  },
+  "rose-a": {
+    "baseline": [
+      {
+        "scene_geometry_and_effects_ms": [
+          3.85,
+          4.981
+        ],
+        "renderer_and_material_study_ms": [
+          6.349,
+          12.791
+        ],
+        "presentation_ms": [
+          19.63,
+          21.879
+        ],
+        "total_ms": [
+          31.011,
+          39.01
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          3.933,
+          4.392
+        ],
+        "renderer_and_material_study_ms": [
+          6.694,
+          14.236
+        ],
+        "presentation_ms": [
+          21.295,
+          26.121
+        ],
+        "total_ms": [
+          33.012,
+          42.604
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          3.95,
+          4.78
+        ],
+        "renderer_and_material_study_ms": [
+          6.585,
+          13.736
+        ],
+        "presentation_ms": [
+          20.293,
+          22.262
+        ],
+        "total_ms": [
+          30.582,
+          39.857
+        ]
+      }
+    ],
+    "single": [
+      {
+        "scene_geometry_and_effects_ms": [
+          3.764,
+          4.476
+        ],
+        "renderer_and_material_study_ms": [
+          6.355,
+          13.072
+        ],
+        "presentation_ms": [
+          83.156,
+          89.715
+        ],
+        "total_ms": [
+          94.013,
+          102.345
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          3.926,
+          4.458
+        ],
+        "renderer_and_material_study_ms": [
+          6.355,
+          15.13
+        ],
+        "presentation_ms": [
+          82.21,
+          94.33
+        ],
+        "total_ms": [
+          92.121,
+          108.713
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          3.722,
+          4.631
+        ],
+        "renderer_and_material_study_ms": [
+          6.447,
+          12.79
+        ],
+        "presentation_ms": [
+          81.171,
+          93.259
+        ],
+        "total_ms": [
+          92.116,
+          104.94
+        ]
+      }
+    ],
+    "tight": [
+      {
+        "scene_geometry_and_effects_ms": [
+          3.841,
+          4.124
+        ],
+        "renderer_and_material_study_ms": [
+          6.289,
+          13.447
+        ],
+        "presentation_ms": [
+          39.704,
+          56.948
+        ],
+        "total_ms": [
+          51.732,
+          67.816
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          3.991,
+          5.013
+        ],
+        "renderer_and_material_study_ms": [
+          6.476,
+          13.266
+        ],
+        "presentation_ms": [
+          40.31,
+          55.95
+        ],
+        "total_ms": [
+          50.832,
+          70.374
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.054,
+          5.553
+        ],
+        "renderer_and_material_study_ms": [
+          6.94,
+          13.518
+        ],
+        "presentation_ms": [
+          42.623,
+          60.109
+        ],
+        "total_ms": [
+          54.286,
+          72.972
+        ]
+      }
+    ],
+    "dual": [
+      {
+        "scene_geometry_and_effects_ms": [
+          3.851,
+          5.012
+        ],
+        "renderer_and_material_study_ms": [
+          6.256,
+          14.068
+        ],
+        "presentation_ms": [
+          45.226,
+          73.946
+        ],
+        "total_ms": [
+          59.034,
+          85.778
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          3.927,
+          4.392
+        ],
+        "renderer_and_material_study_ms": [
+          6.296,
+          13.456
+        ],
+        "presentation_ms": [
+          46.978,
+          66.946
+        ],
+        "total_ms": [
+          57.014,
+          84.008
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.022,
+          4.839
+        ],
+        "renderer_and_material_study_ms": [
+          6.704,
+          14.359
+        ],
+        "presentation_ms": [
+          47.663,
+          78.162
+        ],
+        "total_ms": [
+          59.761,
+          89.817
+        ]
+      }
+    ]
+  },
+  "rose-b": {
+    "baseline": [
+      {
+        "scene_geometry_and_effects_ms": [
+          4.573,
+          5.924
+        ],
+        "renderer_and_material_study_ms": [
+          7.192,
+          13.515
+        ],
+        "presentation_ms": [
+          22.377,
+          27.908
+        ],
+        "total_ms": [
+          35.817,
+          41.863
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.068,
+          4.625
+        ],
+        "renderer_and_material_study_ms": [
+          6.315,
+          13.274
+        ],
+        "presentation_ms": [
+          20.658,
+          22.453
+        ],
+        "total_ms": [
+          31.96,
+          39.475
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.164,
+          5.984
+        ],
+        "renderer_and_material_study_ms": [
+          6.603,
+          13.514
+        ],
+        "presentation_ms": [
+          21.776,
+          27.004
+        ],
+        "total_ms": [
+          33.282,
+          41.729
+        ]
+      }
+    ],
+    "finite": [
+      {
+        "scene_geometry_and_effects_ms": [
+          4.36,
+          5.074
+        ],
+        "renderer_and_material_study_ms": [
+          6.608,
+          12.967
+        ],
+        "presentation_ms": [
+          20.95,
+          22.895
+        ],
+        "total_ms": [
+          32.645,
+          35.832
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.101,
+          5.76
+        ],
+        "renderer_and_material_study_ms": [
+          6.779,
+          14.263
+        ],
+        "presentation_ms": [
+          21.744,
+          22.902
+        ],
+        "total_ms": [
+          32.639,
+          40.897
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.826,
+          6.021
+        ],
+        "renderer_and_material_study_ms": [
+          8.384,
+          16.548
+        ],
+        "presentation_ms": [
+          26.156,
+          33.397
+        ],
+        "total_ms": [
+          41.081,
+          50.18
+        ]
+      }
+    ]
+  },
+  "rose-c": {
+    "baseline": [
+      {
+        "scene_geometry_and_effects_ms": [
+          4.657,
+          5.558
+        ],
+        "renderer_and_material_study_ms": [
+          6.787,
+          13.622
+        ],
+        "presentation_ms": [
+          22.843,
+          25.927
+        ],
+        "total_ms": [
+          35.036,
+          43.376
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.121,
+          4.729
+        ],
+        "renderer_and_material_study_ms": [
+          6.413,
+          12.554
+        ],
+        "presentation_ms": [
+          20.266,
+          20.968
+        ],
+        "total_ms": [
+          30.939,
+          37.73
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.222,
+          5.173
+        ],
+        "renderer_and_material_study_ms": [
+          6.96,
+          13.175
+        ],
+        "presentation_ms": [
+          20.696,
+          23.671
+        ],
+        "total_ms": [
+          32.531,
+          40.974
+        ]
+      }
+    ],
+    "local": [
+      {
+        "scene_geometry_and_effects_ms": [
+          3.998,
+          4.76
+        ],
+        "renderer_and_material_study_ms": [
+          7.018,
+          13.273
+        ],
+        "presentation_ms": [
+          20.498,
+          22.624
+        ],
+        "total_ms": [
+          33.085,
+          36.76
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.067,
+          4.827
+        ],
+        "renderer_and_material_study_ms": [
+          6.928,
+          14.198
+        ],
+        "presentation_ms": [
+          21.428,
+          24.506
+        ],
+        "total_ms": [
+          33.003,
+          41.336
+        ]
+      },
+      {
+        "scene_geometry_and_effects_ms": [
+          4.132,
+          5.068
+        ],
+        "renderer_and_material_study_ms": [
+          6.881,
+          13.148
+        ],
+        "presentation_ms": [
+          19.848,
+          22.718
+        ],
+        "total_ms": [
+          31.448,
+          37.566
+        ]
+      }
+    ]
+  }
+}

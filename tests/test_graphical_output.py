@@ -30,6 +30,31 @@ class Mark:
 
 @unittest.skipUnless(HAS_PILLOW, "Graphical output uses optional Pillow")
 class GlyphImageTests(unittest.TestCase):
+    def test_selective_glow_preserves_glyph_cores_and_only_lights_selected_cells(self):
+        from PIL import Image, ImageChops
+
+        painter = GlyphImage(15, glow=1)
+        plain = GlyphImage(15)
+        frame = Framebuffer(18, 7)
+        frame.put(0, 3, "@", (255, 150, 90))
+        frame.put(17, 3, "@", (255, 150, 90))
+        cw, ch = painter.cell_width, painter.cell_height
+        core = Image.new("L", (cw, ch))
+        core.paste(255, (cw // 3, ch // 3, cw * 2 // 3, ch * 2 // 3))
+        painter._masks["@"] = plain._masks["@"] = core
+        size = cw * frame.width, ch * frame.height
+        baseline = plain.render(frame, size)
+        tight = painter.render(frame, size, emissive={(0, 3): 1})
+        dual = painter.render(frame, size, emissive={(0, 3): 1}, wide_glow=1)
+        self.assertEqual(baseline.tobytes(), painter.render(frame, size, emissive={}).tobytes())
+        self.assertIsNotNone(ImageChops.difference(tight, dual).getbbox())
+        self.assertEqual(dual.tobytes(), painter.render(frame, size, emissive={(0, 3): 1}, wide_glow=1).tobytes())
+        delta = ImageChops.difference(baseline, dual)
+        self.assertLess(delta.getbbox()[2], 9 * cw)
+        hard_ink = [(x, y) for y in range(ch) for x in range(cw) if core.getpixel((x, y)) == 255]
+        self.assertTrue(hard_ink)
+        self.assertTrue(all(delta.getpixel((x, 3 * ch + y)) == (0, 0, 0) for x, y in hard_ink))
+
     def test_draws_ink_and_leaves_a_hole_in_the_glyph(self):
         painter = GlyphImage(20)
         width, height = painter.cell_width, painter.cell_height

@@ -1,0 +1,74 @@
+{
+  "christmas-a-motion.mp4": {
+    "windows": [
+      4.63,
+      5.58
+    ],
+    "frames": 64,
+    "fps": 24,
+    "tile": [
+      324,
+      576
+    ]
+  },
+  "christmas-b-motion.mp4": {
+    "windows": [
+      4.63,
+      5.58
+    ],
+    "frames": 64,
+    "fps": 24,
+    "tile": [
+      324,
+      576
+    ]
+  },
+  "christmas-c-motion.mp4": {
+    "windows": [
+      4.63,
+      8.12
+    ],
+    "frames": 64,
+    "fps": 24,
+    "tile": [
+      324,
+      576
+    ]
+  },
+  "rose-a-motion.mp4": {
+    "windows": [
+      4.02,
+      9.95
+    ],
+    "frames": 64,
+    "fps": 24,
+    "tile": [
+      324,
+      576
+    ]
+  },
+  "rose-b-motion.mp4": {
+    "windows": [
+      4.02,
+      9.95
+    ],
+    "frames": 64,
+    "fps": 24,
+    "tile": [
+      324,
+      576
+    ]
+  },
+  "rose-c-motion.mp4": {
+    "windows": [
+      4.02,
+      7.22
+    ],
+    "frames": 64,
+    "fps": 24,
+    "tile": [
+      324,
+      576
+    ]
+  }
+}

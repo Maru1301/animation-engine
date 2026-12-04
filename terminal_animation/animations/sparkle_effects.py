@@ -60,6 +60,7 @@ class Twinkle:
     frequency: float
     phase: float
     anchor: int | None = None
+    extended: bool = False
 
 
 @dataclass(frozen=True, slots=True)
@@ -161,11 +162,22 @@ class SparkleField:
 
     def __init__(self, stars=(), motes=(), trails=()):
         self.stars, self.motes, self.trails = stars, motes, trails
-        self.count = 5 * len(stars) + len(motes) + sum(trail.samples for trail in trails)
+        slots, offset = [], 0
+        for star in stars:
+            slots.append(offset)
+            offset += 9 if star.extended else 5
+        self.star_slots = tuple(slots)
+        self.mote_start = offset
+        self.count = self.mote_start + len(motes) + sum(trail.samples for trail in trails)
         self.active_samples = 0
 
     def cloud(self, material_offset):
-        ids = [1, 2, 2, 3, 3] * len(self.stars) + [0] * (self.count - 5 * len(self.stars))
+        ids = []
+        for star in self.stars:
+            ids.extend((1, 2, 2, 3, 3))
+            if star.extended:
+                ids.extend((2, 2, 3, 3))
+        ids.extend([0] * (self.count - self.mote_start))
         return PointCloud(np.zeros((self.count, 3)), np.broadcast_to((0, 1, 0), (self.count, 3)),
                           np.zeros((self.count, 3)), np.asarray(ids, dtype=np.int32) + material_offset)
 
@@ -178,7 +190,7 @@ class SparkleField:
         colors.fill(0)
         right, up = camera.right, camera.up
         active = 0
-        for index, star in enumerate(self.stars):
+        for base, star in zip(self.star_slots, self.stars):
             age = star.timing.age(seconds)
             fade = envelope(age, star.timing.life)
             if fade < .015:
@@ -191,7 +203,6 @@ class SparkleField:
                 x += anchor[0]
                 y += anchor[1]
                 z += anchor[2]
-            base = 5 * index
             positions[base] = (x, y, z)
             colors[base] = tuple(c * gain for c in star.color)
             active += 1
@@ -203,12 +214,18 @@ class SparkleField:
                 continue
             span = star.size * opening * depth / camera.focal
             # Cross arms sit on the same world-depth plane as the core.
-            for arm, axis, distance in ((1, right, .83 * span), (2, right, -.83 * span),
-                                        (3, up, .97 * span), (4, up, -.97 * span)):
-                positions[base + arm] = (x + axis.x * distance, y + axis.y * distance, z + axis.z * distance)
-                colors[base + arm] = tuple(c * gain * opening * .78 for c in star.color)
-            active += 4
-        cursor = 5 * len(self.stars)
+            ratios = ((.54, .94), (1., .68)) if star.extended else ((1., .78),)
+            for index, (reach, shade) in enumerate(ratios):
+                arm_x = .83 * span * reach
+                arm_y = .97 * span * reach
+                ink = tuple(c * gain * opening * shade for c in star.color)
+                for arm, axis, distance in ((1, right, arm_x), (2, right, -arm_x),
+                                            (3, up, arm_y), (4, up, -arm_y)):
+                    slot = base + 4 * index + arm
+                    positions[slot] = (x + axis.x * distance, y + axis.y * distance, z + axis.z * distance)
+                    colors[slot] = ink
+                active += 4
+        cursor = self.mote_start
         for mote in self.motes:
             state = mote.state(seconds)
             if state is not None:

@@ -1,4 +1,5 @@
 import unittest
+from dataclasses import replace
 
 from terminal_animation.framebuffer import Framebuffer
 from terminal_animation.graphics3d.math3d import Camera3D, Vec3
@@ -93,6 +94,25 @@ class SparkleEffectsTests(unittest.TestCase):
         image = painter.render(frame, size)
         self.assertEqual(size, image.size)
         self.assertGreater(len(image.getcolors(256) or range(256)), 2)
+
+    def test_extended_arms_have_finite_lifetime_and_never_overwrite_front_surface(self):
+        solid = PointCloud([(0., 0., 1.)], [(0., 0., 1.)], [(1., 0., 0.)], [0])
+        field = SparkleField((replace(self.star, extended=True, size=2.7), self.star))
+        work, regions = assemble_point_groups((("solid", solid), ("effects", field.cloud(1))))
+        work.colors = work.colors.copy()
+        renderer = PointRenderer((PointMaterial("X"), *sparkle_materials()),
+                                 lighting=PointLighting(ambient=(.8, .8, .8)))
+        frame = Framebuffer(32, 20)
+        self.assertEqual(field.star_slots, (0, 9))
+        for seconds in (2., 1., 2.):
+            field.write(work, regions["effects"], seconds, self.camera)
+            renderer.render(work, self.camera, frame)
+            self.assertEqual(frame.get(16, 10)[0], "X")
+            if seconds == 2.:
+                self.assertEqual(field.active_samples, 14)
+                self.assertIn("-", {cell[0] for row in frame.rows() for cell in row})
+            else:
+                self.assertEqual(field.active_samples, 0)
 
 
 if __name__ == "__main__":

@@ -1,6 +1,7 @@
 """Rasterize the same character cells used by the terminal."""
 
 import os
+from collections.abc import Mapping
 from itertools import groupby
 from math import ceil
 from pathlib import Path
@@ -64,7 +65,11 @@ class GlyphImage:
             self._masks[char] = mask
         return mask
 
-    def render(self, frame: Framebuffer, size: tuple[int, int]):
+    def render(self, frame: Framebuffer, size: tuple[int, int], *,
+               emissive: Mapping[tuple[int, int], float] | None = None, wide_glow: float = 0):
+        """Rasterize cells and optionally light the space around selected (column, row) ink."""
+        if not 0 <= wide_glow <= 1 or (wide_glow and emissive is None):
+            raise ValueError("Wide glow requires an emissive cell selection and a gain between 0 and 1")
         width, height = size
         cw, ch = self.cell_width, self.cell_height
         left = (width - frame.width * cw) // 2
@@ -73,7 +78,9 @@ class GlyphImage:
             raise ValueError("Framebuffer does not fit the pixel canvas")
 
         result = self._image.new("RGB", size, _BACKGROUND)
-        glow_layer = self._image.new("RGB", size) if self.glow else None
+        selective = bool(emissive) and bool(self.glow or wide_glow)
+        glow_layer = self._image.new("RGB", size) if selective or (emissive is None and self.glow) else None
+        cores = self._image.new("L", size) if selective else None
         for row_index, row in enumerate(frame.rows()):
             y = top + row_index * ch
             cells = tuple(row)
@@ -92,9 +99,16 @@ class GlyphImage:
                 box = x, y, x + cw, y + ch
                 ink = _rgb(fg, _FOREGROUND)
                 result.paste(ink, box, mask)
-                if glow_layer is not None:
+                if selective:
+                    cores.paste(mask, box)
+                    strength = emissive.get((column, row_index), 0)
+                    if strength > 0:
+                        glow_layer.paste(tuple(round(channel * min(1., strength)) for channel in ink), box, mask)
+                elif glow_layer is not None:
                     glow_layer.paste(ink, box, mask)
-        if glow_layer is not None:
+        if selective:
+            result = self._apply_selective_glow(result, glow_layer, cores, wide_glow)
+        elif glow_layer is not None:
             result = self._apply_glow(result, glow_layer)
         if self.overlays:
             draw = self._draw.Draw(result)
@@ -119,4 +133,27 @@ class GlyphImage:
         base = image.crop(box)
         blur = light.crop(box).filter(self._filter.GaussianBlur(radius))
         image.paste(self._image.blend(base, self._chops.add(base, blur), self.glow * .60), box)
+        return image
+
+    def _apply_selective_glow(self, image, light, cores, wide):
+        bounds = light.getbbox()
+        if bounds is None:
+            return image
+        tight_radius = self.cell_width * .34
+        wide_radius = self.cell_width * 1.55
+        padding = ceil(4 * (wide_radius if wide else tight_radius)) + 4
+        x0, y0, x1, y1 = bounds
+        box = (max(0, x0 - padding), max(0, y0 - padding),
+               min(image.width, x1 + padding), min(image.height, y1 + padding))
+        source = light.crop(box)
+        halos = source.filter(self._filter.GaussianBlur(tight_radius)).point(
+            [round(value * self.glow) for value in range(256)] * 3)
+        if wide:
+            # Coarser pixels suffice for the lower-frequency halo.
+            small = source.reduce(4).filter(self._filter.GaussianBlur(wide_radius / 4))
+            soft = small.resize(source.size, self._image.Resampling.BILINEAR)
+            halos = self._chops.add(halos, soft.point([round(value * wide) for value in range(256)] * 3))
+        base = image.crop(box)
+        lit = self._chops.add(base, halos)
+        image.paste(self._image.composite(base, lit, cores.crop(box)), box)
         return image

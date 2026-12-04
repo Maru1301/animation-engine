@@ -73,7 +73,7 @@ def rose_palette(materials, treatment):
         materials[index] = replace(materials[index], **values)
 
 
-def luminous_field(scene, name, seed, anchor_count):
+def luminous_field(scene, name, seed, anchor_count, *, finite_flares=False):
     import numpy as np
 
     profile = PROFILES[name]
@@ -93,6 +93,8 @@ def luminous_field(scene, name, seed, anchor_count):
     if christmas:
         stars += (Twinkle((0., 6.12, .27), Timing(5.54, 1.42, 5.30), HONEY,
                           1.21 * profile.gain, 1.43 * profile.size, .76, 0.),)
+        if finite_flares:
+            stars = (*stars[:-1], _finite_flare(stars[-1], (1., .72, .32)))
     # Pair the peak of each coherent burst with at least one distinct star motif.
     accents = (
         (((-2.05, 3.11, 2.09), 5.54, 6.86), ((2.42, 3.84, 1.84), 8.01, 7.51),
@@ -102,9 +104,12 @@ def luminous_field(scene, name, seed, anchor_count):
          ((-1.63, 5.21, 1.65), 3.03, 6.72), ((1.81, 4.96, 1.92), 5.02, 6.18))
     )
     motif_count = {"subtle": 0, "balanced": 2, "magical": 4}[name]
-    stars += tuple(Twinkle(position, Timing(start, 1.46, period), colors[i % len(colors)],
-                           1.39 * profile.gain, 1.29 * profile.size, .60, i)
-                   for i, (position, start, period) in enumerate(accents[:motif_count]))
+    for i, (position, start, period) in enumerate(accents[:motif_count]):
+        motif = Twinkle(position, Timing(start, 1.46, period), colors[i % len(colors)],
+                        1.39 * profile.gain, 1.29 * profile.size, .60, i)
+        if finite_flares and i < 2:
+            motif = _finite_flare(motif, (1., .65, .24) if christmas else (1., .54, .72))
+        stars += (motif,)
     motes = glitter(rng, positions[17:17 + profile.glitter], colors, profile, start=1.45 if christmas else 1.75)
     events = (
         (((-2.22, 2.33, 2.13), (-.64, .65, .13), 5.73, 6.86),
@@ -113,8 +118,9 @@ def luminous_field(scene, name, seed, anchor_count):
         (((-2.11, 3.82, 1.76), (-.38, .85, .14), 3.14, 6.72),
          ((2.25, 3.32, 1.94), (.41, .83, .23), 5.04, 6.18))
     )
+    spread, speed = (.63, (.52, 1.61)) if finite_flares else (.79, (.47, 1.80))
     for origin, direction, start, period in events:
-        motes += Burst(origin, direction, .79, (.47, 1.80), (.67, 1.31), start, period,
+        motes += Burst(origin, direction, spread, speed, (.67, 1.31), start, period,
                        profile.burst, colors, profile.gain).emit(rng)
     trails = tuple(
         LightTrail(helix((2.68 if christmas else 2.84) - i * .23, 1.60 + i * .85, 2.01,
@@ -124,6 +130,14 @@ def luminous_field(scene, name, seed, anchor_count):
         for i in range(profile.trails)
     )
     return SparkleField(stars, motes, trails)
+
+
+def _finite_flare(star, color):
+    timing = star.timing
+    life = timing.life * .67
+    centered = Timing(timing.start + (timing.life - life) / 2, life, timing.period)
+    return replace(star, timing=centered, color=color, peak=star.peak * 1.34, size=star.size * 1.50,
+                   frequency=star.frequency * 1.6, extended=True)
 
 
 def sweep(work, indices, timing, gain, color=HONEY, width=.24):

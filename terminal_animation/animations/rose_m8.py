@@ -118,7 +118,7 @@ class RoseBouquetM8(Animation):
     """A staggered five-rose bloom evaluated at an absolute timestamp."""
 
     def __init__(self, *, quality="medium", ramp=PETAL_RAMP, seed=517,
-                 brightness="radiant", effects="magical"):
+                 brightness="radiant", effects="magical", finite_flares=False):
         import numpy as np
 
         from ..graphics3d.deform import assemble_point_groups
@@ -139,7 +139,7 @@ class RoseBouquetM8(Animation):
         if effects:
             profile = PROFILES[effects]
             head_count = min(len(self._rigs), profile.twinkles // 3 + 1)
-            self._sparkles = luminous_field("rose", effects, seed, head_count)
+            self._sparkles = luminous_field("rose", effects, seed, head_count, finite_flares=finite_flares)
             groups += (("luminous", self._sparkles.cloud(len(materials))),)
             materials.extend(sparkle_materials())
         self._work, self._regions = assemble_point_groups(groups)

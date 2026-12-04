@@ -283,7 +283,7 @@ class ChristmasSceneM8(Animation):
 
     def __init__(self, *, quality="high", ramp=None, tree_speed=6.4, greeting_speed=20.0,
                  tree_direction="left", greeting_direction="left", fps=30, adaptive=True, seed=2705,
-                 brightness="radiant", effects="magical"):
+                 brightness="radiant", effects="magical", finite_flares=False):
         from ..graphics3d.points import PointLighting, PointRenderer
         from .m8_vibrancy import LIGHTING, christmas_palette
         from .sparkle_effects import sparkle_materials
@@ -295,6 +295,7 @@ class ChristmasSceneM8(Animation):
         self._slow, self._time = 0, 0.0
         self._camera = None
         self._effects = effects
+        self._finite_flares = finite_flares
         materials = _materials(ramp)
         christmas_palette(materials, brightness)
         self._effect_material = len(materials)
@@ -319,7 +320,8 @@ class ChristmasSceneM8(Animation):
         if self._effects:
             profile = PROFILES[self._effects]
             self._anchors = np.linspace(0, len(bulbs) - 1, min(len(bulbs), profile.twinkles // 2), dtype=int)
-            self._sparkles = luminous_field("christmas", self._effects, self.seed, len(self._anchors))
+            self._sparkles = luminous_field("christmas", self._effects, self.seed, len(self._anchors),
+                                             finite_flares=self._finite_flares)
             groups += (("luminous", self._sparkles.cloud(self._effect_material)),)
         self._work, self._regions = assemble_point_groups(groups)
         self._work.colors = self._work.colors.copy()
