@@ -2,12 +2,12 @@
 
 from .animation import Animation
 from .framebuffer import Framebuffer
-from .renderer import TerminalRenderer
+from .output import LiveOutput
 from .timing import FrameTimer
 
 
 class AnimationEngine:
-    def __init__(self, renderer: TerminalRenderer, fps: int) -> None:
+    def __init__(self, renderer: LiveOutput, fps: int) -> None:
         self.renderer = renderer
         self.fps = fps
 
@@ -17,7 +17,10 @@ class AnimationEngine:
             frame = Framebuffer(1, 1)
             while True:
                 elapsed = timer.tick()
-                width, height = self.renderer.size()
+                size = self.renderer.size()
+                if size is None:
+                    break
+                width, height = size
                 if width <= 0 or height <= 0:
                     continue
                 if (width, height) != (frame.width, frame.height):

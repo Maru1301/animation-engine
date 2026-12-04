@@ -131,7 +131,12 @@ class RoseBouquet(Animation):
         channels = self._timeline.sample(seconds)
         size = frame.width, frame.height
         if self._camera is None or size != (self._camera.width, self._camera.height):
-            fov = min(52, 31.2 * max(1, 3.1 * size[1] / size[0]))
+            aspect = size[0] / size[1]
+            fov = min(52, 31.2 * max(1, 3.1 / aspect))
+            # The camera already fits the horizontal span in very tall grids.
+            # Close the field of view gradually to give the bouquet more room.
+            portrait = max(0, min(1, (2.5 - aspect) / 1.35))
+            fov += portrait * (22.5 - fov)
             self._camera = Camera3D(EYE, TARGET, *size, fov=fov, pixel_aspect=2)
 
         work, regions = self._work, self._regions

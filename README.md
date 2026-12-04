@@ -158,6 +158,41 @@ The [narrow frame](captures/rose-bouquet/narrow.png) uses medium quality
 at 80 by 28. The [large frame](captures/rose-bouquet/hd.png) uses ultra
 at 240 by 80.
 
+## Graphical playback and offline export
+
+Install the optional packages for graphical output. Pillow draws the glyphs
+for both the window and exports. The live window also uses pygame-ce.
+Install NumPy to run the procedural point scenes.
+
+```powershell
+python -m pip install numpy Pillow pygame-ce
+python main.py --animation rose-bouquet --window --width 1280 --height 720 --font-size 16
+```
+
+Drag the window edge to resize. Press **Esc** or close the window to exit.
+Use `--font PATH` to choose a monospace TrueType font. The default is
+Consolas on Windows and DejaVu Sans Mono elsewhere. `--glow 0.18`
+adds a soft halo to the glyphs. Repeat `--overlay "Text"` for text drawn
+at the upper left independently of the scene.
+
+```powershell
+python main.py --animation christmas-m4 --export still.png --time 4.8 --width 1440 --height 810
+python main.py --animation rose-bouquet --export bouquet-frames --frames 48 --fps 24
+python main.py --animation rose-bouquet --export rose.mp4 --width 1080 --height 1920 --font-size 15 --time 3.6 --frames 48 --fps 24 --glow 0.18
+```
+
+Export samples the scene at `time + frame_index / fps`. An extensionless
+path produces a directory of numbered PNGs. Use a fresh output path each
+time. MP4 requires FFmpeg with `libx264` and even pixel dimensions.
+Put FFmpeg on `PATH` or pass `--ffmpeg PATH`. The existing `--capture`
+option exports the ANSI and text formats.
+
+Pixel export supports `torus-3d`, `m3-growth`, `m3-bloom`,
+`christmas-v3`, `christmas-v4`, `christmas-m4`, and `rose-bouquet`.
+Inspect the [landscape Christmas PNG](captures/m6/christmas-landscape.png),
+[portrait rose PNG](captures/m6/rose-portrait.png), and
+[portrait MP4](captures/m6/rose-portrait.mp4).
+
 ## Extend the engine
 
 Implement `Animation.draw(frame, elapsed)` in `terminal_animation/animations/`. Advance state using the elapsed seconds and draw into the cleared `Framebuffer` with `frame.put(x, y, glyph, color)`. Cells use zero-based coordinates and one printable ASCII character. Colors are an ANSI palette index from 0 through 255, an RGB tuple, or `None` for the terminal foreground. Register the class in `ANIMATIONS` in that package to expose it in the CLI.
