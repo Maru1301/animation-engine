@@ -32,4 +32,6 @@ Use `unittest` and name files `test_<feature>.py` and methods `test_<behavior>`.
 
 ## Commits and Pull Requests
 
+For agent work that changes this repository, commit the completed changes and push to the branch's configured upstream after verification, unless the user directs otherwise. Keep unrelated changes out of the commit and report any push failure.
+
 Use concise imperative commit subjects such as `Add the layered procedural Rose M8 bouquet`. In pull requests, explain the change and its motivation, list validation commands and results, link relevant issues when available, and include captures or timing comparisons for visual or performance changes.
