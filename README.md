@@ -332,6 +332,17 @@ and [portrait rose PNG](captures/m6/rose-portrait.png) byte for byte.
 ANSI output also matched the M6 reference at 80 by 28, 144 by 44, and
 240 by 80 cells for the sampled torus, M3 bloom, Christmas, and rose frames.
 
+## M8 visual quality
+
+M8.0 is ready for review. The M7 baseline covers Christmas, the rose
+bouquet, the torus, and both M3 demos with 27 stills and 160 motion
+frames across three grid sizes. The audit records baseline performance and
+explains how to reproduce the captures.
+
+- [M8 visual audit and baseline captures](docs/m8-visual-audit.md)
+- [M8 roadmap and experiment priorities](docs/m8-roadmap.md)
+- [Visual design guidelines](docs/m8-visual-guidelines.md)
+
 ## Run tests
 
 ```powershell

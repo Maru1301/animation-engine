@@ -1,0 +1,2169 @@
+{
+  "revision": "ef580ca",
+  "python": "3.13.17",
+  "numpy": "2.4.3",
+  "pillow": "13.0.0",
+  "font": [
+    "Consolas",
+    "Regular"
+  ],
+  "font_size": 15,
+  "cell_pixels": [
+    8,
+    16
+  ],
+  "primary_grid": [
+    144,
+    44
+  ],
+  "motion_fps": 30,
+  "glow": 0,
+  "scene_options": {
+    "christmas-m4": {
+      "quality": "high",
+      "adaptive": false,
+      "seed": 2705
+    },
+    "rose-bouquet": {
+      "quality": "medium",
+      "seed": 517
+    },
+    "torus-3d": {},
+    "m3-growth": {},
+    "m3-bloom": {}
+  },
+  "phases": [
+    {
+      "scene": "christmas-m4",
+      "label": "Introduction",
+      "seconds": 0.55,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/christmas-m4-01.ans",
+      "sha256": "8c844df043f0e72ada79ae200dc48a267e20ec66def612d58915bd8d05567519",
+      "ink_cells": 1342,
+      "one_cell_holes": 77,
+      "one_cell_holes_without_a_depth_sample": 77,
+      "camera": {
+        "eye": [
+          0,
+          3.5,
+          15.6
+        ],
+        "target": [
+          0,
+          2.94,
+          0
+        ],
+        "fov": 28.200000000000003,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "#": 47,
+        "%": 29,
+        "*": 29,
+        "+": 10,
+        ",": 49,
+        ".": 1046,
+        ":": 114,
+        ";": 15,
+        "=": 1,
+        "@": 2
+      }
+    },
+    {
+      "scene": "christmas-m4",
+      "label": "Tier growth",
+      "seconds": 2.7,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/christmas-m4-02.ans",
+      "sha256": "de33f630355cfdf7582762f73b87aee19f6f5652848bb9c363865a97f2be7867",
+      "ink_cells": 1732,
+      "one_cell_holes": 63,
+      "one_cell_holes_without_a_depth_sample": 63,
+      "camera": {
+        "eye": [
+          0,
+          3.5,
+          15.6
+        ],
+        "target": [
+          0,
+          2.94,
+          0
+        ],
+        "fov": 28.200000000000003,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "#": 42,
+        "%": 23,
+        "*": 20,
+        "+": 27,
+        ",": 185,
+        "-": 2,
+        ".": 915,
+        "/": 4,
+        "2": 66,
+        "3": 46,
+        "5": 110,
+        "8": 6,
+        ":": 133,
+        ";": 11,
+        "@": 2,
+        "A": 55,
+        "O": 2,
+        "X": 27,
+        "i": 7,
+        "o": 1,
+        "r": 18,
+        "s": 29,
+        "|": 1
+      }
+    },
+    {
+      "scene": "christmas-m4",
+      "label": "Greeting entry",
+      "seconds": 3.8,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/christmas-m4-03.ans",
+      "sha256": "9c9a6ee55df15bf44dca109cb698259913c32570fb04cf5bd5925e5d3c7994fe",
+      "ink_cells": 2140,
+      "one_cell_holes": 50,
+      "one_cell_holes_without_a_depth_sample": 50,
+      "camera": {
+        "eye": [
+          0,
+          3.5,
+          15.6
+        ],
+        "target": [
+          0,
+          2.94,
+          0
+        ],
+        "fov": 28.200000000000003,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "#": 217,
+        "%": 131,
+        "&": 23,
+        "*": 29,
+        "+": 35,
+        ",": 208,
+        "-": 28,
+        ".": 774,
+        "/": 2,
+        "2": 102,
+        "3": 90,
+        "5": 90,
+        "8": 9,
+        ":": 175,
+        ";": 12,
+        "=": 2,
+        "@": 19,
+        "A": 69,
+        "O": 3,
+        "X": 54,
+        "\\": 1,
+        "h": 3,
+        "i": 1,
+        "r": 15,
+        "s": 14,
+        "x": 33,
+        "|": 1
+      }
+    },
+    {
+      "scene": "christmas-m4",
+      "label": "Foreground greeting",
+      "seconds": 4.8,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/christmas-m4-04.ans",
+      "sha256": "5f30f04f51833e5fa09db1746ef8b5d9de6b4a2b2ee5856db0522416be6f90d1",
+      "ink_cells": 2275,
+      "one_cell_holes": 47,
+      "one_cell_holes_without_a_depth_sample": 47,
+      "camera": {
+        "eye": [
+          0,
+          3.5,
+          15.6
+        ],
+        "target": [
+          0,
+          2.94,
+          0
+        ],
+        "fov": 28.200000000000003,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "#": 277,
+        "%": 232,
+        "&": 37,
+        "*": 15,
+        "+": 25,
+        ",": 234,
+        "-": 29,
+        ".": 686,
+        "/": 3,
+        "2": 86,
+        "3": 97,
+        "5": 117,
+        "8": 5,
+        ":": 173,
+        ";": 13,
+        "=": 3,
+        "@": 34,
+        "A": 60,
+        "O": 4,
+        "X": 93,
+        "\\": 1,
+        "h": 14,
+        "o": 3,
+        "r": 6,
+        "s": 16,
+        "x": 11,
+        "|": 1
+      }
+    },
+    {
+      "scene": "christmas-m4",
+      "label": "Side orbit and atmosphere",
+      "seconds": 7.4,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/christmas-m4-05.ans",
+      "sha256": "cd3791ce11bd7f7f4036a5e6b46c55fde17a224c9088497aa6ab97aa3aa6daa6",
+      "ink_cells": 2235,
+      "one_cell_holes": 51,
+      "one_cell_holes_without_a_depth_sample": 51,
+      "camera": {
+        "eye": [
+          0,
+          3.5,
+          15.6
+        ],
+        "target": [
+          0,
+          2.94,
+          0
+        ],
+        "fov": 28.200000000000003,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "#": 132,
+        "%": 167,
+        "&": 26,
+        "*": 18,
+        "+": 51,
+        ",": 255,
+        "-": 13,
+        ".": 756,
+        "/": 3,
+        "2": 109,
+        "3": 93,
+        "5": 153,
+        "8": 6,
+        ":": 161,
+        ";": 15,
+        "=": 1,
+        "@": 32,
+        "A": 92,
+        "O": 8,
+        "X": 99,
+        "\\": 1,
+        "h": 8,
+        "i": 3,
+        "o": 3,
+        "r": 6,
+        "s": 24
+      }
+    },
+    {
+      "scene": "christmas-m4",
+      "label": "Rear occlusion",
+      "seconds": 13.8,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/christmas-m4-06.ans",
+      "sha256": "b4bc373f4d4eef8a85ad60e907c567410ce80c4acb505168c391c5a7f5f4c3f2",
+      "ink_cells": 2173,
+      "one_cell_holes": 55,
+      "one_cell_holes_without_a_depth_sample": 55,
+      "camera": {
+        "eye": [
+          0,
+          3.5,
+          15.6
+        ],
+        "target": [
+          0,
+          2.94,
+          0
+        ],
+        "fov": 28.200000000000003,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "#": 51,
+        "%": 13,
+        "&": 3,
+        "*": 14,
+        "+": 67,
+        ",": 259,
+        "-": 60,
+        ".": 880,
+        "/": 2,
+        "2": 121,
+        "3": 83,
+        "5": 178,
+        "8": 7,
+        ":": 169,
+        ";": 22,
+        "@": 9,
+        "A": 97,
+        "O": 6,
+        "X": 63,
+        "\\": 1,
+        "h": 13,
+        "i": 2,
+        "o": 7,
+        "r": 14,
+        "s": 31,
+        "|": 1
+      }
+    },
+    {
+      "scene": "christmas-m4",
+      "label": "Resolution check",
+      "seconds": 4.8,
+      "grid": [
+        80,
+        28
+      ],
+      "ansi": "ansi/christmas-m4-80x28.ans",
+      "sha256": "bb22f76307bc2602952a6cc7784828c6dbbdbdd2875dc2d420382ed81dda0b6e",
+      "ink_cells": 963,
+      "one_cell_holes": 17,
+      "one_cell_holes_without_a_depth_sample": 17,
+      "camera": {
+        "eye": [
+          0,
+          3.5,
+          15.6
+        ],
+        "target": [
+          0,
+          2.94,
+          0
+        ],
+        "fov": 32.2749,
+        "pixel_aspect": 2
+      }
+    },
+    {
+      "scene": "christmas-m4",
+      "label": "Resolution check",
+      "seconds": 4.8,
+      "grid": [
+        240,
+        80
+      ],
+      "ansi": "ansi/christmas-m4-240x80.ans",
+      "sha256": "2d56ada2351f7d9493a8cd7866b319b1de267e6c6b5a8c14161b02608a79b276",
+      "ink_cells": 5284,
+      "one_cell_holes": 43,
+      "one_cell_holes_without_a_depth_sample": 43,
+      "camera": {
+        "eye": [
+          0,
+          3.5,
+          15.6
+        ],
+        "target": [
+          0,
+          2.94,
+          0
+        ],
+        "fov": 30.738000000000007,
+        "pixel_aspect": 2
+      }
+    },
+    {
+      "scene": "rose-bouquet",
+      "label": "Buds",
+      "seconds": 0.55,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/rose-bouquet-01.ans",
+      "sha256": "5a58b4f31c1a5eeeb0a15d9fb9a19623d3a65229c4a757a25b5f1e26b19b9241",
+      "ink_cells": 871,
+      "one_cell_holes": 6,
+      "one_cell_holes_without_a_depth_sample": 6,
+      "camera": {
+        "eye": [
+          0,
+          6.55,
+          11.85
+        ],
+        "target": [
+          0,
+          2.4,
+          0.25
+        ],
+        "fov": 31.2,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        ",": 56,
+        "-": 57,
+        ".": 34,
+        "2": 9,
+        "5": 9,
+        ":": 81,
+        ";": 111,
+        "A": 20,
+        "G": 3,
+        "H": 2,
+        "X": 19,
+        "h": 5,
+        "i": 261,
+        "r": 170,
+        "s": 34
+      }
+    },
+    {
+      "scene": "rose-bouquet",
+      "label": "Early bloom",
+      "seconds": 1.8,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/rose-bouquet-02.ans",
+      "sha256": "7a41338ff7ea36bc9ca75359b32e87d09b794b48ce9540545128f0c26e36ca73",
+      "ink_cells": 1014,
+      "one_cell_holes": 10,
+      "one_cell_holes_without_a_depth_sample": 10,
+      "camera": {
+        "eye": [
+          0,
+          6.55,
+          11.85
+        ],
+        "target": [
+          0,
+          2.4,
+          0.25
+        ],
+        "fov": 31.2,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "*": 31,
+        ",": 91,
+        "-": 53,
+        ".": 37,
+        "2": 23,
+        "3": 6,
+        "5": 8,
+        ":": 97,
+        ";": 110,
+        "A": 26,
+        "G": 4,
+        "H": 1,
+        "M": 1,
+        "X": 34,
+        "h": 6,
+        "i": 267,
+        "r": 180,
+        "s": 39
+      }
+    },
+    {
+      "scene": "rose-bouquet",
+      "label": "Greeting entry",
+      "seconds": 3.4,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/rose-bouquet-03.ans",
+      "sha256": "46aa20ba2f5ec944db4ad26fc444d05e4afa9cbd3014267ec71c430369269ac4",
+      "ink_cells": 1277,
+      "one_cell_holes": 11,
+      "one_cell_holes_without_a_depth_sample": 11,
+      "camera": {
+        "eye": [
+          0,
+          6.55,
+          11.85
+        ],
+        "target": [
+          0,
+          2.4,
+          0.25
+        ],
+        "fov": 31.2,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "%": 37,
+        "+": 33,
+        ",": 90,
+        "-": 43,
+        ".": 30,
+        "2": 44,
+        "3": 17,
+        "5": 21,
+        ":": 63,
+        ";": 134,
+        "=": 12,
+        "A": 55,
+        "G": 1,
+        "H": 8,
+        "M": 6,
+        "S": 2,
+        "X": 78,
+        "h": 13,
+        "i": 293,
+        "o": 20,
+        "r": 192,
+        "s": 85
+      }
+    },
+    {
+      "scene": "rose-bouquet",
+      "label": "Late bloom",
+      "seconds": 5.3,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/rose-bouquet-04.ans",
+      "sha256": "4b85e75cf5891f412d40d4f3bd21914f35c65cb4238e21fad80c1aae5d635183",
+      "ink_cells": 1512,
+      "one_cell_holes": 6,
+      "one_cell_holes_without_a_depth_sample": 6,
+      "camera": {
+        "eye": [
+          0,
+          6.55,
+          11.85
+        ],
+        "target": [
+          0,
+          2.4,
+          0.25
+        ],
+        "fov": 31.2,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "%": 125,
+        "*": 1,
+        "+": 65,
+        ",": 29,
+        "-": 37,
+        ".": 25,
+        "2": 76,
+        "3": 19,
+        "5": 43,
+        ":": 64,
+        ";": 171,
+        "=": 39,
+        "A": 87,
+        "G": 3,
+        "H": 14,
+        "M": 11,
+        "S": 2,
+        "X": 103,
+        "h": 12,
+        "i": 258,
+        "o": 11,
+        "r": 220,
+        "s": 97
+      }
+    },
+    {
+      "scene": "rose-bouquet",
+      "label": "Completed bouquet",
+      "seconds": 6.25,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/rose-bouquet-05.ans",
+      "sha256": "accfbd9583c525a2c5a2f77252573774b0a96ea19e91a9d2c1a37207ef4e4ca8",
+      "ink_cells": 1527,
+      "one_cell_holes": 9,
+      "one_cell_holes_without_a_depth_sample": 9,
+      "camera": {
+        "eye": [
+          0,
+          6.55,
+          11.85
+        ],
+        "target": [
+          0,
+          2.4,
+          0.25
+        ],
+        "fov": 31.2,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "%": 122,
+        "*": 11,
+        "+": 80,
+        ",": 42,
+        "-": 38,
+        ".": 21,
+        "2": 78,
+        "3": 22,
+        "5": 39,
+        ":": 56,
+        ";": 171,
+        "=": 36,
+        "A": 73,
+        "G": 4,
+        "H": 10,
+        "M": 11,
+        "S": 2,
+        "X": 107,
+        "h": 15,
+        "i": 264,
+        "r": 221,
+        "s": 104
+      }
+    },
+    {
+      "scene": "rose-bouquet",
+      "label": "Sway and falling petals",
+      "seconds": 8.2,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/rose-bouquet-06.ans",
+      "sha256": "da7ba463616e0ad2ff28ade27aacee05e4545717a32f0dc81b5f26c5234d1488",
+      "ink_cells": 1530,
+      "one_cell_holes": 5,
+      "one_cell_holes_without_a_depth_sample": 5,
+      "camera": {
+        "eye": [
+          0,
+          6.55,
+          11.85
+        ],
+        "target": [
+          0,
+          2.4,
+          0.25
+        ],
+        "fov": 31.2,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "%": 140,
+        "*": 10,
+        "+": 62,
+        ",": 50,
+        "-": 30,
+        ".": 21,
+        "2": 69,
+        "3": 22,
+        "5": 47,
+        ":": 78,
+        ";": 142,
+        "=": 41,
+        "A": 76,
+        "G": 4,
+        "H": 10,
+        "M": 8,
+        "S": 2,
+        "X": 91,
+        "h": 12,
+        "i": 238,
+        "o": 21,
+        "r": 226,
+        "s": 130
+      }
+    },
+    {
+      "scene": "rose-bouquet",
+      "label": "Resolution check",
+      "seconds": 6.25,
+      "grid": [
+        80,
+        28
+      ],
+      "ansi": "ansi/rose-bouquet-80x28.ans",
+      "sha256": "13c0b73ab3699dfc967b071a0eedf046a5ad73372d3f3f0dfedbaed2b78479a4",
+      "ink_cells": 605,
+      "one_cell_holes": 0,
+      "one_cell_holes_without_a_depth_sample": 0,
+      "camera": {
+        "eye": [
+          0,
+          6.55,
+          11.85
+        ],
+        "target": [
+          0,
+          2.4,
+          0.25
+        ],
+        "fov": 33.852,
+        "pixel_aspect": 2
+      }
+    },
+    {
+      "scene": "rose-bouquet",
+      "label": "Resolution check",
+      "seconds": 6.25,
+      "grid": [
+        240,
+        80
+      ],
+      "ansi": "ansi/rose-bouquet-240x80.ans",
+      "sha256": "ba33103bf57a16c2de260be6de86a24e38cf66e886490b6059ca27a8a930f51b",
+      "ink_cells": 3982,
+      "one_cell_holes": 84,
+      "one_cell_holes_without_a_depth_sample": 84,
+      "camera": {
+        "eye": [
+          0,
+          6.55,
+          11.85
+        ],
+        "target": [
+          0,
+          2.4,
+          0.25
+        ],
+        "fov": 32.24,
+        "pixel_aspect": 2
+      }
+    },
+    {
+      "scene": "torus-3d",
+      "label": "Initial tilt",
+      "seconds": 0,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/torus-3d-01.ans",
+      "sha256": "6ad45e2cdca1d02c3812b83d6416ff45edcc790185b2ac5037403e05e388bde9",
+      "ink_cells": 2250,
+      "one_cell_holes": 0,
+      "one_cell_holes_without_a_depth_sample": 0,
+      "camera": {
+        "eye": [
+          0,
+          0,
+          7.9
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 32,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "#": 117,
+        "%": 79,
+        "*": 276,
+        "+": 806,
+        "-": 195,
+        ":": 308,
+        "=": 420,
+        "@": 49
+      }
+    },
+    {
+      "scene": "torus-3d",
+      "label": "Turning surface",
+      "seconds": 1.75,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/torus-3d-02.ans",
+      "sha256": "996b259a8c806236e52d368ce3d6a1877e56dd68d9aed5173d563908433df46f",
+      "ink_cells": 1227,
+      "one_cell_holes": 0,
+      "one_cell_holes_without_a_depth_sample": 0,
+      "camera": {
+        "eye": [
+          0,
+          0,
+          7.9
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 32,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "#": 41,
+        "%": 35,
+        "*": 144,
+        "+": 303,
+        "-": 149,
+        ":": 316,
+        "=": 220,
+        "@": 19
+      }
+    },
+    {
+      "scene": "torus-3d",
+      "label": "Second tilt",
+      "seconds": 3.5,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/torus-3d-03.ans",
+      "sha256": "2bcc8ee6cf2d64cc50b8d719f36ac85bc8f2b9997ec707b49853297cf1551c90",
+      "ink_cells": 2066,
+      "one_cell_holes": 0,
+      "one_cell_holes_without_a_depth_sample": 0,
+      "camera": {
+        "eye": [
+          0,
+          0,
+          7.9
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 32,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "#": 56,
+        "%": 28,
+        "*": 129,
+        "+": 313,
+        "-": 356,
+        ":": 790,
+        "=": 371,
+        "@": 23
+      }
+    },
+    {
+      "scene": "torus-3d",
+      "label": "Resolution check",
+      "seconds": 3.5,
+      "grid": [
+        80,
+        28
+      ],
+      "ansi": "ansi/torus-3d-80x28.ans",
+      "sha256": "de6eb21c6d6f886fb5b786bb1d0d067fd25120d29c561314f0400d6723ed0e38",
+      "ink_cells": 873,
+      "one_cell_holes": 0,
+      "one_cell_holes_without_a_depth_sample": 0,
+      "camera": {
+        "eye": [
+          0,
+          0,
+          7.9
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 32,
+        "pixel_aspect": 2
+      }
+    },
+    {
+      "scene": "torus-3d",
+      "label": "Resolution check",
+      "seconds": 3.5,
+      "grid": [
+        240,
+        80
+      ],
+      "ansi": "ansi/torus-3d-240x80.ans",
+      "sha256": "3f15ed0ccdec27b0b57205c0597e35a0cb2fceffb1c1438d57b33450c89e3e22",
+      "ink_cells": 6362,
+      "one_cell_holes": 196,
+      "one_cell_holes_without_a_depth_sample": 196,
+      "camera": {
+        "eye": [
+          0,
+          0,
+          7.9
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 32,
+        "pixel_aspect": 2
+      }
+    },
+    {
+      "scene": "m3-growth",
+      "label": "Early reveal",
+      "seconds": 0.75,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/m3-growth-01.ans",
+      "sha256": "d4af54aa44fe162ec8bc4ff160fdb84d25f1fe9343587d2064b6cf05272dfeed",
+      "ink_cells": 244,
+      "one_cell_holes": 0,
+      "one_cell_holes_without_a_depth_sample": 0,
+      "camera": {
+        "eye": [
+          0,
+          2.8,
+          7.7
+        ],
+        "target": [
+          0,
+          1.62,
+          0
+        ],
+        "fov": 31,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "2": 33,
+        "3": 10,
+        "5": 30,
+        "A": 40,
+        "X": 28,
+        "i": 77,
+        "r": 11,
+        "s": 15
+      }
+    },
+    {
+      "scene": "m3-growth",
+      "label": "Mid-growth",
+      "seconds": 1.85,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/m3-growth-02.ans",
+      "sha256": "2264ff521330d9b7617c9398598ea894812a1171b0b1066d72be6607146433a4",
+      "ink_cells": 702,
+      "one_cell_holes": 0,
+      "one_cell_holes_without_a_depth_sample": 0,
+      "camera": {
+        "eye": [
+          0,
+          2.8,
+          7.7
+        ],
+        "target": [
+          0,
+          1.62,
+          0
+        ],
+        "fov": 31,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "2": 116,
+        "3": 79,
+        "5": 130,
+        "A": 89,
+        "H": 41,
+        "M": 54,
+        "X": 54,
+        "h": 67,
+        "i": 23,
+        "r": 18,
+        "s": 31
+      }
+    },
+    {
+      "scene": "m3-growth",
+      "label": "Completed tree",
+      "seconds": 3.5,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/m3-growth-03.ans",
+      "sha256": "5707f32c7e62fa943b60b8bda8720f8073f7f2ba06094ac180b5f6df7f66f3c7",
+      "ink_cells": 1091,
+      "one_cell_holes": 0,
+      "one_cell_holes_without_a_depth_sample": 0,
+      "camera": {
+        "eye": [
+          0,
+          2.8,
+          7.7
+        ],
+        "target": [
+          0,
+          1.62,
+          0
+        ],
+        "fov": 31,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "2": 173,
+        "3": 119,
+        "5": 169,
+        "A": 125,
+        "H": 64,
+        "M": 92,
+        "X": 84,
+        "h": 132,
+        "i": 71,
+        "r": 26,
+        "s": 36
+      }
+    },
+    {
+      "scene": "m3-bloom",
+      "label": "Closed",
+      "seconds": 0.75,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/m3-bloom-01.ans",
+      "sha256": "37acfe94832efac262f3804cd51a15327ad67b99ccd630ecdfe0d40b373f3811",
+      "ink_cells": 498,
+      "one_cell_holes": 0,
+      "one_cell_holes_without_a_depth_sample": 0,
+      "camera": {
+        "eye": [
+          0,
+          4.6,
+          4.7
+        ],
+        "target": [
+          0,
+          0.5,
+          0
+        ],
+        "fov": 33,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "2": 18,
+        "5": 5,
+        "A": 38,
+        "H": 4,
+        "M": 1,
+        "X": 26,
+        "i": 375,
+        "r": 20,
+        "s": 11
+      }
+    },
+    {
+      "scene": "m3-bloom",
+      "label": "Opening",
+      "seconds": 1.85,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/m3-bloom-02.ans",
+      "sha256": "51b37ed907b8fb94b634a5834f8c0df847ffd1ea10fa31f6f3eb97b99bcbe5e0",
+      "ink_cells": 989,
+      "one_cell_holes": 1,
+      "one_cell_holes_without_a_depth_sample": 1,
+      "camera": {
+        "eye": [
+          0,
+          4.6,
+          4.7
+        ],
+        "target": [
+          0,
+          0.5,
+          0
+        ],
+        "fov": 33,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "2": 81,
+        "3": 54,
+        "5": 70,
+        "A": 127,
+        "G": 1,
+        "H": 2,
+        "M": 6,
+        "X": 108,
+        "h": 16,
+        "i": 430,
+        "r": 29,
+        "s": 65
+      }
+    },
+    {
+      "scene": "m3-bloom",
+      "label": "Open",
+      "seconds": 3.5,
+      "grid": [
+        144,
+        44
+      ],
+      "ansi": "ansi/m3-bloom-03.ans",
+      "sha256": "88a178d18a47c6cf48d55c81bc984eb6269aa52ab559b070fe525c3f6067761f",
+      "ink_cells": 2128,
+      "one_cell_holes": 0,
+      "one_cell_holes_without_a_depth_sample": 0,
+      "camera": {
+        "eye": [
+          0,
+          4.6,
+          4.7
+        ],
+        "target": [
+          0,
+          0.5,
+          0
+        ],
+        "fov": 33,
+        "pixel_aspect": 2
+      },
+      "glyphs": {
+        "#": 3,
+        "2": 318,
+        "3": 160,
+        "5": 170,
+        "A": 262,
+        "G": 12,
+        "H": 18,
+        "M": 59,
+        "S": 5,
+        "X": 367,
+        "h": 129,
+        "i": 308,
+        "r": 51,
+        "s": 266
+      }
+    }
+  ],
+  "motion_windows": [
+    {
+      "scene": "christmas-m4",
+      "label": "Tier growth",
+      "start": 2.57,
+      "frames": 16,
+      "changes": [
+        {
+          "to_seconds": 2.603333,
+          "occupancy_changes": 23,
+          "glyph_changes_with_ink_in_both": 56,
+          "glyph_changes_with_same_front_point": 1
+        },
+        {
+          "to_seconds": 2.636667,
+          "occupancy_changes": 25,
+          "glyph_changes_with_ink_in_both": 58,
+          "glyph_changes_with_same_front_point": 3
+        },
+        {
+          "to_seconds": 2.67,
+          "occupancy_changes": 23,
+          "glyph_changes_with_ink_in_both": 60,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 2.703333,
+          "occupancy_changes": 19,
+          "glyph_changes_with_ink_in_both": 60,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 2.736667,
+          "occupancy_changes": 21,
+          "glyph_changes_with_ink_in_both": 68,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 2.77,
+          "occupancy_changes": 18,
+          "glyph_changes_with_ink_in_both": 62,
+          "glyph_changes_with_same_front_point": 1
+        },
+        {
+          "to_seconds": 2.803333,
+          "occupancy_changes": 12,
+          "glyph_changes_with_ink_in_both": 66,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 2.836667,
+          "occupancy_changes": 24,
+          "glyph_changes_with_ink_in_both": 59,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 2.87,
+          "occupancy_changes": 22,
+          "glyph_changes_with_ink_in_both": 50,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 2.903333,
+          "occupancy_changes": 22,
+          "glyph_changes_with_ink_in_both": 59,
+          "glyph_changes_with_same_front_point": 1
+        },
+        {
+          "to_seconds": 2.936667,
+          "occupancy_changes": 19,
+          "glyph_changes_with_ink_in_both": 69,
+          "glyph_changes_with_same_front_point": 6
+        },
+        {
+          "to_seconds": 2.97,
+          "occupancy_changes": 29,
+          "glyph_changes_with_ink_in_both": 73,
+          "glyph_changes_with_same_front_point": 3
+        },
+        {
+          "to_seconds": 3.003333,
+          "occupancy_changes": 24,
+          "glyph_changes_with_ink_in_both": 62,
+          "glyph_changes_with_same_front_point": 3
+        },
+        {
+          "to_seconds": 3.036667,
+          "occupancy_changes": 13,
+          "glyph_changes_with_ink_in_both": 62,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 3.07,
+          "occupancy_changes": 20,
+          "glyph_changes_with_ink_in_both": 61,
+          "glyph_changes_with_same_front_point": 0
+        }
+      ]
+    },
+    {
+      "scene": "christmas-m4",
+      "label": "Greeting entrance",
+      "start": 3.13,
+      "frames": 16,
+      "changes": [
+        {
+          "to_seconds": 3.163333,
+          "occupancy_changes": 21,
+          "glyph_changes_with_ink_in_both": 68,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 3.196667,
+          "occupancy_changes": 19,
+          "glyph_changes_with_ink_in_both": 61,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 3.23,
+          "occupancy_changes": 23,
+          "glyph_changes_with_ink_in_both": 79,
+          "glyph_changes_with_same_front_point": 6
+        },
+        {
+          "to_seconds": 3.263333,
+          "occupancy_changes": 33,
+          "glyph_changes_with_ink_in_both": 119,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 3.296667,
+          "occupancy_changes": 23,
+          "glyph_changes_with_ink_in_both": 132,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 3.33,
+          "occupancy_changes": 23,
+          "glyph_changes_with_ink_in_both": 137,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 3.363333,
+          "occupancy_changes": 26,
+          "glyph_changes_with_ink_in_both": 138,
+          "glyph_changes_with_same_front_point": 12
+        },
+        {
+          "to_seconds": 3.396667,
+          "occupancy_changes": 37,
+          "glyph_changes_with_ink_in_both": 138,
+          "glyph_changes_with_same_front_point": 7
+        },
+        {
+          "to_seconds": 3.43,
+          "occupancy_changes": 20,
+          "glyph_changes_with_ink_in_both": 167,
+          "glyph_changes_with_same_front_point": 7
+        },
+        {
+          "to_seconds": 3.463333,
+          "occupancy_changes": 28,
+          "glyph_changes_with_ink_in_both": 174,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 3.496667,
+          "occupancy_changes": 24,
+          "glyph_changes_with_ink_in_both": 156,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 3.53,
+          "occupancy_changes": 35,
+          "glyph_changes_with_ink_in_both": 209,
+          "glyph_changes_with_same_front_point": 8
+        },
+        {
+          "to_seconds": 3.563333,
+          "occupancy_changes": 45,
+          "glyph_changes_with_ink_in_both": 216,
+          "glyph_changes_with_same_front_point": 8
+        },
+        {
+          "to_seconds": 3.596667,
+          "occupancy_changes": 42,
+          "glyph_changes_with_ink_in_both": 269,
+          "glyph_changes_with_same_front_point": 15
+        },
+        {
+          "to_seconds": 3.63,
+          "occupancy_changes": 40,
+          "glyph_changes_with_ink_in_both": 282,
+          "glyph_changes_with_same_front_point": 7
+        }
+      ]
+    },
+    {
+      "scene": "christmas-m4",
+      "label": "Front orbit",
+      "start": 4.77,
+      "frames": 16,
+      "changes": [
+        {
+          "to_seconds": 4.803333,
+          "occupancy_changes": 40,
+          "glyph_changes_with_ink_in_both": 386,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 4.836667,
+          "occupancy_changes": 51,
+          "glyph_changes_with_ink_in_both": 355,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 4.87,
+          "occupancy_changes": 46,
+          "glyph_changes_with_ink_in_both": 386,
+          "glyph_changes_with_same_front_point": 3
+        },
+        {
+          "to_seconds": 4.903333,
+          "occupancy_changes": 45,
+          "glyph_changes_with_ink_in_both": 374,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 4.936667,
+          "occupancy_changes": 44,
+          "glyph_changes_with_ink_in_both": 376,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 4.97,
+          "occupancy_changes": 48,
+          "glyph_changes_with_ink_in_both": 360,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 5.003333,
+          "occupancy_changes": 51,
+          "glyph_changes_with_ink_in_both": 373,
+          "glyph_changes_with_same_front_point": 10
+        },
+        {
+          "to_seconds": 5.036667,
+          "occupancy_changes": 41,
+          "glyph_changes_with_ink_in_both": 372,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 5.07,
+          "occupancy_changes": 44,
+          "glyph_changes_with_ink_in_both": 343,
+          "glyph_changes_with_same_front_point": 3
+        },
+        {
+          "to_seconds": 5.103333,
+          "occupancy_changes": 47,
+          "glyph_changes_with_ink_in_both": 380,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 5.136667,
+          "occupancy_changes": 38,
+          "glyph_changes_with_ink_in_both": 364,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 5.17,
+          "occupancy_changes": 42,
+          "glyph_changes_with_ink_in_both": 365,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 5.203333,
+          "occupancy_changes": 34,
+          "glyph_changes_with_ink_in_both": 357,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 5.236667,
+          "occupancy_changes": 30,
+          "glyph_changes_with_ink_in_both": 375,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 5.27,
+          "occupancy_changes": 47,
+          "glyph_changes_with_ink_in_both": 374,
+          "glyph_changes_with_same_front_point": 4
+        }
+      ]
+    },
+    {
+      "scene": "christmas-m4",
+      "label": "Sparkles and oblique letters",
+      "start": 7.05,
+      "frames": 16,
+      "changes": [
+        {
+          "to_seconds": 7.083333,
+          "occupancy_changes": 31,
+          "glyph_changes_with_ink_in_both": 240,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 7.116667,
+          "occupancy_changes": 27,
+          "glyph_changes_with_ink_in_both": 224,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 7.15,
+          "occupancy_changes": 38,
+          "glyph_changes_with_ink_in_both": 223,
+          "glyph_changes_with_same_front_point": 7
+        },
+        {
+          "to_seconds": 7.183333,
+          "occupancy_changes": 21,
+          "glyph_changes_with_ink_in_both": 206,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 7.216667,
+          "occupancy_changes": 24,
+          "glyph_changes_with_ink_in_both": 212,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 7.25,
+          "occupancy_changes": 29,
+          "glyph_changes_with_ink_in_both": 230,
+          "glyph_changes_with_same_front_point": 3
+        },
+        {
+          "to_seconds": 7.283333,
+          "occupancy_changes": 16,
+          "glyph_changes_with_ink_in_both": 199,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 7.316667,
+          "occupancy_changes": 18,
+          "glyph_changes_with_ink_in_both": 218,
+          "glyph_changes_with_same_front_point": 6
+        },
+        {
+          "to_seconds": 7.35,
+          "occupancy_changes": 32,
+          "glyph_changes_with_ink_in_both": 211,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 7.383333,
+          "occupancy_changes": 23,
+          "glyph_changes_with_ink_in_both": 196,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 7.416667,
+          "occupancy_changes": 19,
+          "glyph_changes_with_ink_in_both": 201,
+          "glyph_changes_with_same_front_point": 6
+        },
+        {
+          "to_seconds": 7.45,
+          "occupancy_changes": 24,
+          "glyph_changes_with_ink_in_both": 192,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 7.483333,
+          "occupancy_changes": 16,
+          "glyph_changes_with_ink_in_both": 190,
+          "glyph_changes_with_same_front_point": 8
+        },
+        {
+          "to_seconds": 7.516667,
+          "occupancy_changes": 20,
+          "glyph_changes_with_ink_in_both": 200,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 7.55,
+          "occupancy_changes": 22,
+          "glyph_changes_with_ink_in_both": 179,
+          "glyph_changes_with_same_front_point": 3
+        }
+      ]
+    },
+    {
+      "scene": "rose-bouquet",
+      "label": "Opening petals",
+      "start": 1.67,
+      "frames": 16,
+      "changes": [
+        {
+          "to_seconds": 1.703333,
+          "occupancy_changes": 30,
+          "glyph_changes_with_ink_in_both": 60,
+          "glyph_changes_with_same_front_point": 6
+        },
+        {
+          "to_seconds": 1.736667,
+          "occupancy_changes": 21,
+          "glyph_changes_with_ink_in_both": 52,
+          "glyph_changes_with_same_front_point": 3
+        },
+        {
+          "to_seconds": 1.77,
+          "occupancy_changes": 28,
+          "glyph_changes_with_ink_in_both": 44,
+          "glyph_changes_with_same_front_point": 6
+        },
+        {
+          "to_seconds": 1.803333,
+          "occupancy_changes": 24,
+          "glyph_changes_with_ink_in_both": 36,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 1.836667,
+          "occupancy_changes": 15,
+          "glyph_changes_with_ink_in_both": 45,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 1.87,
+          "occupancy_changes": 19,
+          "glyph_changes_with_ink_in_both": 64,
+          "glyph_changes_with_same_front_point": 6
+        },
+        {
+          "to_seconds": 1.903333,
+          "occupancy_changes": 20,
+          "glyph_changes_with_ink_in_both": 49,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 1.936667,
+          "occupancy_changes": 32,
+          "glyph_changes_with_ink_in_both": 45,
+          "glyph_changes_with_same_front_point": 10
+        },
+        {
+          "to_seconds": 1.97,
+          "occupancy_changes": 19,
+          "glyph_changes_with_ink_in_both": 52,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 2.003333,
+          "occupancy_changes": 21,
+          "glyph_changes_with_ink_in_both": 54,
+          "glyph_changes_with_same_front_point": 10
+        },
+        {
+          "to_seconds": 2.036667,
+          "occupancy_changes": 17,
+          "glyph_changes_with_ink_in_both": 44,
+          "glyph_changes_with_same_front_point": 6
+        },
+        {
+          "to_seconds": 2.07,
+          "occupancy_changes": 18,
+          "glyph_changes_with_ink_in_both": 58,
+          "glyph_changes_with_same_front_point": 13
+        },
+        {
+          "to_seconds": 2.103333,
+          "occupancy_changes": 28,
+          "glyph_changes_with_ink_in_both": 53,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 2.136667,
+          "occupancy_changes": 23,
+          "glyph_changes_with_ink_in_both": 57,
+          "glyph_changes_with_same_front_point": 6
+        },
+        {
+          "to_seconds": 2.17,
+          "occupancy_changes": 21,
+          "glyph_changes_with_ink_in_both": 60,
+          "glyph_changes_with_same_front_point": 10
+        }
+      ]
+    },
+    {
+      "scene": "rose-bouquet",
+      "label": "Greeting entrance",
+      "start": 2.6,
+      "frames": 16,
+      "changes": [
+        {
+          "to_seconds": 2.633333,
+          "occupancy_changes": 18,
+          "glyph_changes_with_ink_in_both": 48,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 2.666667,
+          "occupancy_changes": 11,
+          "glyph_changes_with_ink_in_both": 52,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 2.7,
+          "occupancy_changes": 78,
+          "glyph_changes_with_ink_in_both": 70,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 2.733333,
+          "occupancy_changes": 15,
+          "glyph_changes_with_ink_in_both": 53,
+          "glyph_changes_with_same_front_point": 7
+        },
+        {
+          "to_seconds": 2.766667,
+          "occupancy_changes": 16,
+          "glyph_changes_with_ink_in_both": 55,
+          "glyph_changes_with_same_front_point": 1
+        },
+        {
+          "to_seconds": 2.8,
+          "occupancy_changes": 18,
+          "glyph_changes_with_ink_in_both": 72,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 2.833333,
+          "occupancy_changes": 17,
+          "glyph_changes_with_ink_in_both": 72,
+          "glyph_changes_with_same_front_point": 7
+        },
+        {
+          "to_seconds": 2.866667,
+          "occupancy_changes": 18,
+          "glyph_changes_with_ink_in_both": 67,
+          "glyph_changes_with_same_front_point": 6
+        },
+        {
+          "to_seconds": 2.9,
+          "occupancy_changes": 22,
+          "glyph_changes_with_ink_in_both": 79,
+          "glyph_changes_with_same_front_point": 3
+        },
+        {
+          "to_seconds": 2.933333,
+          "occupancy_changes": 18,
+          "glyph_changes_with_ink_in_both": 73,
+          "glyph_changes_with_same_front_point": 3
+        },
+        {
+          "to_seconds": 2.966667,
+          "occupancy_changes": 19,
+          "glyph_changes_with_ink_in_both": 59,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 3.0,
+          "occupancy_changes": 25,
+          "glyph_changes_with_ink_in_both": 82,
+          "glyph_changes_with_same_front_point": 10
+        },
+        {
+          "to_seconds": 3.033333,
+          "occupancy_changes": 18,
+          "glyph_changes_with_ink_in_both": 81,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 3.066667,
+          "occupancy_changes": 17,
+          "glyph_changes_with_ink_in_both": 75,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 3.1,
+          "occupancy_changes": 28,
+          "glyph_changes_with_ink_in_both": 108,
+          "glyph_changes_with_same_front_point": 9
+        }
+      ]
+    },
+    {
+      "scene": "rose-bouquet",
+      "label": "Falling petals and sway",
+      "start": 6.07,
+      "frames": 16,
+      "changes": [
+        {
+          "to_seconds": 6.103333,
+          "occupancy_changes": 14,
+          "glyph_changes_with_ink_in_both": 47,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 6.136667,
+          "occupancy_changes": 12,
+          "glyph_changes_with_ink_in_both": 39,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 6.17,
+          "occupancy_changes": 12,
+          "glyph_changes_with_ink_in_both": 41,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 6.203333,
+          "occupancy_changes": 14,
+          "glyph_changes_with_ink_in_both": 38,
+          "glyph_changes_with_same_front_point": 3
+        },
+        {
+          "to_seconds": 6.236667,
+          "occupancy_changes": 13,
+          "glyph_changes_with_ink_in_both": 49,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 6.27,
+          "occupancy_changes": 7,
+          "glyph_changes_with_ink_in_both": 52,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 6.303333,
+          "occupancy_changes": 18,
+          "glyph_changes_with_ink_in_both": 38,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 6.336667,
+          "occupancy_changes": 20,
+          "glyph_changes_with_ink_in_both": 54,
+          "glyph_changes_with_same_front_point": 3
+        },
+        {
+          "to_seconds": 6.37,
+          "occupancy_changes": 18,
+          "glyph_changes_with_ink_in_both": 41,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 6.403333,
+          "occupancy_changes": 13,
+          "glyph_changes_with_ink_in_both": 53,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 6.436667,
+          "occupancy_changes": 15,
+          "glyph_changes_with_ink_in_both": 53,
+          "glyph_changes_with_same_front_point": 6
+        },
+        {
+          "to_seconds": 6.47,
+          "occupancy_changes": 12,
+          "glyph_changes_with_ink_in_both": 44,
+          "glyph_changes_with_same_front_point": 3
+        },
+        {
+          "to_seconds": 6.503333,
+          "occupancy_changes": 14,
+          "glyph_changes_with_ink_in_both": 50,
+          "glyph_changes_with_same_front_point": 1
+        },
+        {
+          "to_seconds": 6.536667,
+          "occupancy_changes": 20,
+          "glyph_changes_with_ink_in_both": 37,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 6.57,
+          "occupancy_changes": 17,
+          "glyph_changes_with_ink_in_both": 37,
+          "glyph_changes_with_same_front_point": 7
+        }
+      ]
+    },
+    {
+      "scene": "torus-3d",
+      "label": "Continuous rotation",
+      "start": 1.65,
+      "frames": 16,
+      "changes": [
+        {
+          "to_seconds": 1.683333,
+          "occupancy_changes": 59,
+          "glyph_changes_with_ink_in_both": 247,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 1.716667,
+          "occupancy_changes": 65,
+          "glyph_changes_with_ink_in_both": 255,
+          "glyph_changes_with_same_front_point": 4
+        },
+        {
+          "to_seconds": 1.75,
+          "occupancy_changes": 66,
+          "glyph_changes_with_ink_in_both": 266,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 1.783333,
+          "occupancy_changes": 55,
+          "glyph_changes_with_ink_in_both": 252,
+          "glyph_changes_with_same_front_point": 3
+        },
+        {
+          "to_seconds": 1.816667,
+          "occupancy_changes": 49,
+          "glyph_changes_with_ink_in_both": 263,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 1.85,
+          "occupancy_changes": 70,
+          "glyph_changes_with_ink_in_both": 263,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 1.883333,
+          "occupancy_changes": 50,
+          "glyph_changes_with_ink_in_both": 268,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 1.916667,
+          "occupancy_changes": 53,
+          "glyph_changes_with_ink_in_both": 284,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 1.95,
+          "occupancy_changes": 57,
+          "glyph_changes_with_ink_in_both": 260,
+          "glyph_changes_with_same_front_point": 3
+        },
+        {
+          "to_seconds": 1.983333,
+          "occupancy_changes": 50,
+          "glyph_changes_with_ink_in_both": 259,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 2.016667,
+          "occupancy_changes": 56,
+          "glyph_changes_with_ink_in_both": 278,
+          "glyph_changes_with_same_front_point": 1
+        },
+        {
+          "to_seconds": 2.05,
+          "occupancy_changes": 48,
+          "glyph_changes_with_ink_in_both": 283,
+          "glyph_changes_with_same_front_point": 1
+        },
+        {
+          "to_seconds": 2.083333,
+          "occupancy_changes": 55,
+          "glyph_changes_with_ink_in_both": 323,
+          "glyph_changes_with_same_front_point": 2
+        },
+        {
+          "to_seconds": 2.116667,
+          "occupancy_changes": 48,
+          "glyph_changes_with_ink_in_both": 292,
+          "glyph_changes_with_same_front_point": 5
+        },
+        {
+          "to_seconds": 2.15,
+          "occupancy_changes": 42,
+          "glyph_changes_with_ink_in_both": 287,
+          "glyph_changes_with_same_front_point": 2
+        }
+      ]
+    },
+    {
+      "scene": "m3-growth",
+      "label": "Cycle reset",
+      "start": 3.8,
+      "frames": 16,
+      "changes": [
+        {
+          "to_seconds": 3.833333,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 3.866667,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 3.9,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 3.933333,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 3.966667,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.0,
+          "occupancy_changes": 1091,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.033333,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.066667,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.1,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.133333,
+          "occupancy_changes": 10,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.166667,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 4,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.2,
+          "occupancy_changes": 4,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.233333,
+          "occupancy_changes": 2,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.266667,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 4,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.3,
+          "occupancy_changes": 2,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        }
+      ]
+    },
+    {
+      "scene": "m3-bloom",
+      "label": "Cycle reset",
+      "start": 3.8,
+      "frames": 16,
+      "changes": [
+        {
+          "to_seconds": 3.833333,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 3.866667,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 3.9,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 3.933333,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 3.966667,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.0,
+          "occupancy_changes": 2041,
+          "glyph_changes_with_ink_in_both": 281,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.033333,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.066667,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.1,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.133333,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.166667,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.2,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.233333,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.266667,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        },
+        {
+          "to_seconds": 4.3,
+          "occupancy_changes": 0,
+          "glyph_changes_with_ink_in_both": 0,
+          "glyph_changes_with_same_front_point": 0
+        }
+      ]
+    }
+  ],
+  "motion_archive_sha256": "d22b4abf347048778f76c23b702cacce1e8eb0889abff074076406350207af8a"
+}
