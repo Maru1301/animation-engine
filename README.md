@@ -1,0 +1,265 @@
+# Terminal Animation Engine
+
+Play colored terminal animations in Windows Terminal from PowerShell. The engine requires Python 3.11 or later. The procedural point-rendering demos also require NumPy.
+
+## Install and run
+
+1. Install Python 3.11 or newer and open a PowerShell tab in Windows Terminal. If `python` resolves to the Microsoft Store shortcut, install the [Python install manager](https://docs.python.org/3/using/windows.html#installation) and run `py install 3.14`. Then use `py -3.14` in the commands below.
+2. Change to the project directory and check your Python version.
+
+   ```powershell
+   Set-Location "$HOME\terminal-animation-engine"
+   python --version
+   ```
+
+3. Run the package directly from the project directory.
+
+   ```powershell
+   python -m terminal_animation
+   python -m terminal_animation cube --fps 60 --color truecolor
+   python -m terminal_animation fire --fps 30 --color 256
+   python main.py --animation christmas --fps 30
+   python -m terminal_animation --help
+   ```
+
+If your installation exposes the Windows Python launcher, you can use `py -3.11 -m terminal_animation` with Python 3.11 installed. Use the same Python interpreter for the test command.
+
+| Animation | CLI argument |
+| --- | --- |
+| Matrix digital rain | `matrix` (default) |
+| Rotating 3D cube | `cube` |
+| Rotating ASCII donut | `donut` |
+| Rotating parametric point-cloud torus (NumPy) | `torus-3d` |
+| Progressive tree growth (NumPy) | `m3-growth` |
+| Opening flower petals (NumPy) | `m3-bloom` |
+| Fire particle simulation | `fire` |
+| Starfield simulation | `starfield` |
+| Christmas tree with twinkling lights and accumulating snow | `christmas` |
+| Cinematic 3D Christmas scene | `christmas-v2` |
+| High-definition 3D ASCII Christmas scene | `christmas-v3` |
+| Sculpted pine and foreground greeting preview | `christmas-v4` |
+| Progressively growing Christmas tree on the shared point renderer (NumPy) | `christmas-m4` |
+| Blooming rose bouquet with animated lettering (NumPy) | `rose-bouquet` |
+
+The Christmas scenes and NumPy demos default to 30 FPS. The other animations default to 45 FPS. Use `--fps` with an integer from 30 through 60. Color detection uses true color when Windows Terminal or `COLORTERM` advertises support and otherwise uses ANSI 256-color. Set `--color 256` or `--color truecolor` to override detection.
+
+Add `--color truecolor` to the Christmas command to force 24-bit lighting and greeting colors. The full greeting fits in terminals at least 11 columns wide.
+
+Resize the terminal while the animation runs. Press **Ctrl+C** to stop and return to your PowerShell prompt. The renderer uses the alternate screen, restores the original console mode on Windows, and shows the cursor on exit.
+
+## Cinematic Christmas scene
+
+```powershell
+python main.py --animation christmas-v2 --fps 30
+python main.py --animation christmas-v2 --capture christmas-front.png --time 0 --columns 144 --rows 44
+python main.py --animation christmas-v2 --capture christmas-side.png --time 3.9
+python main.py --animation christmas-v2 --capture christmas-back.png --time 9
+```
+
+The animation draws inside the terminal using 24-bit upper half-block cells.
+Use a window around 120 columns by 36 rows or larger for the smallest glyph
+details. Press **Ctrl+C** to exit. Captures use fixed scene seeds and the same
+software color and depth framebuffer as the animation. The capture command
+writes a PNG without opening a terminal session or another application.
+
+## High-definition ASCII Christmas scene
+
+```powershell
+python main.py --animation christmas-v3 --quality ultra --fps 30
+python main.py --animation christmas-v3 --quality ultra --capture christmas-front.ans --time 0 --columns 240 --rows 80
+python main.py --animation christmas-v3 --capture christmas-rear.txt --time 9 --columns 320 --rows 100
+```
+
+V3 uses visible ASCII glyphs with true-color foreground ink on a nearly
+black background. V2 remains available for comparing half-block graphics.
+For a 240 × 80 or larger viewport, install the optional NumPy accelerator
+with `python -m pip install numpy`. The standard-library renderer also
+works and reduces live sampling detail as needed.
+
+| Preset | Color/depth samples per terminal cell |
+| --- | --- |
+| `low` | 1 × 1 |
+| `medium` | 1 × 2 |
+| `high` | 2 × 4 |
+| `ultra` | 3 × 6 |
+
+The scene uses the current terminal size at every preset. It reduces
+sampling after sustained slow frames. Use `--no-adaptive-quality` to keep a
+fixed preset, or `--ramp " .,:;irsXA253hMHGS#9B&@"` to customize ink
+density. The default greeting and tree speeds are 20 and 6.4 degrees per
+second. Use `--greeting-speed`, `--tree-speed`, `--greeting-direction`,
+and `--tree-direction` to adjust them independently. Direction `left`
+means that foreground geometry moves to screen left.
+
+Use Cascadia Mono or Consolas in Windows Terminal. Start at 11–12 pt for
+an approximately 144 × 44 viewport. For more cells on a larger display,
+maximize the window and try 8–10 pt, using Ctrl+mouse wheel to adjust for
+your display scaling and readability. Capture files ending in `.ans`
+retain ANSI color and cursor placement. Files ending in `.txt` contain the
+same glyphs as plain text. Capture timing and quality are fixed by the
+command-line arguments.
+
+## Christmas V4 composition preview
+
+```powershell
+python main.py --animation christmas-v4 --quality high --fps 30
+python main.py --animation christmas-v4 --capture christmas-v4-front.ans --time 0 --columns 144 --rows 44
+python main.py --animation christmas-v4 --capture christmas-v4-rear.ans --time 9 --columns 240 --rows 80
+```
+
+V4 uses the V3 rotation, quality, and capture options. Compare the
+[composition captures](captures/christmas-v4/) with the same camera and
+quality settings. The preview focuses on canopy shape and greeting spacing.
+
+## Christmas on the shared point renderer
+
+```powershell
+python main.py --animation christmas-m4 --fps 30
+python main.py --animation christmas-m4 --capture front.ans --time 4.8 --columns 144 --rows 44
+python main.py --animation christmas-m4 --capture rear.ans --time 13.8 --columns 144 --rows 44
+```
+
+`christmas-m4` requires NumPy. The pine grows over the first 4.8 seconds.
+Its overlapping boughs have shaded undersides and irregular tips. The greeting
+enters after 3.25 seconds so the early growth is easy to see.
+Snow, sparkles, lights, and the orbiting greeting continue after it matures.
+Tree and greeting speeds and directions are independently configurable via
+`--tree-speed`, `--greeting-speed`, `--tree-direction`, and
+`--greeting-direction`. The scene uses the same camera, depth, material,
+and ASCII character selection as the torus and M3 demos.
+
+Compare the [growth](captures/christmas-m4/growth.png),
+[foreground orbit](captures/christmas-m4/hero.png), and
+[rear occlusion](captures/christmas-m4/rear.png) at 144 by 44 cells.
+Additional views were captured at [80 by 28](captures/christmas-m4/narrow.png)
+and [240 by 80](captures/christmas-m4/hd.png). Use `--quality low` for a
+lighter workload. Live playback can lower sampling quality. Use
+`--no-adaptive-quality` to hold a fixed preset. Run `christmas-v4` for the
+previous composition and renderer.
+
+## Rose bouquet
+
+```powershell
+python main.py --animation rose-bouquet
+python main.py --animation rose-bouquet --quality low --fps 30
+python main.py --animation rose-bouquet --quality high --capture bouquet.ans --time 6.25 --columns 144 --rows 44
+```
+
+`rose-bouquet` requires NumPy and defaults to medium quality and a
+30 FPS target. Its five parametric roses open on separate tracks over
+the first 5.5 seconds. The bouquet continues to sway as loose petals
+tumble, background sparkles twinkle, and the extruded **FOR YOU**
+greeting tilts below the wrapping and ribbon. Press **Ctrl+C** to exit.
+
+Compare the [buds](captures/rose-bouquet/bud.png),
+[opening petals](captures/rose-bouquet/opening.png), and
+[full bloom](captures/rose-bouquet/hero.png) at 144 by 44 cells.
+The [narrow frame](captures/rose-bouquet/narrow.png) uses medium quality
+at 80 by 28. The [large frame](captures/rose-bouquet/hd.png) uses ultra
+at 240 by 80.
+
+## Extend the engine
+
+Implement `Animation.draw(frame, elapsed)` in `terminal_animation/animations/`. Advance state using the elapsed seconds and draw into the cleared `Framebuffer` with `frame.put(x, y, glyph, color)`. Cells use zero-based coordinates and one printable ASCII character. Colors are an ANSI palette index from 0 through 255, an RGB tuple, or `None` for the terminal foreground. Register the class in `ANIMATIONS` in that package to expose it in the CLI.
+
+The engine handles the render loop and resizing. The renderer handles ANSI output and the terminal session, while `timing.py` handles frame pacing and `colors.py` handles palette conversion.
+
+## Procedural point rendering
+
+The optional NumPy point-rendering API accepts a `PointCloud` with world-space
+positions, normals, linear RGB colors, and material IDs. Create a
+`PointRenderer` with material glyph ramps and `PointLighting`, then call
+`render(cloud, camera, frame, seconds=t)` with a `Camera3D` sized to your
+existing character framebuffer. Use `pixel_aspect=2` for cells that are twice
+as tall as they are wide. Optional reveal times and a world-space
+`tangent` attribute control visibility and directional glyphs.
+
+Install NumPy to run the point renderer. The existing animations also run
+with their standard-library paths. The [point-cloud fixture](captures/m1-point-cloud.png)
+shows depth overlap between two independently shaded materials.
+
+## Parametric geometry and rotating torus
+
+```powershell
+python main.py --animation torus-3d --fps 30
+python main.py --animation torus-3d --capture torus.ans --time 3.5 --columns 80 --rows 24
+```
+
+The NumPy scene caches its point cloud and rotates it at render time.
+[Front angle](captures/m2-torus-front.png) and [second angle](captures/m2-torus-angle.png)
+were rendered at the same 80×24 size as the legacy reference.
+
+Use `graphics3d.geometry` to sample a custom curve or surface or to create a
+sphere, cylinder, cone, torus, or disk. A surface callback receives arrays
+`u` and `v` and returns positions with shape `u.shape + (3,)`. Set
+`periodic=(True, False)` for a closed first parameter. Open parameters
+include their endpoints. Provide analytic normals at poles and other
+singularities. A curve callback receives a one-dimensional parameter array
+and supplies a tangent attribute for directional ink.
+
+Combine sampled geometry with `merge_point_clouds` using material IDs from
+the same material table. Use `graphics3d.extrude.extrude_strokes` to turn
+supplied XY polylines into sampled front, back, and side surfaces. Render
+the result with the same `PointRenderer` used by the torus.
+
+## Timeline and deformation
+
+Use a timeline to sample named scalar or tuple values at any timestamp.
+A keyframe's easing applies to the interval starting at that keyframe.
+Clips can run in sequence or in parallel. Completed channels hold their
+values, and parallel clips must have independent channels. A looping
+timeline wraps to the start at the cycle boundary. Markers query the
+current cycle, and a looping marker must occur before the cycle ends.
+
+```python
+from terminal_animation.timeline import Keyframe, Timeline, TimelinePlayer, Track, clip, sequence, smoothstep
+
+growth = Track([Keyframe(0, 0.25, smoothstep), Keyframe(2, 1)])
+timeline = Timeline(sequence(clip(2, growth=growth), clip(1)), loop=True)
+player = TimelinePlayer(timeline)
+
+# Live input from Animation.draw(frame, elapsed)
+channels = player.advance(elapsed)
+# Deterministic capture at a specific time
+channels = timeline.sample(seconds)
+```
+
+Use `graphics3d.deform.PointWorkspace` to evaluate cached NumPy geometry.
+A workspace holds an immutable source cloud and reuses its working position,
+normal, and tangent arrays. Use `Transform.from_pose` for translation,
+rotation, and scale about a pivot, `parent @ child` to compose poses, and
+`orbit_y` to position a pose around the vertical axis.
+
+An optional warp callback accepts source positions and absolute seconds. It
+returns the deformed positions and a Jacobian with rows for output axes
+and columns for input axes. Supply one 3x3 matrix or one per point.
+The workspace applies the warp before the pose and updates normals and
+tangents from the derivatives. Pass `timeline.local_time(seconds)` to
+`PointRenderer.render` to restart point reveal when a repeating cycle wraps.
+
+Run either M3 demo from PowerShell. Each repeats on a four-second cycle.
+Press **Ctrl+C** to exit.
+
+```powershell
+python -m pip install numpy
+python main.py --animation m3-growth --fps 30
+python main.py --animation m3-bloom --fps 30
+python main.py --animation m3-bloom --capture bloom.ans --time 3.5 --columns 48 --rows 28
+```
+
+Use `assemble_point_groups` when several objects share one depth buffer.
+It returns the workspace and named slices that can each receive their
+own pose or deformation. The M3 bloom and rose bouquet share the
+`radial_bend` warp for scaling and curling surfaces about their Y axis.
+
+The [growth](captures/m3-growth.png) and [bloom](captures/m3-bloom.png)
+demos use the same timeline and point renderer. The strips show 0.75,
+1.85, and 3.50 seconds at 48 by 28 cells.
+
+## Run tests
+
+```powershell
+python -m unittest discover -s tests -v
+```
+
+The tests cover framebuffer operations, projection and line rasterization, ANSI output, frame pacing, and resizing and cleanup. For an interactive check, launch an animation, resize the window, and press **Ctrl+C**. The previous screen content and PowerShell prompt should be visible again.
