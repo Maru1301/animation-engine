@@ -166,9 +166,9 @@ def _tree(samples, spacing, seed):
                       reveal_times=reveal_at(points.positions), attributes=points.attributes), bulbs
 
 
-def _presents(spacing):
+def _presents(spacing, gifts=GIFTS):
     wrapped = []
-    for gift in GIFTS:
+    for gift in gifts:
         w, h, d = xyz(gift.size)
         paper = linear_rgb(gift.paper.color)
         ribbon = linear_rgb(gift.ribbon.color)

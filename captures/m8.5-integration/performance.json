@@ -1,0 +1,4183 @@
+{
+  "cached_morphology": {
+    "poses_checked": 125,
+    "position_error_p95_max": [
+      0.001312171731842681,
+      0.0038287220522761345
+    ],
+    "normal_angle_degrees_p95_max": [
+      0.3238512873649597,
+      89.290283203125
+    ],
+    "normal_samples": 724250,
+    "normals_more_than_ten_degrees": 1190,
+    "per_head_ms_p50_p95": {
+      "analytical": [
+        24.6403,
+        34.22584
+      ],
+      "cached": [
+        0.5604,
+        0.8991799999999999
+      ]
+    }
+  },
+  "scenes": {
+    "christmas": [
+      {
+        "grid": [
+          80,
+          28
+        ],
+        "quality": "medium",
+        "time": 2.65,
+        "frames_per_repeat": 24,
+        "samples": [
+          71441,
+          71441
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              0.985,
+              1.33
+            ],
+            "renderer_ms": [
+              2.419,
+              2.813
+            ],
+            "ansi_presentation_ms": [
+              0.321,
+              0.35
+            ],
+            "total_ms": [
+              3.752,
+              4.15
+            ],
+            "ink_cells": [
+              799.0,
+              847.25
+            ],
+            "ansi_bytes": [
+              4452.0,
+              5215.5
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.026,
+              1.595
+            ],
+            "renderer_ms": [
+              2.48,
+              3.229
+            ],
+            "ansi_presentation_ms": [
+              0.293,
+              0.466
+            ],
+            "total_ms": [
+              3.855,
+              4.9
+            ],
+            "ink_cells": [
+              799.0,
+              847.25
+            ],
+            "ansi_bytes": [
+              4452.0,
+              5215.5
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.009,
+              1.366
+            ],
+            "renderer_ms": [
+              2.552,
+              3.91
+            ],
+            "ansi_presentation_ms": [
+              0.286,
+              0.329
+            ],
+            "total_ms": [
+              3.865,
+              5.271
+            ],
+            "ink_cells": [
+              799.0,
+              847.25
+            ],
+            "ansi_bytes": [
+              4452.0,
+              5215.5
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              0.957,
+              1.818
+            ],
+            "renderer_ms": [
+              2.343,
+              3.536
+            ],
+            "ansi_presentation_ms": [
+              0.304,
+              0.393
+            ],
+            "total_ms": [
+              3.7,
+              5.719
+            ],
+            "ink_cells": [
+              799.0,
+              847.25
+            ],
+            "ansi_bytes": [
+              4495.0,
+              5460.05
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.106,
+              1.462
+            ],
+            "renderer_ms": [
+              2.61,
+              3.515
+            ],
+            "ansi_presentation_ms": [
+              0.292,
+              0.426
+            ],
+            "total_ms": [
+              4.023,
+              5.234
+            ],
+            "ink_cells": [
+              799.0,
+              847.25
+            ],
+            "ansi_bytes": [
+              4495.0,
+              5460.05
+            ]
+          },
+          {
+            "geometry_ms": [
+              0.919,
+              1.442
+            ],
+            "renderer_ms": [
+              2.306,
+              2.802
+            ],
+            "ansi_presentation_ms": [
+              0.256,
+              0.296
+            ],
+            "total_ms": [
+              3.52,
+              4.249
+            ],
+            "ink_cells": [
+              799.0,
+              847.25
+            ],
+            "ansi_bytes": [
+              4495.0,
+              5460.05
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          80,
+          28
+        ],
+        "quality": "medium",
+        "time": 6.18,
+        "frames_per_repeat": 24,
+        "samples": [
+          71441,
+          71441
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              2.825,
+              3.281
+            ],
+            "renderer_ms": [
+              4.078,
+              5.309
+            ],
+            "ansi_presentation_ms": [
+              0.496,
+              0.546
+            ],
+            "total_ms": [
+              7.48,
+              8.891
+            ],
+            "ink_cells": [
+              977.0,
+              981.85
+            ],
+            "ansi_bytes": [
+              8417.0,
+              9096.75
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.676,
+              3.484
+            ],
+            "renderer_ms": [
+              3.751,
+              4.873
+            ],
+            "ansi_presentation_ms": [
+              0.409,
+              0.535
+            ],
+            "total_ms": [
+              7.046,
+              8.644
+            ],
+            "ink_cells": [
+              977.0,
+              981.85
+            ],
+            "ansi_bytes": [
+              8417.0,
+              9096.75
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.728,
+              3.256
+            ],
+            "renderer_ms": [
+              3.988,
+              4.901
+            ],
+            "ansi_presentation_ms": [
+              0.42,
+              0.593
+            ],
+            "total_ms": [
+              7.234,
+              8.585
+            ],
+            "ink_cells": [
+              977.0,
+              981.85
+            ],
+            "ansi_bytes": [
+              8417.0,
+              9096.75
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              2.769,
+              3.402
+            ],
+            "renderer_ms": [
+              3.569,
+              4.35
+            ],
+            "ansi_presentation_ms": [
+              0.485,
+              0.573
+            ],
+            "total_ms": [
+              6.822,
+              8.374
+            ],
+            "ink_cells": [
+              977.0,
+              981.85
+            ],
+            "ansi_bytes": [
+              8458.0,
+              9064.3
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.641,
+              3.364
+            ],
+            "renderer_ms": [
+              3.853,
+              4.584
+            ],
+            "ansi_presentation_ms": [
+              0.426,
+              0.57
+            ],
+            "total_ms": [
+              6.965,
+              8.246
+            ],
+            "ink_cells": [
+              977.0,
+              981.85
+            ],
+            "ansi_bytes": [
+              8458.0,
+              9064.3
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.83,
+              3.87
+            ],
+            "renderer_ms": [
+              3.901,
+              4.53
+            ],
+            "ansi_presentation_ms": [
+              0.417,
+              0.653
+            ],
+            "total_ms": [
+              7.058,
+              8.914
+            ],
+            "ink_cells": [
+              977.0,
+              981.85
+            ],
+            "ansi_bytes": [
+              8458.0,
+              9064.3
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          80,
+          28
+        ],
+        "quality": "high",
+        "time": 2.65,
+        "frames_per_repeat": 24,
+        "samples": [
+          91848,
+          91848
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              1.332,
+              2.19
+            ],
+            "renderer_ms": [
+              3.326,
+              3.929
+            ],
+            "ansi_presentation_ms": [
+              0.32,
+              0.443
+            ],
+            "total_ms": [
+              4.933,
+              6.005
+            ],
+            "ink_cells": [
+              840.5,
+              889.95
+            ],
+            "ansi_bytes": [
+              4546.0,
+              5352.5
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.16,
+              1.866
+            ],
+            "renderer_ms": [
+              2.876,
+              4.096
+            ],
+            "ansi_presentation_ms": [
+              0.283,
+              0.357
+            ],
+            "total_ms": [
+              4.499,
+              5.821
+            ],
+            "ink_cells": [
+              840.5,
+              889.95
+            ],
+            "ansi_bytes": [
+              4546.0,
+              5352.5
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.337,
+              2.022
+            ],
+            "renderer_ms": [
+              3.248,
+              4.215
+            ],
+            "ansi_presentation_ms": [
+              0.3,
+              0.37
+            ],
+            "total_ms": [
+              4.981,
+              6.082
+            ],
+            "ink_cells": [
+              840.5,
+              889.95
+            ],
+            "ansi_bytes": [
+              4546.0,
+              5352.5
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              1.189,
+              1.491
+            ],
+            "renderer_ms": [
+              2.962,
+              3.923
+            ],
+            "ansi_presentation_ms": [
+              0.307,
+              0.629
+            ],
+            "total_ms": [
+              4.463,
+              5.581
+            ],
+            "ink_cells": [
+              840.5,
+              889.95
+            ],
+            "ansi_bytes": [
+              4530.5,
+              5563.0
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.243,
+              1.882
+            ],
+            "renderer_ms": [
+              2.971,
+              3.616
+            ],
+            "ansi_presentation_ms": [
+              0.296,
+              0.461
+            ],
+            "total_ms": [
+              4.705,
+              5.454
+            ],
+            "ink_cells": [
+              840.5,
+              889.95
+            ],
+            "ansi_bytes": [
+              4530.5,
+              5563.0
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.264,
+              1.826
+            ],
+            "renderer_ms": [
+              3.12,
+              3.694
+            ],
+            "ansi_presentation_ms": [
+              0.308,
+              0.513
+            ],
+            "total_ms": [
+              4.703,
+              5.797
+            ],
+            "ink_cells": [
+              840.5,
+              889.95
+            ],
+            "ansi_bytes": [
+              4530.5,
+              5563.0
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          80,
+          28
+        ],
+        "quality": "high",
+        "time": 6.18,
+        "frames_per_repeat": 24,
+        "samples": [
+          91848,
+          91848
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              3.378,
+              4.218
+            ],
+            "renderer_ms": [
+              5.256,
+              6.797
+            ],
+            "ansi_presentation_ms": [
+              0.503,
+              0.723
+            ],
+            "total_ms": [
+              9.078,
+              10.427
+            ],
+            "ink_cells": [
+              1013.0,
+              1016.0
+            ],
+            "ansi_bytes": [
+              8471.0,
+              9032.6
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.031,
+              4.076
+            ],
+            "renderer_ms": [
+              5.03,
+              5.74
+            ],
+            "ansi_presentation_ms": [
+              0.493,
+              0.728
+            ],
+            "total_ms": [
+              8.895,
+              9.501
+            ],
+            "ink_cells": [
+              1013.0,
+              1016.0
+            ],
+            "ansi_bytes": [
+              8471.0,
+              9032.6
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.078,
+              4.364
+            ],
+            "renderer_ms": [
+              5.077,
+              6.485
+            ],
+            "ansi_presentation_ms": [
+              0.476,
+              0.802
+            ],
+            "total_ms": [
+              8.718,
+              10.717
+            ],
+            "ink_cells": [
+              1013.0,
+              1016.0
+            ],
+            "ansi_bytes": [
+              8471.0,
+              9032.6
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              3.311,
+              4.108
+            ],
+            "renderer_ms": [
+              4.933,
+              7.394
+            ],
+            "ansi_presentation_ms": [
+              0.53,
+              0.753
+            ],
+            "total_ms": [
+              8.722,
+              12.122
+            ],
+            "ink_cells": [
+              1013.0,
+              1016.0
+            ],
+            "ansi_bytes": [
+              8499.0,
+              9090.1
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.099,
+              3.859
+            ],
+            "renderer_ms": [
+              4.734,
+              5.797
+            ],
+            "ansi_presentation_ms": [
+              0.475,
+              0.717
+            ],
+            "total_ms": [
+              8.471,
+              10.691
+            ],
+            "ink_cells": [
+              1013.0,
+              1016.0
+            ],
+            "ansi_bytes": [
+              8499.0,
+              9090.1
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.226,
+              4.151
+            ],
+            "renderer_ms": [
+              5.001,
+              6.14
+            ],
+            "ansi_presentation_ms": [
+              0.472,
+              0.551
+            ],
+            "total_ms": [
+              8.841,
+              10.261
+            ],
+            "ink_cells": [
+              1013.0,
+              1016.0
+            ],
+            "ansi_bytes": [
+              8499.0,
+              9090.1
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          144,
+          44
+        ],
+        "quality": "medium",
+        "time": 2.65,
+        "frames_per_repeat": 24,
+        "samples": [
+          71441,
+          71441
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              0.986,
+              1.314
+            ],
+            "renderer_ms": [
+              3.072,
+              4.072
+            ],
+            "ansi_presentation_ms": [
+              0.643,
+              0.82
+            ],
+            "total_ms": [
+              4.708,
+              6.104
+            ],
+            "ink_cells": [
+              1746.0,
+              1844.25
+            ],
+            "ansi_bytes": [
+              9742.5,
+              11814.4
+            ]
+          },
+          {
+            "geometry_ms": [
+              0.963,
+              1.225
+            ],
+            "renderer_ms": [
+              3.024,
+              3.644
+            ],
+            "ansi_presentation_ms": [
+              0.628,
+              0.754
+            ],
+            "total_ms": [
+              4.702,
+              5.673
+            ],
+            "ink_cells": [
+              1746.0,
+              1844.25
+            ],
+            "ansi_bytes": [
+              9742.5,
+              11814.4
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.032,
+              1.375
+            ],
+            "renderer_ms": [
+              3.264,
+              4.921
+            ],
+            "ansi_presentation_ms": [
+              0.651,
+              1.061
+            ],
+            "total_ms": [
+              5.094,
+              7.452
+            ],
+            "ink_cells": [
+              1746.0,
+              1844.25
+            ],
+            "ansi_bytes": [
+              9742.5,
+              11814.4
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              0.967,
+              1.549
+            ],
+            "renderer_ms": [
+              3.108,
+              3.856
+            ],
+            "ansi_presentation_ms": [
+              0.656,
+              0.861
+            ],
+            "total_ms": [
+              4.777,
+              5.905
+            ],
+            "ink_cells": [
+              1746.0,
+              1844.25
+            ],
+            "ansi_bytes": [
+              10250.0,
+              12042.0
+            ]
+          },
+          {
+            "geometry_ms": [
+              0.967,
+              1.133
+            ],
+            "renderer_ms": [
+              3.049,
+              3.795
+            ],
+            "ansi_presentation_ms": [
+              0.637,
+              0.698
+            ],
+            "total_ms": [
+              4.71,
+              5.786
+            ],
+            "ink_cells": [
+              1746.0,
+              1844.25
+            ],
+            "ansi_bytes": [
+              10250.0,
+              12042.0
+            ]
+          },
+          {
+            "geometry_ms": [
+              0.979,
+              1.094
+            ],
+            "renderer_ms": [
+              3.137,
+              4.08
+            ],
+            "ansi_presentation_ms": [
+              0.632,
+              0.725
+            ],
+            "total_ms": [
+              4.749,
+              5.725
+            ],
+            "ink_cells": [
+              1746.0,
+              1844.25
+            ],
+            "ansi_bytes": [
+              10250.0,
+              12042.0
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          144,
+          44
+        ],
+        "quality": "medium",
+        "time": 6.18,
+        "frames_per_repeat": 24,
+        "samples": [
+          71441,
+          71441
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              2.508,
+              3.095
+            ],
+            "renderer_ms": [
+              4.405,
+              5.291
+            ],
+            "ansi_presentation_ms": [
+              0.939,
+              1.168
+            ],
+            "total_ms": [
+              7.807,
+              9.071
+            ],
+            "ink_cells": [
+              2175.5,
+              2187.85
+            ],
+            "ansi_bytes": [
+              18364.0,
+              19413.9
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.494,
+              3.35
+            ],
+            "renderer_ms": [
+              4.444,
+              5.486
+            ],
+            "ansi_presentation_ms": [
+              0.939,
+              1.398
+            ],
+            "total_ms": [
+              8.18,
+              10.701
+            ],
+            "ink_cells": [
+              2175.5,
+              2187.85
+            ],
+            "ansi_bytes": [
+              18364.0,
+              19413.9
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.594,
+              3.417
+            ],
+            "renderer_ms": [
+              4.475,
+              5.211
+            ],
+            "ansi_presentation_ms": [
+              0.924,
+              1.292
+            ],
+            "total_ms": [
+              7.956,
+              9.545
+            ],
+            "ink_cells": [
+              2175.5,
+              2187.85
+            ],
+            "ansi_bytes": [
+              18364.0,
+              19413.9
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              2.522,
+              3.013
+            ],
+            "renderer_ms": [
+              4.419,
+              4.947
+            ],
+            "ansi_presentation_ms": [
+              1.056,
+              1.247
+            ],
+            "total_ms": [
+              7.925,
+              8.939
+            ],
+            "ink_cells": [
+              2175.5,
+              2187.85
+            ],
+            "ansi_bytes": [
+              18721.5,
+              19893.3
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.495,
+              2.966
+            ],
+            "renderer_ms": [
+              4.294,
+              5.637
+            ],
+            "ansi_presentation_ms": [
+              0.918,
+              1.377
+            ],
+            "total_ms": [
+              7.901,
+              9.172
+            ],
+            "ink_cells": [
+              2175.5,
+              2187.85
+            ],
+            "ansi_bytes": [
+              18721.5,
+              19893.3
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.601,
+              3.328
+            ],
+            "renderer_ms": [
+              4.445,
+              5.757
+            ],
+            "ansi_presentation_ms": [
+              0.972,
+              1.133
+            ],
+            "total_ms": [
+              7.898,
+              9.365
+            ],
+            "ink_cells": [
+              2175.5,
+              2187.85
+            ],
+            "ansi_bytes": [
+              18721.5,
+              19893.3
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          144,
+          44
+        ],
+        "quality": "high",
+        "time": 2.65,
+        "frames_per_repeat": 24,
+        "samples": [
+          91848,
+          91848
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              1.24,
+              1.613
+            ],
+            "renderer_ms": [
+              3.676,
+              5.1
+            ],
+            "ansi_presentation_ms": [
+              0.7,
+              0.917
+            ],
+            "total_ms": [
+              5.75,
+              7.236
+            ],
+            "ink_cells": [
+              1901.5,
+              1999.95
+            ],
+            "ansi_bytes": [
+              9984.0,
+              11793.05
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.236,
+              1.602
+            ],
+            "renderer_ms": [
+              3.752,
+              5.035
+            ],
+            "ansi_presentation_ms": [
+              0.681,
+              0.792
+            ],
+            "total_ms": [
+              5.823,
+              7.289
+            ],
+            "ink_cells": [
+              1901.5,
+              1999.95
+            ],
+            "ansi_bytes": [
+              9984.0,
+              11793.05
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.231,
+              1.516
+            ],
+            "renderer_ms": [
+              3.731,
+              4.404
+            ],
+            "ansi_presentation_ms": [
+              0.677,
+              1.044
+            ],
+            "total_ms": [
+              5.75,
+              6.498
+            ],
+            "ink_cells": [
+              1901.5,
+              1999.95
+            ],
+            "ansi_bytes": [
+              9984.0,
+              11793.05
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              1.214,
+              1.546
+            ],
+            "renderer_ms": [
+              3.692,
+              5.008
+            ],
+            "ansi_presentation_ms": [
+              0.715,
+              0.851
+            ],
+            "total_ms": [
+              5.59,
+              7.238
+            ],
+            "ink_cells": [
+              1901.5,
+              1999.95
+            ],
+            "ansi_bytes": [
+              10246.5,
+              12173.45
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.193,
+              1.593
+            ],
+            "renderer_ms": [
+              3.529,
+              5.421
+            ],
+            "ansi_presentation_ms": [
+              0.648,
+              0.743
+            ],
+            "total_ms": [
+              5.434,
+              7.333
+            ],
+            "ink_cells": [
+              1901.5,
+              1999.95
+            ],
+            "ansi_bytes": [
+              10246.5,
+              12173.45
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.197,
+              1.673
+            ],
+            "renderer_ms": [
+              3.571,
+              6.049
+            ],
+            "ansi_presentation_ms": [
+              0.672,
+              0.794
+            ],
+            "total_ms": [
+              5.66,
+              7.856
+            ],
+            "ink_cells": [
+              1901.5,
+              1999.95
+            ],
+            "ansi_bytes": [
+              10246.5,
+              12173.45
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          144,
+          44
+        ],
+        "quality": "high",
+        "time": 6.18,
+        "frames_per_repeat": 24,
+        "samples": [
+          91848,
+          91848
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              3.145,
+              4.025
+            ],
+            "renderer_ms": [
+              6.051,
+              8.092
+            ],
+            "ansi_presentation_ms": [
+              1.109,
+              1.505
+            ],
+            "total_ms": [
+              10.539,
+              12.345
+            ],
+            "ink_cells": [
+              2303.5,
+              2318.0
+            ],
+            "ansi_bytes": [
+              18683.0,
+              19498.4
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.071,
+              3.876
+            ],
+            "renderer_ms": [
+              5.609,
+              8.869
+            ],
+            "ansi_presentation_ms": [
+              0.983,
+              1.311
+            ],
+            "total_ms": [
+              9.91,
+              13.11
+            ],
+            "ink_cells": [
+              2303.5,
+              2318.0
+            ],
+            "ansi_bytes": [
+              18683.0,
+              19498.4
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.114,
+              3.541
+            ],
+            "renderer_ms": [
+              5.609,
+              6.855
+            ],
+            "ansi_presentation_ms": [
+              0.986,
+              1.13
+            ],
+            "total_ms": [
+              9.769,
+              11.104
+            ],
+            "ink_cells": [
+              2303.5,
+              2318.0
+            ],
+            "ansi_bytes": [
+              18683.0,
+              19498.4
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              3.015,
+              3.976
+            ],
+            "renderer_ms": [
+              5.599,
+              7.248
+            ],
+            "ansi_presentation_ms": [
+              1.141,
+              1.605
+            ],
+            "total_ms": [
+              10.133,
+              11.6
+            ],
+            "ink_cells": [
+              2303.5,
+              2318.0
+            ],
+            "ansi_bytes": [
+              18736.0,
+              19958.25
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.195,
+              3.982
+            ],
+            "renderer_ms": [
+              5.995,
+              11.915
+            ],
+            "ansi_presentation_ms": [
+              1.018,
+              1.409
+            ],
+            "total_ms": [
+              10.343,
+              16.136
+            ],
+            "ink_cells": [
+              2303.5,
+              2318.0
+            ],
+            "ansi_bytes": [
+              18736.0,
+              19958.25
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.089,
+              3.396
+            ],
+            "renderer_ms": [
+              5.618,
+              6.257
+            ],
+            "ansi_presentation_ms": [
+              0.993,
+              1.24
+            ],
+            "total_ms": [
+              9.688,
+              11.216
+            ],
+            "ink_cells": [
+              2303.5,
+              2318.0
+            ],
+            "ansi_bytes": [
+              18736.0,
+              19958.25
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          240,
+          80
+        ],
+        "quality": "medium",
+        "time": 2.65,
+        "frames_per_repeat": 24,
+        "samples": [
+          71441,
+          71441
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              1.035,
+              1.357
+            ],
+            "renderer_ms": [
+              4.863,
+              12.079
+            ],
+            "ansi_presentation_ms": [
+              1.747,
+              1.934
+            ],
+            "total_ms": [
+              7.751,
+              15.161
+            ],
+            "ink_cells": [
+              3867.0,
+              4122.2
+            ],
+            "ansi_bytes": [
+              30424.0,
+              34957.85
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.013,
+              1.152
+            ],
+            "renderer_ms": [
+              4.659,
+              10.474
+            ],
+            "ansi_presentation_ms": [
+              1.711,
+              1.844
+            ],
+            "total_ms": [
+              7.406,
+              12.931
+            ],
+            "ink_cells": [
+              3867.0,
+              4122.2
+            ],
+            "ansi_bytes": [
+              30424.0,
+              34957.85
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.04,
+              1.424
+            ],
+            "renderer_ms": [
+              4.68,
+              11.362
+            ],
+            "ansi_presentation_ms": [
+              1.758,
+              2.362
+            ],
+            "total_ms": [
+              7.615,
+              14.831
+            ],
+            "ink_cells": [
+              3867.0,
+              4122.2
+            ],
+            "ansi_bytes": [
+              30424.0,
+              34957.85
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              1.066,
+              1.486
+            ],
+            "renderer_ms": [
+              4.926,
+              12.997
+            ],
+            "ansi_presentation_ms": [
+              1.766,
+              2.575
+            ],
+            "total_ms": [
+              8.083,
+              15.39
+            ],
+            "ink_cells": [
+              3867.0,
+              4122.2
+            ],
+            "ansi_bytes": [
+              30877.0,
+              34941.5
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.001,
+              1.119
+            ],
+            "renderer_ms": [
+              4.581,
+              12.658
+            ],
+            "ansi_presentation_ms": [
+              1.669,
+              2.191
+            ],
+            "total_ms": [
+              7.279,
+              15.957
+            ],
+            "ink_cells": [
+              3867.0,
+              4122.2
+            ],
+            "ansi_bytes": [
+              30877.0,
+              34941.5
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.015,
+              1.178
+            ],
+            "renderer_ms": [
+              4.792,
+              13.648
+            ],
+            "ansi_presentation_ms": [
+              1.743,
+              1.94
+            ],
+            "total_ms": [
+              7.669,
+              16.41
+            ],
+            "ink_cells": [
+              3867.0,
+              4122.2
+            ],
+            "ansi_bytes": [
+              30877.0,
+              34941.5
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          240,
+          80
+        ],
+        "quality": "medium",
+        "time": 6.18,
+        "frames_per_repeat": 24,
+        "samples": [
+          71441,
+          71441
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              2.633,
+              3.072
+            ],
+            "renderer_ms": [
+              6.933,
+              14.985
+            ],
+            "ansi_presentation_ms": [
+              2.531,
+              3.556
+            ],
+            "total_ms": [
+              12.735,
+              19.765
+            ],
+            "ink_cells": [
+              5349.5,
+              5398.8
+            ],
+            "ansi_bytes": [
+              48959.0,
+              50769.3
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.702,
+              3.218
+            ],
+            "renderer_ms": [
+              6.844,
+              14.612
+            ],
+            "ansi_presentation_ms": [
+              2.668,
+              3.219
+            ],
+            "total_ms": [
+              12.459,
+              20.381
+            ],
+            "ink_cells": [
+              5349.5,
+              5398.8
+            ],
+            "ansi_bytes": [
+              48959.0,
+              50769.3
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.629,
+              3.472
+            ],
+            "renderer_ms": [
+              6.581,
+              14.807
+            ],
+            "ansi_presentation_ms": [
+              2.487,
+              2.921
+            ],
+            "total_ms": [
+              11.698,
+              19.972
+            ],
+            "ink_cells": [
+              5349.5,
+              5398.8
+            ],
+            "ansi_bytes": [
+              48959.0,
+              50769.3
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              2.783,
+              3.827
+            ],
+            "renderer_ms": [
+              7.044,
+              14.661
+            ],
+            "ansi_presentation_ms": [
+              2.725,
+              3.061
+            ],
+            "total_ms": [
+              12.921,
+              19.933
+            ],
+            "ink_cells": [
+              5349.5,
+              5398.8
+            ],
+            "ansi_bytes": [
+              49316.5,
+              50994.75
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.686,
+              3.054
+            ],
+            "renderer_ms": [
+              6.708,
+              14.215
+            ],
+            "ansi_presentation_ms": [
+              2.562,
+              2.865
+            ],
+            "total_ms": [
+              12.098,
+              19.313
+            ],
+            "ink_cells": [
+              5349.5,
+              5398.8
+            ],
+            "ansi_bytes": [
+              49316.5,
+              50994.75
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.717,
+              3.083
+            ],
+            "renderer_ms": [
+              6.987,
+              15.704
+            ],
+            "ansi_presentation_ms": [
+              2.654,
+              3.252
+            ],
+            "total_ms": [
+              12.728,
+              21.318
+            ],
+            "ink_cells": [
+              5349.5,
+              5398.8
+            ],
+            "ansi_bytes": [
+              49316.5,
+              50994.75
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          240,
+          80
+        ],
+        "quality": "high",
+        "time": 2.65,
+        "frames_per_repeat": 24,
+        "samples": [
+          91848,
+          91848
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              1.265,
+              1.741
+            ],
+            "renderer_ms": [
+              5.498,
+              13.523
+            ],
+            "ansi_presentation_ms": [
+              1.878,
+              2.416
+            ],
+            "total_ms": [
+              8.846,
+              16.929
+            ],
+            "ink_cells": [
+              4197.5,
+              4443.45
+            ],
+            "ansi_bytes": [
+              31360.5,
+              35931.85
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.286,
+              1.672
+            ],
+            "renderer_ms": [
+              5.569,
+              12.626
+            ],
+            "ansi_presentation_ms": [
+              1.8,
+              2.087
+            ],
+            "total_ms": [
+              8.829,
+              16.406
+            ],
+            "ink_cells": [
+              4197.5,
+              4443.45
+            ],
+            "ansi_bytes": [
+              31360.5,
+              35931.85
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.299,
+              1.867
+            ],
+            "renderer_ms": [
+              5.432,
+              13.753
+            ],
+            "ansi_presentation_ms": [
+              1.787,
+              2.105
+            ],
+            "total_ms": [
+              8.728,
+              17.622
+            ],
+            "ink_cells": [
+              4197.5,
+              4443.45
+            ],
+            "ansi_bytes": [
+              31360.5,
+              35931.85
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              1.287,
+              1.599
+            ],
+            "renderer_ms": [
+              5.593,
+              14.313
+            ],
+            "ansi_presentation_ms": [
+              1.839,
+              2.071
+            ],
+            "total_ms": [
+              8.767,
+              17.86
+            ],
+            "ink_cells": [
+              4197.5,
+              4443.45
+            ],
+            "ansi_bytes": [
+              32435.0,
+              35947.8
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.288,
+              1.551
+            ],
+            "renderer_ms": [
+              5.455,
+              13.386
+            ],
+            "ansi_presentation_ms": [
+              1.755,
+              2.123
+            ],
+            "total_ms": [
+              8.608,
+              16.593
+            ],
+            "ink_cells": [
+              4197.5,
+              4443.45
+            ],
+            "ansi_bytes": [
+              32435.0,
+              35947.8
+            ]
+          },
+          {
+            "geometry_ms": [
+              1.353,
+              1.801
+            ],
+            "renderer_ms": [
+              5.718,
+              14.691
+            ],
+            "ansi_presentation_ms": [
+              1.785,
+              2.511
+            ],
+            "total_ms": [
+              9.092,
+              18.337
+            ],
+            "ink_cells": [
+              4197.5,
+              4443.45
+            ],
+            "ansi_bytes": [
+              32435.0,
+              35947.8
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          240,
+          80
+        ],
+        "quality": "high",
+        "time": 6.18,
+        "frames_per_repeat": 24,
+        "samples": [
+          91848,
+          91848
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              3.172,
+              3.918
+            ],
+            "renderer_ms": [
+              8.266,
+              16.706
+            ],
+            "ansi_presentation_ms": [
+              2.647,
+              3.312
+            ],
+            "total_ms": [
+              14.43,
+              22.509
+            ],
+            "ink_cells": [
+              5607.5,
+              5649.1
+            ],
+            "ansi_bytes": [
+              50356.5,
+              52624.5
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.418,
+              4.146
+            ],
+            "renderer_ms": [
+              8.541,
+              17.713
+            ],
+            "ansi_presentation_ms": [
+              2.799,
+              4.659
+            ],
+            "total_ms": [
+              14.754,
+              24.452
+            ],
+            "ink_cells": [
+              5607.5,
+              5649.1
+            ],
+            "ansi_bytes": [
+              50356.5,
+              52624.5
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.184,
+              3.738
+            ],
+            "renderer_ms": [
+              8.709,
+              16.018
+            ],
+            "ansi_presentation_ms": [
+              2.621,
+              3.167
+            ],
+            "total_ms": [
+              14.57,
+              22.423
+            ],
+            "ink_cells": [
+              5607.5,
+              5649.1
+            ],
+            "ansi_bytes": [
+              50356.5,
+              52624.5
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              3.283,
+              4.193
+            ],
+            "renderer_ms": [
+              8.963,
+              17.688
+            ],
+            "ansi_presentation_ms": [
+              2.946,
+              3.788
+            ],
+            "total_ms": [
+              15.006,
+              23.854
+            ],
+            "ink_cells": [
+              5607.5,
+              5649.1
+            ],
+            "ansi_bytes": [
+              51015.5,
+              51586.05
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.281,
+              4.569
+            ],
+            "renderer_ms": [
+              8.844,
+              18.003
+            ],
+            "ansi_presentation_ms": [
+              2.917,
+              4.74
+            ],
+            "total_ms": [
+              15.988,
+              24.27
+            ],
+            "ink_cells": [
+              5607.5,
+              5649.1
+            ],
+            "ansi_bytes": [
+              51015.5,
+              51586.05
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.332,
+              3.91
+            ],
+            "renderer_ms": [
+              8.216,
+              16.73
+            ],
+            "ansi_presentation_ms": [
+              2.784,
+              3.492
+            ],
+            "total_ms": [
+              14.435,
+              22.813
+            ],
+            "ink_cells": [
+              5607.5,
+              5649.1
+            ],
+            "ansi_bytes": [
+              51015.5,
+              51586.05
+            ]
+          }
+        ]
+      }
+    ],
+    "rose": [
+      {
+        "grid": [
+          80,
+          28
+        ],
+        "quality": "medium",
+        "time": 3.25,
+        "frames_per_repeat": 24,
+        "samples": [
+          29633,
+          31813
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              2.554,
+              2.893
+            ],
+            "renderer_ms": [
+              1.4,
+              1.544
+            ],
+            "ansi_presentation_ms": [
+              0.502,
+              0.631
+            ],
+            "total_ms": [
+              4.52,
+              5.029
+            ],
+            "ink_cells": [
+              460.0,
+              495.1
+            ],
+            "ansi_bytes": [
+              5682.0,
+              7670.65
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.572,
+              4.036
+            ],
+            "renderer_ms": [
+              1.414,
+              2.262
+            ],
+            "ansi_presentation_ms": [
+              0.343,
+              0.576
+            ],
+            "total_ms": [
+              4.32,
+              6.043
+            ],
+            "ink_cells": [
+              460.0,
+              495.1
+            ],
+            "ansi_bytes": [
+              5682.0,
+              7670.65
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.566,
+              3.312
+            ],
+            "renderer_ms": [
+              1.432,
+              1.839
+            ],
+            "ansi_presentation_ms": [
+              0.361,
+              0.431
+            ],
+            "total_ms": [
+              4.374,
+              5.34
+            ],
+            "ink_cells": [
+              460.0,
+              495.1
+            ],
+            "ansi_bytes": [
+              5682.0,
+              7670.65
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              2.086,
+              2.903
+            ],
+            "renderer_ms": [
+              1.449,
+              1.967
+            ],
+            "ansi_presentation_ms": [
+              0.465,
+              0.797
+            ],
+            "total_ms": [
+              4.052,
+              6.068
+            ],
+            "ink_cells": [
+              438.0,
+              486.1
+            ],
+            "ansi_bytes": [
+              5467.5,
+              7764.05
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.064,
+              2.507
+            ],
+            "renderer_ms": [
+              1.432,
+              1.873
+            ],
+            "ansi_presentation_ms": [
+              0.305,
+              0.496
+            ],
+            "total_ms": [
+              3.83,
+              4.675
+            ],
+            "ink_cells": [
+              438.0,
+              486.1
+            ],
+            "ansi_bytes": [
+              5467.5,
+              7764.05
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.119,
+              2.407
+            ],
+            "renderer_ms": [
+              1.45,
+              1.973
+            ],
+            "ansi_presentation_ms": [
+              0.322,
+              0.441
+            ],
+            "total_ms": [
+              3.902,
+              4.821
+            ],
+            "ink_cells": [
+              438.0,
+              486.1
+            ],
+            "ansi_bytes": [
+              5467.5,
+              7764.05
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          80,
+          28
+        ],
+        "quality": "medium",
+        "time": 7.47,
+        "frames_per_repeat": 24,
+        "samples": [
+          29633,
+          31813
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              2.113,
+              2.847
+            ],
+            "renderer_ms": [
+              1.452,
+              2.073
+            ],
+            "ansi_presentation_ms": [
+              0.379,
+              0.48
+            ],
+            "total_ms": [
+              3.971,
+              5.269
+            ],
+            "ink_cells": [
+              722.0,
+              726.7
+            ],
+            "ansi_bytes": [
+              3845.5,
+              4906.6
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.14,
+              2.258
+            ],
+            "renderer_ms": [
+              1.445,
+              1.59
+            ],
+            "ansi_presentation_ms": [
+              0.319,
+              0.396
+            ],
+            "total_ms": [
+              3.912,
+              4.185
+            ],
+            "ink_cells": [
+              722.0,
+              726.7
+            ],
+            "ansi_bytes": [
+              3845.5,
+              4906.6
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.126,
+              2.29
+            ],
+            "renderer_ms": [
+              1.416,
+              1.961
+            ],
+            "ansi_presentation_ms": [
+              0.308,
+              0.387
+            ],
+            "total_ms": [
+              3.866,
+              4.708
+            ],
+            "ink_cells": [
+              722.0,
+              726.7
+            ],
+            "ansi_bytes": [
+              3845.5,
+              4906.6
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              2.553,
+              3.096
+            ],
+            "renderer_ms": [
+              1.521,
+              1.945
+            ],
+            "ansi_presentation_ms": [
+              0.376,
+              0.433
+            ],
+            "total_ms": [
+              4.445,
+              5.347
+            ],
+            "ink_cells": [
+              761.0,
+              763.85
+            ],
+            "ansi_bytes": [
+              3951.5,
+              4880.35
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.596,
+              3.147
+            ],
+            "renderer_ms": [
+              1.649,
+              2.103
+            ],
+            "ansi_presentation_ms": [
+              0.344,
+              0.41
+            ],
+            "total_ms": [
+              4.679,
+              5.42
+            ],
+            "ink_cells": [
+              761.0,
+              763.85
+            ],
+            "ansi_bytes": [
+              3951.5,
+              4880.35
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.495,
+              3.843
+            ],
+            "renderer_ms": [
+              1.588,
+              2.582
+            ],
+            "ansi_presentation_ms": [
+              0.316,
+              0.489
+            ],
+            "total_ms": [
+              4.553,
+              6.672
+            ],
+            "ink_cells": [
+              761.0,
+              763.85
+            ],
+            "ansi_bytes": [
+              3951.5,
+              4880.35
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          80,
+          28
+        ],
+        "quality": "high",
+        "time": 3.25,
+        "frames_per_repeat": 24,
+        "samples": [
+          52129,
+          53319
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              4.046,
+              4.627
+            ],
+            "renderer_ms": [
+              2.197,
+              2.468
+            ],
+            "ansi_presentation_ms": [
+              0.534,
+              0.654
+            ],
+            "total_ms": [
+              6.891,
+              7.491
+            ],
+            "ink_cells": [
+              460.5,
+              496.4
+            ],
+            "ansi_bytes": [
+              5927.5,
+              8007.6
+            ]
+          },
+          {
+            "geometry_ms": [
+              4.037,
+              4.429
+            ],
+            "renderer_ms": [
+              2.188,
+              2.576
+            ],
+            "ansi_presentation_ms": [
+              0.37,
+              0.443
+            ],
+            "total_ms": [
+              6.643,
+              7.317
+            ],
+            "ink_cells": [
+              460.5,
+              496.4
+            ],
+            "ansi_bytes": [
+              5927.5,
+              8007.6
+            ]
+          },
+          {
+            "geometry_ms": [
+              4.018,
+              4.644
+            ],
+            "renderer_ms": [
+              2.183,
+              2.493
+            ],
+            "ansi_presentation_ms": [
+              0.384,
+              0.436
+            ],
+            "total_ms": [
+              6.585,
+              7.339
+            ],
+            "ink_cells": [
+              460.5,
+              496.4
+            ],
+            "ansi_bytes": [
+              5927.5,
+              8007.6
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              3.099,
+              3.619
+            ],
+            "renderer_ms": [
+              2.19,
+              2.505
+            ],
+            "ansi_presentation_ms": [
+              0.49,
+              0.668
+            ],
+            "total_ms": [
+              5.872,
+              6.354
+            ],
+            "ink_cells": [
+              442.0,
+              491.8
+            ],
+            "ansi_bytes": [
+              5599.0,
+              8017.8
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.07,
+              3.618
+            ],
+            "renderer_ms": [
+              2.152,
+              2.526
+            ],
+            "ansi_presentation_ms": [
+              0.337,
+              0.458
+            ],
+            "total_ms": [
+              5.579,
+              6.533
+            ],
+            "ink_cells": [
+              442.0,
+              491.8
+            ],
+            "ansi_bytes": [
+              5599.0,
+              8017.8
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.059,
+              3.535
+            ],
+            "renderer_ms": [
+              2.145,
+              2.806
+            ],
+            "ansi_presentation_ms": [
+              0.325,
+              0.445
+            ],
+            "total_ms": [
+              5.508,
+              7.236
+            ],
+            "ink_cells": [
+              442.0,
+              491.8
+            ],
+            "ansi_bytes": [
+              5599.0,
+              8017.8
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          80,
+          28
+        ],
+        "quality": "high",
+        "time": 7.47,
+        "frames_per_repeat": 24,
+        "samples": [
+          52129,
+          53319
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              3.085,
+              3.28
+            ],
+            "renderer_ms": [
+              2.132,
+              2.713
+            ],
+            "ansi_presentation_ms": [
+              0.42,
+              0.509
+            ],
+            "total_ms": [
+              5.728,
+              6.286
+            ],
+            "ink_cells": [
+              724.0,
+              728.85
+            ],
+            "ansi_bytes": [
+              4089.0,
+              4922.1
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.996,
+              3.541
+            ],
+            "renderer_ms": [
+              2.082,
+              2.646
+            ],
+            "ansi_presentation_ms": [
+              0.344,
+              0.431
+            ],
+            "total_ms": [
+              5.445,
+              6.166
+            ],
+            "ink_cells": [
+              724.0,
+              728.85
+            ],
+            "ansi_bytes": [
+              4089.0,
+              4922.1
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.968,
+              3.244
+            ],
+            "renderer_ms": [
+              2.075,
+              2.295
+            ],
+            "ansi_presentation_ms": [
+              0.342,
+              0.401
+            ],
+            "total_ms": [
+              5.426,
+              5.895
+            ],
+            "ink_cells": [
+              724.0,
+              728.85
+            ],
+            "ansi_bytes": [
+              4089.0,
+              4922.1
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              3.631,
+              4.547
+            ],
+            "renderer_ms": [
+              2.231,
+              2.847
+            ],
+            "ansi_presentation_ms": [
+              0.398,
+              0.905
+            ],
+            "total_ms": [
+              6.303,
+              7.325
+            ],
+            "ink_cells": [
+              769.0,
+              773.0
+            ],
+            "ansi_bytes": [
+              4419.0,
+              5880.8
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.498,
+              3.746
+            ],
+            "renderer_ms": [
+              2.192,
+              2.562
+            ],
+            "ansi_presentation_ms": [
+              0.331,
+              0.423
+            ],
+            "total_ms": [
+              6.007,
+              6.504
+            ],
+            "ink_cells": [
+              769.0,
+              773.0
+            ],
+            "ansi_bytes": [
+              4419.0,
+              5880.8
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.588,
+              4.23
+            ],
+            "renderer_ms": [
+              2.264,
+              2.945
+            ],
+            "ansi_presentation_ms": [
+              0.322,
+              0.414
+            ],
+            "total_ms": [
+              6.205,
+              6.889
+            ],
+            "ink_cells": [
+              769.0,
+              773.0
+            ],
+            "ansi_bytes": [
+              4419.0,
+              5880.8
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          144,
+          44
+        ],
+        "quality": "medium",
+        "time": 3.25,
+        "frames_per_repeat": 24,
+        "samples": [
+          29633,
+          31813
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              2.582,
+              3.067
+            ],
+            "renderer_ms": [
+              1.895,
+              2.647
+            ],
+            "ansi_presentation_ms": [
+              0.976,
+              1.25
+            ],
+            "total_ms": [
+              5.533,
+              6.626
+            ],
+            "ink_cells": [
+              996.0,
+              1088.6
+            ],
+            "ansi_bytes": [
+              12055.0,
+              16503.05
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.64,
+              3.329
+            ],
+            "renderer_ms": [
+              1.976,
+              2.602
+            ],
+            "ansi_presentation_ms": [
+              1.01,
+              1.215
+            ],
+            "total_ms": [
+              5.82,
+              6.975
+            ],
+            "ink_cells": [
+              996.0,
+              1088.6
+            ],
+            "ansi_bytes": [
+              12055.0,
+              16503.05
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.621,
+              2.971
+            ],
+            "renderer_ms": [
+              1.865,
+              2.722
+            ],
+            "ansi_presentation_ms": [
+              0.701,
+              0.877
+            ],
+            "total_ms": [
+              5.184,
+              6.51
+            ],
+            "ink_cells": [
+              996.0,
+              1088.6
+            ],
+            "ansi_bytes": [
+              12055.0,
+              16503.05
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              2.114,
+              2.5
+            ],
+            "renderer_ms": [
+              1.926,
+              2.859
+            ],
+            "ansi_presentation_ms": [
+              0.922,
+              1.194
+            ],
+            "total_ms": [
+              5.017,
+              6.224
+            ],
+            "ink_cells": [
+              932.0,
+              1086.0
+            ],
+            "ansi_bytes": [
+              11580.5,
+              16957.8
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.14,
+              2.758
+            ],
+            "renderer_ms": [
+              2.022,
+              2.643
+            ],
+            "ansi_presentation_ms": [
+              0.656,
+              1.044
+            ],
+            "total_ms": [
+              4.775,
+              5.903
+            ],
+            "ink_cells": [
+              932.0,
+              1086.0
+            ],
+            "ansi_bytes": [
+              11580.5,
+              16957.8
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.144,
+              2.898
+            ],
+            "renderer_ms": [
+              1.875,
+              2.476
+            ],
+            "ansi_presentation_ms": [
+              0.926,
+              1.224
+            ],
+            "total_ms": [
+              5.06,
+              6.487
+            ],
+            "ink_cells": [
+              932.0,
+              1086.0
+            ],
+            "ansi_bytes": [
+              11580.5,
+              16957.8
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          144,
+          44
+        ],
+        "quality": "medium",
+        "time": 7.47,
+        "frames_per_repeat": 24,
+        "samples": [
+          29633,
+          31813
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              2.291,
+              3.882
+            ],
+            "renderer_ms": [
+              2.482,
+              3.989
+            ],
+            "ansi_presentation_ms": [
+              0.864,
+              1.317
+            ],
+            "total_ms": [
+              5.717,
+              9.187
+            ],
+            "ink_cells": [
+              1575.0,
+              1586.85
+            ],
+            "ansi_bytes": [
+              8143.0,
+              9627.25
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.638,
+              4.213
+            ],
+            "renderer_ms": [
+              2.682,
+              4.145
+            ],
+            "ansi_presentation_ms": [
+              0.768,
+              1.428
+            ],
+            "total_ms": [
+              6.896,
+              10.445
+            ],
+            "ink_cells": [
+              1575.0,
+              1586.85
+            ],
+            "ansi_bytes": [
+              8143.0,
+              9627.25
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.371,
+              3.326
+            ],
+            "renderer_ms": [
+              2.331,
+              3.812
+            ],
+            "ansi_presentation_ms": [
+              0.71,
+              1.127
+            ],
+            "total_ms": [
+              5.401,
+              8.777
+            ],
+            "ink_cells": [
+              1575.0,
+              1586.85
+            ],
+            "ansi_bytes": [
+              8143.0,
+              9627.25
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              3.244,
+              5.112
+            ],
+            "renderer_ms": [
+              3.163,
+              4.731
+            ],
+            "ansi_presentation_ms": [
+              0.949,
+              1.633
+            ],
+            "total_ms": [
+              7.402,
+              10.962
+            ],
+            "ink_cells": [
+              1683.5,
+              1692.85
+            ],
+            "ansi_bytes": [
+              8684.0,
+              10140.35
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.138,
+              5.385
+            ],
+            "renderer_ms": [
+              2.75,
+              5.143
+            ],
+            "ansi_presentation_ms": [
+              0.784,
+              1.571
+            ],
+            "total_ms": [
+              6.732,
+              11.379
+            ],
+            "ink_cells": [
+              1683.5,
+              1692.85
+            ],
+            "ansi_bytes": [
+              8684.0,
+              10140.35
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.078,
+              5.006
+            ],
+            "renderer_ms": [
+              2.657,
+              4.377
+            ],
+            "ansi_presentation_ms": [
+              0.757,
+              1.451
+            ],
+            "total_ms": [
+              6.546,
+              10.251
+            ],
+            "ink_cells": [
+              1683.5,
+              1692.85
+            ],
+            "ansi_bytes": [
+              8684.0,
+              10140.35
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          144,
+          44
+        ],
+        "quality": "high",
+        "time": 3.25,
+        "frames_per_repeat": 24,
+        "samples": [
+          52129,
+          53319
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              4.478,
+              6.023
+            ],
+            "renderer_ms": [
+              2.992,
+              3.713
+            ],
+            "ansi_presentation_ms": [
+              1.104,
+              1.322
+            ],
+            "total_ms": [
+              8.505,
+              10.523
+            ],
+            "ink_cells": [
+              1014.0,
+              1107.2
+            ],
+            "ansi_bytes": [
+              12469.0,
+              16964.05
+            ]
+          },
+          {
+            "geometry_ms": [
+              4.166,
+              4.793
+            ],
+            "renderer_ms": [
+              2.789,
+              3.43
+            ],
+            "ansi_presentation_ms": [
+              1.01,
+              1.245
+            ],
+            "total_ms": [
+              8.117,
+              8.901
+            ],
+            "ink_cells": [
+              1014.0,
+              1107.2
+            ],
+            "ansi_bytes": [
+              12469.0,
+              16964.05
+            ]
+          },
+          {
+            "geometry_ms": [
+              4.17,
+              4.739
+            ],
+            "renderer_ms": [
+              2.685,
+              3.636
+            ],
+            "ansi_presentation_ms": [
+              0.715,
+              0.997
+            ],
+            "total_ms": [
+              7.615,
+              8.821
+            ],
+            "ink_cells": [
+              1014.0,
+              1107.2
+            ],
+            "ansi_bytes": [
+              12469.0,
+              16964.05
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              3.606,
+              5.653
+            ],
+            "renderer_ms": [
+              3.187,
+              4.66
+            ],
+            "ansi_presentation_ms": [
+              1.157,
+              1.613
+            ],
+            "total_ms": [
+              8.3,
+              10.456
+            ],
+            "ink_cells": [
+              953.0,
+              1108.05
+            ],
+            "ansi_bytes": [
+              11740.0,
+              17586.5
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.143,
+              3.983
+            ],
+            "renderer_ms": [
+              2.653,
+              3.084
+            ],
+            "ansi_presentation_ms": [
+              0.671,
+              0.915
+            ],
+            "total_ms": [
+              6.52,
+              7.462
+            ],
+            "ink_cells": [
+              953.0,
+              1108.05
+            ],
+            "ansi_bytes": [
+              11740.0,
+              17586.5
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.219,
+              3.773
+            ],
+            "renderer_ms": [
+              2.787,
+              3.236
+            ],
+            "ansi_presentation_ms": [
+              1.036,
+              1.311
+            ],
+            "total_ms": [
+              7.116,
+              8.136
+            ],
+            "ink_cells": [
+              953.0,
+              1108.05
+            ],
+            "ansi_bytes": [
+              11740.0,
+              17586.5
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          144,
+          44
+        ],
+        "quality": "high",
+        "time": 7.47,
+        "frames_per_repeat": 24,
+        "samples": [
+          52129,
+          53319
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              3.101,
+              3.487
+            ],
+            "renderer_ms": [
+              2.815,
+              3.742
+            ],
+            "ansi_presentation_ms": [
+              0.872,
+              0.946
+            ],
+            "total_ms": [
+              6.802,
+              7.992
+            ],
+            "ink_cells": [
+              1602.0,
+              1610.85
+            ],
+            "ansi_bytes": [
+              9136.0,
+              10298.5
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.194,
+              3.519
+            ],
+            "renderer_ms": [
+              3.093,
+              4.745
+            ],
+            "ansi_presentation_ms": [
+              0.832,
+              1.066
+            ],
+            "total_ms": [
+              7.116,
+              8.769
+            ],
+            "ink_cells": [
+              1602.0,
+              1610.85
+            ],
+            "ansi_bytes": [
+              9136.0,
+              10298.5
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.146,
+              3.656
+            ],
+            "renderer_ms": [
+              2.811,
+              3.531
+            ],
+            "ansi_presentation_ms": [
+              0.695,
+              0.825
+            ],
+            "total_ms": [
+              6.642,
+              7.698
+            ],
+            "ink_cells": [
+              1602.0,
+              1610.85
+            ],
+            "ansi_bytes": [
+              9136.0,
+              10298.5
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              3.726,
+              4.271
+            ],
+            "renderer_ms": [
+              2.925,
+              3.69
+            ],
+            "ansi_presentation_ms": [
+              0.852,
+              0.956
+            ],
+            "total_ms": [
+              7.464,
+              8.314
+            ],
+            "ink_cells": [
+              1705.0,
+              1711.0
+            ],
+            "ansi_bytes": [
+              10115.5,
+              11646.75
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.663,
+              4.151
+            ],
+            "renderer_ms": [
+              2.899,
+              3.658
+            ],
+            "ansi_presentation_ms": [
+              0.709,
+              0.793
+            ],
+            "total_ms": [
+              7.274,
+              8.377
+            ],
+            "ink_cells": [
+              1705.0,
+              1711.0
+            ],
+            "ansi_bytes": [
+              10115.5,
+              11646.75
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.736,
+              4.537
+            ],
+            "renderer_ms": [
+              2.975,
+              3.783
+            ],
+            "ansi_presentation_ms": [
+              0.837,
+              0.96
+            ],
+            "total_ms": [
+              7.522,
+              8.7
+            ],
+            "ink_cells": [
+              1705.0,
+              1711.0
+            ],
+            "ansi_bytes": [
+              10115.5,
+              11646.75
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          240,
+          80
+        ],
+        "quality": "medium",
+        "time": 3.25,
+        "frames_per_repeat": 24,
+        "samples": [
+          29633,
+          31813
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              2.657,
+              3.498
+            ],
+            "renderer_ms": [
+              3.353,
+              4.274
+            ],
+            "ansi_presentation_ms": [
+              2.396,
+              2.997
+            ],
+            "total_ms": [
+              8.766,
+              10.633
+            ],
+            "ink_cells": [
+              2754.5,
+              3083.9
+            ],
+            "ansi_bytes": [
+              34115.5,
+              45715.25
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.703,
+              3.088
+            ],
+            "renderer_ms": [
+              3.334,
+              10.35
+            ],
+            "ansi_presentation_ms": [
+              2.429,
+              2.976
+            ],
+            "total_ms": [
+              8.662,
+              15.204
+            ],
+            "ink_cells": [
+              2754.5,
+              3083.9
+            ],
+            "ansi_bytes": [
+              34115.5,
+              45715.25
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.699,
+              3.019
+            ],
+            "renderer_ms": [
+              3.339,
+              10.199
+            ],
+            "ansi_presentation_ms": [
+              2.251,
+              3.113
+            ],
+            "total_ms": [
+              8.731,
+              14.978
+            ],
+            "ink_cells": [
+              2754.5,
+              3083.9
+            ],
+            "ansi_bytes": [
+              34115.5,
+              45715.25
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              2.231,
+              2.531
+            ],
+            "renderer_ms": [
+              3.218,
+              10.533
+            ],
+            "ansi_presentation_ms": [
+              2.345,
+              2.811
+            ],
+            "total_ms": [
+              7.897,
+              14.971
+            ],
+            "ink_cells": [
+              2469.5,
+              2978.95
+            ],
+            "ansi_bytes": [
+              32238.5,
+              45661.95
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.168,
+              2.729
+            ],
+            "renderer_ms": [
+              3.108,
+              3.916
+            ],
+            "ansi_presentation_ms": [
+              2.147,
+              3.113
+            ],
+            "total_ms": [
+              7.519,
+              10.273
+            ],
+            "ink_cells": [
+              2469.5,
+              2978.95
+            ],
+            "ansi_bytes": [
+              32238.5,
+              45661.95
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.289,
+              2.888
+            ],
+            "renderer_ms": [
+              3.27,
+              4.718
+            ],
+            "ansi_presentation_ms": [
+              2.361,
+              3.511
+            ],
+            "total_ms": [
+              8.256,
+              10.892
+            ],
+            "ink_cells": [
+              2469.5,
+              2978.95
+            ],
+            "ansi_bytes": [
+              32238.5,
+              45661.95
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          240,
+          80
+        ],
+        "quality": "medium",
+        "time": 7.47,
+        "frames_per_repeat": 24,
+        "samples": [
+          29633,
+          31813
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              2.221,
+              2.392
+            ],
+            "renderer_ms": [
+              4.21,
+              11.529
+            ],
+            "ansi_presentation_ms": [
+              2.09,
+              2.359
+            ],
+            "total_ms": [
+              8.508,
+              15.821
+            ],
+            "ink_cells": [
+              4353.0,
+              4383.5
+            ],
+            "ansi_bytes": [
+              22143.5,
+              24562.65
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.199,
+              2.486
+            ],
+            "renderer_ms": [
+              4.037,
+              11.298
+            ],
+            "ansi_presentation_ms": [
+              2.022,
+              2.748
+            ],
+            "total_ms": [
+              8.342,
+              15.815
+            ],
+            "ink_cells": [
+              4353.0,
+              4383.5
+            ],
+            "ansi_bytes": [
+              22143.5,
+              24562.65
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.204,
+              2.889
+            ],
+            "renderer_ms": [
+              4.196,
+              11.196
+            ],
+            "ansi_presentation_ms": [
+              1.951,
+              2.591
+            ],
+            "total_ms": [
+              8.316,
+              15.655
+            ],
+            "ink_cells": [
+              4353.0,
+              4383.5
+            ],
+            "ansi_bytes": [
+              22143.5,
+              24562.65
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              2.742,
+              3.317
+            ],
+            "renderer_ms": [
+              4.65,
+              12.7
+            ],
+            "ansi_presentation_ms": [
+              2.141,
+              2.567
+            ],
+            "total_ms": [
+              9.775,
+              17.463
+            ],
+            "ink_cells": [
+              4614.0,
+              4625.85
+            ],
+            "ansi_bytes": [
+              23957.5,
+              25924.35
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.673,
+              3.376
+            ],
+            "renderer_ms": [
+              4.502,
+              12.755
+            ],
+            "ansi_presentation_ms": [
+              2.026,
+              2.527
+            ],
+            "total_ms": [
+              9.343,
+              17.637
+            ],
+            "ink_cells": [
+              4614.0,
+              4625.85
+            ],
+            "ansi_bytes": [
+              23957.5,
+              25924.35
+            ]
+          },
+          {
+            "geometry_ms": [
+              2.794,
+              3.409
+            ],
+            "renderer_ms": [
+              4.682,
+              12.549
+            ],
+            "ansi_presentation_ms": [
+              2.165,
+              3.338
+            ],
+            "total_ms": [
+              10.092,
+              17.487
+            ],
+            "ink_cells": [
+              4614.0,
+              4625.85
+            ],
+            "ansi_bytes": [
+              23957.5,
+              25924.35
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          240,
+          80
+        ],
+        "quality": "high",
+        "time": 3.25,
+        "frames_per_repeat": 24,
+        "samples": [
+          52129,
+          53319
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              4.343,
+              5.214
+            ],
+            "renderer_ms": [
+              4.242,
+              12.436
+            ],
+            "ansi_presentation_ms": [
+              2.635,
+              3.127
+            ],
+            "total_ms": [
+              11.414,
+              19.633
+            ],
+            "ink_cells": [
+              2872.0,
+              3238.2
+            ],
+            "ansi_bytes": [
+              35599.5,
+              47311.65
+            ]
+          },
+          {
+            "geometry_ms": [
+              4.286,
+              5.198
+            ],
+            "renderer_ms": [
+              4.392,
+              11.389
+            ],
+            "ansi_presentation_ms": [
+              2.619,
+              3.175
+            ],
+            "total_ms": [
+              11.551,
+              18.066
+            ],
+            "ink_cells": [
+              2872.0,
+              3238.2
+            ],
+            "ansi_bytes": [
+              35599.5,
+              47311.65
+            ]
+          },
+          {
+            "geometry_ms": [
+              4.155,
+              4.404
+            ],
+            "renderer_ms": [
+              4.307,
+              11.771
+            ],
+            "ansi_presentation_ms": [
+              2.525,
+              3.689
+            ],
+            "total_ms": [
+              10.918,
+              19.505
+            ],
+            "ink_cells": [
+              2872.0,
+              3238.2
+            ],
+            "ansi_bytes": [
+              35599.5,
+              47311.65
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              3.297,
+              3.797
+            ],
+            "renderer_ms": [
+              4.263,
+              5.034
+            ],
+            "ansi_presentation_ms": [
+              2.395,
+              3.607
+            ],
+            "total_ms": [
+              10.362,
+              12.117
+            ],
+            "ink_cells": [
+              2623.5,
+              3192.05
+            ],
+            "ansi_bytes": [
+              33323.0,
+              49425.05
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.291,
+              3.836
+            ],
+            "renderer_ms": [
+              4.131,
+              5.617
+            ],
+            "ansi_presentation_ms": [
+              2.477,
+              3.442
+            ],
+            "total_ms": [
+              10.032,
+              11.761
+            ],
+            "ink_cells": [
+              2623.5,
+              3192.05
+            ],
+            "ansi_bytes": [
+              33323.0,
+              49425.05
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.322,
+              4.775
+            ],
+            "renderer_ms": [
+              4.263,
+              5.637
+            ],
+            "ansi_presentation_ms": [
+              2.428,
+              4.026
+            ],
+            "total_ms": [
+              10.651,
+              12.356
+            ],
+            "ink_cells": [
+              2623.5,
+              3192.05
+            ],
+            "ansi_bytes": [
+              33323.0,
+              49425.05
+            ]
+          }
+        ]
+      },
+      {
+        "grid": [
+          240,
+          80
+        ],
+        "quality": "high",
+        "time": 7.47,
+        "frames_per_repeat": 24,
+        "samples": [
+          52129,
+          53319
+        ],
+        "before": [
+          {
+            "geometry_ms": [
+              3.217,
+              4.06
+            ],
+            "renderer_ms": [
+              5.163,
+              13.475
+            ],
+            "ansi_presentation_ms": [
+              2.244,
+              2.847
+            ],
+            "total_ms": [
+              10.873,
+              18.647
+            ],
+            "ink_cells": [
+              4567.5,
+              4587.55
+            ],
+            "ansi_bytes": [
+              25336.0,
+              28058.1
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.226,
+              3.59
+            ],
+            "renderer_ms": [
+              5.438,
+              13.628
+            ],
+            "ansi_presentation_ms": [
+              2.279,
+              3.119
+            ],
+            "total_ms": [
+              11.091,
+              18.89
+            ],
+            "ink_cells": [
+              4567.5,
+              4587.55
+            ],
+            "ansi_bytes": [
+              25336.0,
+              28058.1
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.249,
+              3.85
+            ],
+            "renderer_ms": [
+              5.377,
+              13.493
+            ],
+            "ansi_presentation_ms": [
+              2.221,
+              2.426
+            ],
+            "total_ms": [
+              10.934,
+              18.984
+            ],
+            "ink_cells": [
+              4567.5,
+              4587.55
+            ],
+            "ansi_bytes": [
+              25336.0,
+              28058.1
+            ]
+          }
+        ],
+        "final": [
+          {
+            "geometry_ms": [
+              3.753,
+              4.364
+            ],
+            "renderer_ms": [
+              5.494,
+              14.007
+            ],
+            "ansi_presentation_ms": [
+              2.299,
+              2.97
+            ],
+            "total_ms": [
+              11.574,
+              20.451
+            ],
+            "ink_cells": [
+              4922.5,
+              4944.4
+            ],
+            "ansi_bytes": [
+              28141.0,
+              30167.2
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.858,
+              4.545
+            ],
+            "renderer_ms": [
+              5.973,
+              16.83
+            ],
+            "ansi_presentation_ms": [
+              2.294,
+              2.916
+            ],
+            "total_ms": [
+              11.991,
+              23.55
+            ],
+            "ink_cells": [
+              4922.5,
+              4944.4
+            ],
+            "ansi_bytes": [
+              28141.0,
+              30167.2
+            ]
+          },
+          {
+            "geometry_ms": [
+              3.842,
+              4.392
+            ],
+            "renderer_ms": [
+              5.838,
+              14.729
+            ],
+            "ansi_presentation_ms": [
+              2.33,
+              2.924
+            ],
+            "total_ms": [
+              12.173,
+              21.665
+            ],
+            "ink_cells": [
+              4922.5,
+              4944.4
+            ],
+            "ansi_bytes": [
+              28141.0,
+              30167.2
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

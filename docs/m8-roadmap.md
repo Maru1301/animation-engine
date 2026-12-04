@@ -1,6 +1,6 @@
 # M8 implementation roadmap
 
-M8.0 produced the [visual audit](m8-visual-audit.md), [baseline manifest](../captures/m8-baseline/manifest.json), and [design guidelines](m8-visual-guidelines.md). M8.1 is approved and complete. M8.2 and M8.3 have engineering approval. The [M8.4 review package](m8.4-final-polish.md) is ready. Hands-on Windows Terminal checks and final artistic approval remain open. The M8.0 baseline production source is `ef580ca`.
+M8.0 produced the [visual audit](m8-visual-audit.md), [baseline manifest](../captures/m8-baseline/manifest.json), and [design guidelines](m8-visual-guidelines.md). M8.1 is approved and complete. M8.2 and M8.3 have engineering approval. M8.4 is preserved as the pre-integration reference. The [M8.5 production integration](m8.5-integration.md) is ready for review. Hands-on Windows Terminal checks and final artistic approval remain open. The M8.0 baseline production source is `ef580ca`.
 
 ## M8.1 — Controlled shared-renderer experiments
 
@@ -55,3 +55,7 @@ Christmas review points carried forward from M8.2:
 3. Preserve the regression tests for strings, orbit direction, occlusion, and deterministic capture. Byte equality applies to preserved baselines and repeat captures of the same revision. Use geometry, glyph, occupancy, and visual comparisons to review intentional revisions.
 4. Run the existing tests and repeat stage benchmarks with the same settings and alternating runs where practical. Record median and p95 per stage, along with per-case geometry budgets and live terminal throughput. Review regressions alongside the visual change that caused them.
 5. Record observations for the ten artistic criteria in the M8.4 review and retain the reviewed captures. Human review is the approval gate for the final artistic result.
+
+## M8.5 — Artistic direction and production integration
+
+The reviewer selected Style A, Rich and Saturated, for both scenes and Prototype B, Classic Hybrid Tea, for the bouquet. The [artistic direction study](m8.5-artistic-direction.md) preserves the other treatments and flower forms. The [integration report](m8.5-integration.md) records the scene materials, cached flower deformation, visual comparisons, performance and both decoded portrait exports. Review the integrated animations and complete the live terminal checks before closing M8.

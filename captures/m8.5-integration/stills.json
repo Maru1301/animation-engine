@@ -1,0 +1,616 @@
+{
+  "christmas": {
+    "Style A response": {
+      "all": {
+        "ink_cells": 5002,
+        "luminance_p50_p90": [
+          0.145,
+          0.503
+        ],
+        "srgb_chroma_p50": 0.412,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 118
+      },
+      "pine": {
+        "ink_cells": 2430,
+        "luminance_p50_p90": [
+          0.146,
+          0.488
+        ],
+        "srgb_chroma_p50": 0.384,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 0
+      },
+      "red": {
+        "ink_cells": 143,
+        "luminance_p50_p90": [
+          0.119,
+          0.357
+        ],
+        "srgb_chroma_p50": 0.51,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 4
+      },
+      "gold": {
+        "ink_cells": 968,
+        "luminance_p50_p90": [
+          0.46,
+          0.684
+        ],
+        "srgb_chroma_p50": 0.565,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 106
+      },
+      "accent": {
+        "ink_cells": 765,
+        "luminance_p50_p90": [
+          0.129,
+          0.483
+        ],
+        "srgb_chroma_p50": 0.447,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 8
+      },
+      "weather": {
+        "ink_cells": 623,
+        "luminance_p50_p90": [
+          0.02,
+          0.035
+        ],
+        "srgb_chroma_p50": 0.082,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 0
+      },
+      "subject_horizontal_same_glyph_fraction": 0.3240518482957273
+    },
+    "Ambient fill only": {
+      "all": {
+        "ink_cells": 5002,
+        "luminance_p50_p90": [
+          0.158,
+          0.536
+        ],
+        "srgb_chroma_p50": 0.431,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 128
+      },
+      "pine": {
+        "ink_cells": 2430,
+        "luminance_p50_p90": [
+          0.16,
+          0.509
+        ],
+        "srgb_chroma_p50": 0.396,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 0
+      },
+      "red": {
+        "ink_cells": 143,
+        "luminance_p50_p90": [
+          0.13,
+          0.379
+        ],
+        "srgb_chroma_p50": 0.549,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 7
+      },
+      "gold": {
+        "ink_cells": 968,
+        "luminance_p50_p90": [
+          0.496,
+          0.709
+        ],
+        "srgb_chroma_p50": 0.6,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 111
+      },
+      "accent": {
+        "ink_cells": 765,
+        "luminance_p50_p90": [
+          0.144,
+          0.523
+        ],
+        "srgb_chroma_p50": 0.475,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 9
+      },
+      "weather": {
+        "ink_cells": 623,
+        "luminance_p50_p90": [
+          0.022,
+          0.038
+        ],
+        "srgb_chroma_p50": 0.075,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 1
+      },
+      "subject_horizontal_same_glyph_fraction": 0.30244839174267885
+    },
+    "Refined lights, original ramps": {
+      "all": {
+        "ink_cells": 5002,
+        "luminance_p50_p90": [
+          0.164,
+          0.559
+        ],
+        "srgb_chroma_p50": 0.447,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 133
+      },
+      "pine": {
+        "ink_cells": 2430,
+        "luminance_p50_p90": [
+          0.166,
+          0.502
+        ],
+        "srgb_chroma_p50": 0.4,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 0
+      },
+      "red": {
+        "ink_cells": 143,
+        "luminance_p50_p90": [
+          0.137,
+          0.403
+        ],
+        "srgb_chroma_p50": 0.549,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 11
+      },
+      "gold": {
+        "ink_cells": 968,
+        "luminance_p50_p90": [
+          0.539,
+          0.715
+        ],
+        "srgb_chroma_p50": 0.608,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 112
+      },
+      "accent": {
+        "ink_cells": 765,
+        "luminance_p50_p90": [
+          0.147,
+          0.523
+        ],
+        "srgb_chroma_p50": 0.478,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 9
+      },
+      "weather": {
+        "ink_cells": 623,
+        "luminance_p50_p90": [
+          0.022,
+          0.038
+        ],
+        "srgb_chroma_p50": 0.075,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 1
+      },
+      "subject_horizontal_same_glyph_fraction": 0.3130100816130581
+    },
+    "Final lighting and ramps": {
+      "all": {
+        "ink_cells": 5002,
+        "luminance_p50_p90": [
+          0.164,
+          0.559
+        ],
+        "srgb_chroma_p50": 0.447,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 133
+      },
+      "pine": {
+        "ink_cells": 2430,
+        "luminance_p50_p90": [
+          0.166,
+          0.502
+        ],
+        "srgb_chroma_p50": 0.4,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 0
+      },
+      "red": {
+        "ink_cells": 143,
+        "luminance_p50_p90": [
+          0.137,
+          0.403
+        ],
+        "srgb_chroma_p50": 0.549,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 11
+      },
+      "gold": {
+        "ink_cells": 968,
+        "luminance_p50_p90": [
+          0.539,
+          0.715
+        ],
+        "srgb_chroma_p50": 0.608,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 112
+      },
+      "accent": {
+        "ink_cells": 765,
+        "luminance_p50_p90": [
+          0.147,
+          0.523
+        ],
+        "srgb_chroma_p50": 0.478,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 9
+      },
+      "weather": {
+        "ink_cells": 623,
+        "luminance_p50_p90": [
+          0.022,
+          0.038
+        ],
+        "srgb_chroma_p50": 0.075,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 1
+      },
+      "subject_horizontal_same_glyph_fraction": 0.30484877580412867
+    },
+    "presentation_coverage": {
+      "Consolas 12 px / regular": {
+        "grid": [
+          154,
+          137
+        ],
+        "mean_ink_fraction_per_visible_cell": 0.12325861972137915
+      },
+      "Consolas 12 px / bold": {
+        "grid": [
+          154,
+          137
+        ],
+        "mean_ink_fraction_per_visible_cell": 0.14989570398331264
+      },
+      "Consolas 12 px / glow .16": {
+        "grid": [
+          154,
+          137
+        ],
+        "mean_ink_fraction_per_visible_cell": 0.12325861972137915
+      },
+      "Consolas 15 px / regular": {
+        "grid": [
+          135,
+          120
+        ],
+        "mean_ink_fraction_per_visible_cell": 0.13151503801322703
+      }
+    }
+  },
+  "rose": {
+    "Style A response": {
+      "all": {
+        "ink_cells": 6116,
+        "luminance_p50_p90": [
+          0.182,
+          0.467
+        ],
+        "srgb_chroma_p50": 0.38,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 815
+      },
+      "petal": {
+        "ink_cells": 1966,
+        "luminance_p50_p90": [
+          0.153,
+          0.259
+        ],
+        "srgb_chroma_p50": 0.357,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 0
+      },
+      "lip": {
+        "ink_cells": 2047,
+        "luminance_p50_p90": [
+          0.291,
+          0.469
+        ],
+        "srgb_chroma_p50": 0.404,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 452
+      },
+      "green": {
+        "ink_cells": 455,
+        "luminance_p50_p90": [
+          0.168,
+          0.289
+        ],
+        "srgb_chroma_p50": 0.337,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 0
+      },
+      "ribbon": {
+        "ink_cells": 285,
+        "luminance_p50_p90": [
+          0.111,
+          0.279
+        ],
+        "srgb_chroma_p50": 0.459,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 13
+      },
+      "paper": {
+        "ink_cells": 579,
+        "luminance_p50_p90": [
+          0.11,
+          0.194
+        ],
+        "srgb_chroma_p50": 0.267,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 0
+      },
+      "gold": {
+        "ink_cells": 774,
+        "luminance_p50_p90": [
+          0.484,
+          0.62
+        ],
+        "srgb_chroma_p50": 0.553,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 350
+      },
+      "subject_horizontal_same_glyph_fraction": 0.38578274760383385
+    },
+    "Ambient fill only": {
+      "all": {
+        "ink_cells": 6116,
+        "luminance_p50_p90": [
+          0.213,
+          0.496
+        ],
+        "srgb_chroma_p50": 0.369,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 877
+      },
+      "petal": {
+        "ink_cells": 1966,
+        "luminance_p50_p90": [
+          0.164,
+          0.275
+        ],
+        "srgb_chroma_p50": 0.345,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 0
+      },
+      "lip": {
+        "ink_cells": 2047,
+        "luminance_p50_p90": [
+          0.318,
+          0.497
+        ],
+        "srgb_chroma_p50": 0.384,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 512
+      },
+      "green": {
+        "ink_cells": 455,
+        "luminance_p50_p90": [
+          0.197,
+          0.322
+        ],
+        "srgb_chroma_p50": 0.373,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 0
+      },
+      "ribbon": {
+        "ink_cells": 285,
+        "luminance_p50_p90": [
+          0.121,
+          0.294
+        ],
+        "srgb_chroma_p50": 0.447,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 15
+      },
+      "paper": {
+        "ink_cells": 579,
+        "luminance_p50_p90": [
+          0.148,
+          0.225
+        ],
+        "srgb_chroma_p50": 0.259,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 0
+      },
+      "gold": {
+        "ink_cells": 774,
+        "luminance_p50_p90": [
+          0.543,
+          0.682
+        ],
+        "srgb_chroma_p50": 0.537,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 350
+      },
+      "subject_horizontal_same_glyph_fraction": 0.4097444089456869
+    },
+    "Refined lights, original ramps": {
+      "all": {
+        "ink_cells": 6116,
+        "luminance_p50_p90": [
+          0.203,
+          0.488
+        ],
+        "srgb_chroma_p50": 0.361,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 218
+      },
+      "petal": {
+        "ink_cells": 1966,
+        "luminance_p50_p90": [
+          0.167,
+          0.28
+        ],
+        "srgb_chroma_p50": 0.353,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 0
+      },
+      "lip": {
+        "ink_cells": 2047,
+        "luminance_p50_p90": [
+          0.261,
+          0.451
+        ],
+        "srgb_chroma_p50": 0.349,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 156
+      },
+      "green": {
+        "ink_cells": 455,
+        "luminance_p50_p90": [
+          0.193,
+          0.358
+        ],
+        "srgb_chroma_p50": 0.38,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 0
+      },
+      "ribbon": {
+        "ink_cells": 285,
+        "luminance_p50_p90": [
+          0.11,
+          0.308
+        ],
+        "srgb_chroma_p50": 0.427,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 12
+      },
+      "paper": {
+        "ink_cells": 579,
+        "luminance_p50_p90": [
+          0.153,
+          0.215
+        ],
+        "srgb_chroma_p50": 0.259,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 0
+      },
+      "gold": {
+        "ink_cells": 774,
+        "luminance_p50_p90": [
+          0.599,
+          0.601
+        ],
+        "srgb_chroma_p50": 0.525,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 50
+      },
+      "subject_horizontal_same_glyph_fraction": 0.4353035143769968
+    },
+    "Final lighting and ramps": {
+      "all": {
+        "ink_cells": 6116,
+        "luminance_p50_p90": [
+          0.203,
+          0.488
+        ],
+        "srgb_chroma_p50": 0.361,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 218
+      },
+      "petal": {
+        "ink_cells": 1966,
+        "luminance_p50_p90": [
+          0.167,
+          0.28
+        ],
+        "srgb_chroma_p50": 0.353,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 0
+      },
+      "lip": {
+        "ink_cells": 2047,
+        "luminance_p50_p90": [
+          0.261,
+          0.451
+        ],
+        "srgb_chroma_p50": 0.349,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 156
+      },
+      "green": {
+        "ink_cells": 455,
+        "luminance_p50_p90": [
+          0.193,
+          0.358
+        ],
+        "srgb_chroma_p50": 0.38,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 0
+      },
+      "ribbon": {
+        "ink_cells": 285,
+        "luminance_p50_p90": [
+          0.11,
+          0.308
+        ],
+        "srgb_chroma_p50": 0.427,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 12
+      },
+      "paper": {
+        "ink_cells": 579,
+        "luminance_p50_p90": [
+          0.153,
+          0.215
+        ],
+        "srgb_chroma_p50": 0.259,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 0
+      },
+      "gold": {
+        "ink_cells": 774,
+        "luminance_p50_p90": [
+          0.599,
+          0.601
+        ],
+        "srgb_chroma_p50": 0.525,
+        "near_white_cells": 0,
+        "byte_255_any_channel": 50
+      },
+      "subject_horizontal_same_glyph_fraction": 0.33386581469648563
+    },
+    "presentation_coverage": {
+      "Consolas 12 px / regular": {
+        "grid": [
+          154,
+          137
+        ],
+        "mean_ink_fraction_per_visible_cell": 0.12415698130134985
+      },
+      "Consolas 12 px / bold": {
+        "grid": [
+          154,
+          137
+        ],
+        "mean_ink_fraction_per_visible_cell": 0.1541173827281076
+      },
+      "Consolas 12 px / glow .16": {
+        "grid": [
+          154,
+          137
+        ],
+        "mean_ink_fraction_per_visible_cell": 0.12415698130134985
+      },
+      "Consolas 15 px / regular": {
+        "grid": [
+          135,
+          120
+        ],
+        "mean_ink_fraction_per_visible_cell": 0.13329572684897822
+      }
+    }
+  },
+  "rose_ramp_comparison": {
+    "Initial": 0.4353035143769968,
+    "Longer": 0.33386581469648563,
+    "Selected rounded ramp": 0.33386581469648563,
+    "Open": 0.36661341853035145
+  }
+}

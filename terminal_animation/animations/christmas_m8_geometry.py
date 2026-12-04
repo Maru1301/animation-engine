@@ -21,7 +21,7 @@ TIERS = ((.86, 2.48, 8), (1.53, 2.34, 8), (2.28, 1.95, 7),
          (3.02, 1.59, 7), (3.82, 1.16, 6), (4.55, .78, 5), (5.03, .45, 4))
 RESOLUTION = {"low": (14, 8), "medium": (20, 10),
               "high": (24, 12), "ultra": (34, 16)}
-LIGHTS = ((255, 180, 62), (255, 218, 130), (249, 84, 62), (151, 213, 200))
+LIGHTS = ((255, 191, 65), (255, 221, 126), (249, 67, 76), (120, 228, 173))
 
 
 @dataclass(frozen=True)
@@ -67,7 +67,7 @@ def _sample(branch, counts, *, secondary=False):
     crown = np.clip(.45 + .55 * facing, 0, 1) ** 1.5
     exposed = np.clip((t - .22) / .65, 0, 1)
     exposure = branch.tone * (.48 + .68 * crown + .32 * exposed)
-    shadow, sunlit = np.asarray(((.021, .181, .118), (.058, .295, .142)))
+    shadow, sunlit = np.asarray(((.010, .265, .098), (.027, .372, .153)))
     colors = (shadow + crown[..., None] * (sunlit - shadow)) * exposure[..., None]
     # Mark only exposed ends and outward-facing side shoots with stroke glyphs.
     needle = (t > (.77 if secondary else .89)) & (np.cos(theta) > .68)
@@ -93,7 +93,7 @@ def _decorations(branches, spacing, seed):
             anchors.append(anchor)
             if tier < 5 and (tier + i) % 2 == 0:
                 center = branch.center(np.array(.88)) + radial * .04 - (0, .19, 0)
-                color = (187, 38, 48) if (tier + i) % 3 else (238, 177, 66)
+                color = (216, 31, 52) if (tier + i) % 3 else (250, 182, 62)
                 ball = sphere(rng.uniform(.093, .134), (12, 7), color=linear_rgb(color), material_id=BAUBLE)
                 ball = _place(ball, Vec3(*center))
                 ornaments.append(_timed(ball, 3.12 + tier * .22 + rng.uniform(0, .24)
@@ -110,7 +110,7 @@ def _decorations(branches, spacing, seed):
                 outward = middle.copy()
                 outward[:, 1] = .60
                 middle[:, (0, 2)] *= 1 + .13 * np.sin(np.pi * t)[:, None]
-                color = linear_rgb((216, 159, 62)) * (.70 + .26 * np.cos(18 * t) ** 2)[:, None]
+                color = linear_rgb((235, 170, 54)) * (.70 + .26 * np.cos(18 * t) ** 2)[:, None]
                 strands.append(cloud(middle, outward, color, GARLAND,
                                      reveal=3.48 + tier * .19 + .14 * (t + i) / len(ring)))
     return merge_point_clouds(*ornaments, *strands), tuple(bulbs)

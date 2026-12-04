@@ -1,0 +1,127 @@
+{
+  "christmas": {
+    "hero_sha256": "85dbe4d73cb0983208e8589691327f1b08c8cb571f55c34cf579548aa371bfcf",
+    "motion_frames": 96
+  },
+  "rose": {
+    "hero_sha256": "1fc8a09e3314c8e01d08eac95d95e07acec845cc278c82bd044856b47f593d08",
+    "motion_frames": 80
+  },
+  "historical_controls": {
+    "stills": [
+      {
+        "path": "ansi/christmas-m4-01.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/christmas-m4-02.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/christmas-m4-03.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/christmas-m4-04.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/christmas-m4-05.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/christmas-m4-06.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/christmas-m4-80x28.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/christmas-m4-240x80.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/rose-bouquet-01.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/rose-bouquet-02.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/rose-bouquet-03.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/rose-bouquet-04.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/rose-bouquet-05.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/rose-bouquet-06.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/rose-bouquet-80x28.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/rose-bouquet-240x80.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/torus-3d-01.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/torus-3d-02.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/torus-3d-03.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/torus-3d-80x28.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/torus-3d-240x80.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/m3-growth-01.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/m3-growth-02.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/m3-growth-03.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/m3-bloom-01.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/m3-bloom-02.ans",
+        "matches_manifest": true
+      },
+      {
+        "path": "ansi/m3-bloom-03.ans",
+        "matches_manifest": true
+      }
+    ],
+    "consecutive_motion_frames_matching_reference": 48
+  },
+  "golden_burst": {
+    "peak_time_seconds": 8.375,
+    "visible_gold_burst_cells": 31
+  }
+}

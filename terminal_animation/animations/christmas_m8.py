@@ -17,7 +17,7 @@ ORBIT_RADIUS = 4.13
 LETTER_SCALE = (.70, 1.06, .89)
 HERO_TIME = 6.30
 GROWTH_END = 4.80
-PINE_RAMP = " .,:;ivrxzX2S3hM#@"
+PINE_RAMP = " .,:;irvxoXzS2A3hM#@"
 
 
 @lru_cache(maxsize=1)
@@ -133,20 +133,20 @@ def _materials(ramp):
 
     materials = authored_palettes(RAMP if ramp is None else ramp)
     responses = {
-        ids.PINE: dict(ambient=.78, diffuse=1.26, specular=.021),
-        ids.NEEDLE: dict(ambient=.91, diffuse=1.14, specular=.014),
-        ids.BAUBLE: dict(ambient=.84, diffuse=.93, specular=.48, shininess=24),
-        ids.GARLAND: dict(ambient=.83, diffuse=.63, specular=.06),
-        ids.STAR: dict(ambient=.96, diffuse=.78, specular=.25, shininess=24, emission=(.24, .133, .023)),
-        ids.PAPER: dict(ambient=1.13, diffuse=.85, specular=.035),
+        ids.PINE: dict(ambient=.86, diffuse=1.37, specular=.021),
+        ids.NEEDLE: dict(ambient=.96, diffuse=1.33, specular=.014),
+        ids.BAUBLE: dict(ambient=.88, diffuse=.96, specular=.31, shininess=24),
+        ids.GARLAND: dict(ambient=.90, diffuse=.64, specular=.06),
+        ids.STAR: dict(ambient=.96, diffuse=.78, specular=.24, shininess=24, emission=(.27, .138, .017)),
+        ids.PAPER: dict(ambient=1.17, diffuse=.87, specular=.035),
         ids.RIBBON: dict(ambient=.82, diffuse=.91, specular=.41, shininess=23),
-        ids.FACE: dict(ambient=.76, diffuse=.79, specular=.11, emission=(.075, .053, .019)),
-        ids.BEVEL: dict(ambient=.78, diffuse=.92, specular=.42, shininess=27, emission=(.06, .036, .010)),
+        ids.FACE: dict(ambient=.84, diffuse=.82, specular=.11, emission=(.093, .056, .012)),
+        ids.BEVEL: dict(ambient=.83, diffuse=.94, specular=.34, shininess=27, emission=(.075, .043, .009)),
         ids.SIDE: dict(ambient=.78, diffuse=.84, tint=(.73, .58, .45)),
         ids.GROUND: dict(ambient=.56, diffuse=.37),
         ids.SNOW: dict(ambient=1.52),
-        ids.SPARK: dict(ambient=2.82),
-        ids.BULB: dict(ambient=2.75),
+        ids.SPARK: dict(ambient=2.94),
+        ids.BULB: dict(ambient=2.88),
     }
     for index, params in responses.items():
         materials[index] = replace(materials[index], **params)
@@ -162,24 +162,29 @@ def _stage(seed, quality):
     from ..graphics3d.deform import PointWorkspace, Transform
     from .christmas_m4_geometry import DENSITY, STAR, _ground, _mesh, _presents, _text_material, cloud, linear_rgb
     from .christmas_m8_geometry import canopy_geometry
-    from .christmas_tree import _star
+    from .christmas_tree import GIFTS, _star
 
     _, spacing, count = DENSITY[quality]
     tree, decorations, bulbs = canopy_geometry(seed, quality)
+    gift_inks = (((200, 29, 57), (252, 202, 96)), ((34, 115, 151), (230, 219, 168)),
+                 ((172, 40, 110), (252, 184, 70)), ((207, 37, 49), (250, 184, 74)),
+                 ((34, 130, 96), (244, 182, 87)), ((94, 60, 155), (249, 205, 108)))
+    gifts = tuple(replace(gift, paper=replace(gift.paper, color=paper), ribbon=replace(gift.ribbon, color=ribbon))
+                  for gift, (paper, ribbon) in zip(GIFTS, gift_inks))
     stage = [("canopy", tree), ("decorations", decorations),
-             ("gifts", _presents(spacing * 1.08))]
+             ("gifts", _presents(spacing * 1.08, gifts))]
     ground = _ground(seed, count)
     haze = np.clip((ground.positions[:, 2] + 9) / 5, 0, 1)
     stage.append(("ground", cloud(ground.positions, ground.normals, ground.colors * haze[:, None],
                                   ground.material_ids)))
-    crown = _mesh(_star(), spacing * .83, linear_rgb((248, 179, 61)), STAR)
+    crown = _mesh(_star(), spacing * .83, linear_rgb((255, 191, 64)), STAR)
     star_reveal = 4.32 + .21 * np.linalg.norm(crown.positions[:, :2], axis=1)
     stage.append(("star", cloud(crown.positions, crown.normals, crown.colors, STAR,
                                 reveal=star_reveal)))
     letters = {}
     for index, (char, mesh) in enumerate(letter_layout()):
         if char not in letters:
-            points = _mesh(mesh, spacing * .76, linear_rgb((252, 189, 68)), _text_material)
+            points = _mesh(mesh, spacing * .76, linear_rgb((255, 202, 83)), _text_material)
             scaled = PointWorkspace(points).evaluate(0, transform=Transform.from_pose(
                 scale=LETTER_SCALE))
             letters[char] = cloud(scaled.positions, scaled.normals, points.colors, points.material_ids)
@@ -205,11 +210,12 @@ class _Accents:
 
         bank = ParticleSystem(seed + 71)
         self.flakes = np.array([(f.x, f.z, f.phase, f.speed, f.drift) for f in bank.snow[:44]])
-        self.snow = linear_rgb((139, 169, 210))
+        self.snow = linear_rgb((132, 175, 215))
         self.sparks = bank.sparks[:17]
         self.burst = bank.burst[:11]
         self.shift = (seed % 13) * .031
-        self.colors = {spark.color: linear_rgb(spark.color) for spark in (*self.sparks, *self.burst)}
+        self.colors = {spark.color: linear_rgb(spark.color) for spark in self.sparks}
+        self.burst_color = linear_rgb((255, 185, 68))
         self.bulbs = np.array([xyz(b.position) for b in bulbs])
         self.bulb_color = linear_rgb([b.color for b in bulbs])
         self.phase = np.array([b.phase for b in bulbs])
@@ -268,7 +274,7 @@ class _Accents:
                     radius = 2.73 - .32 * y + trail * (.52 if burst else .14)
                     angle = item.angle + (.92 if burst else 0) + 1.36 * trail
                     work.positions[index] = (radius * math.cos(angle), y, radius * math.sin(angle))
-                    work.colors[index] = self.colors[item.color] * gain
+                    work.colors[index] = (self.burst_color if burst else self.colors[item.color]) * gain
                     index += 1
 
 
@@ -286,8 +292,8 @@ class ChristmasSceneM8(Animation):
         self._slow, self._time = 0, 0.0
         self._camera = None
         self._renderer = PointRenderer(_materials(ramp), background=(3, 6, 9),
-            lighting=PointLighting(ambient=(.37, .40, .42), directional=(1, .94, .81),
-                                   to_light=(-.68, .65, .41)))
+            lighting=PointLighting(ambient=(.40, .48, .43), directional=(1, .98, .88),
+                                   to_light=(-.66, .64, .40)))
         self._load()
 
     def _load(self):

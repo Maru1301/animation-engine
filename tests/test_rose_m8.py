@@ -11,15 +11,35 @@ except ImportError as exc:
 
 from terminal_animation.__main__ import main
 from terminal_animation.animations.rose_geometry import EDGE, GOLD, GREETING
+from terminal_animation.animations.rose_hybrid_tea import BLOOM_DURATION, HybridTeaWorkspace, hybrid_tea_rig
 from terminal_animation.animations.rose_m8 import HERO_TIME, TITLE_START, RoseBouquetM8
 from terminal_animation.animations.rose_m8_petals import TYPE_SIDE, PetalWorkspace, rose_rig
 from terminal_animation.framebuffer import Framebuffer
 from terminal_animation.graphics3d.ascii import RAMP
 from terminal_animation.graphics3d.deform import PointWorkspace, Transform
 from terminal_animation.renderer import encode_frame
+from tools.m85_petals import flower
 
 
 class RoseM8Tests(unittest.TestCase):
+    def test_hybrid_tea_cached_poses_follow_the_approved_surface(self):
+        rig = hybrid_tea_rig("high", "scarlet", 517)
+        workspace = HybridTeaWorkspace(len(rig.cloud.positions))
+        work = PointWorkspace(rig.cloud)
+        eye = np.array((0., 1.2, 4.5), dtype=np.float32)
+        transform = Transform.from_pose()
+        self.assertIs(rig, hybrid_tea_rig("high", "scarlet", 517))
+
+        for progress in (0., .34, .54, .79, 1., .54):
+            reference = flower("b", progress, 517)
+            count = reference.petal_samples
+            workspace.evaluate(rig, progress * BLOOM_DURATION, transform, work, slice(None), eye)
+            error = np.linalg.norm(work.positions[:count] - reference.cloud.positions[:count], axis=1)
+            self.assertLess(error.max(), .007)
+            np.testing.assert_allclose(np.linalg.norm(work.normals, axis=1), 1, atol=2e-6)
+            agreement = np.abs(np.sum(work.normals[:count] * reference.cloud.normals[:count], axis=1))
+            self.assertGreater(np.percentile(agreement, 1), .995)
+
     def test_seeded_petal_layers_unfold_independently_with_unit_normals(self):
         rig = rose_rig("low", "scarlet", 517)
         self.assertIs(rig, rose_rig("low", "scarlet", 517))

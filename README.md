@@ -164,14 +164,14 @@ at 240 by 80.
 
 ## Refined Christmas scene
 
-`christmas-m8` uses a seeded tree of primary boughs and secondary shoots,
-a lower orbit for extruded gold lettering, and brief sparkle bursts.
+`christmas-m8` uses a seeded emerald tree of primary boughs and secondary shoots,
+a lower orbit for extruded gold lettering, and brief golden sparkle bursts.
 Use `christmas-m4` for the original composition.
 
 ```powershell
 python main.py --animation christmas-m8 --fps 30
 python main.py --animation christmas-m8 --capture merry.ans --columns 144 --rows 44 --time 6.3
-python main.py --animation christmas-m8 --export merry.mp4 --width 1080 --height 1920 --font-size 15 --frames 600 --fps 24
+python main.py --animation christmas-m8 --export merry.mp4 --width 1080 --height 1920 --font-size 12 --frames 600 --fps 24
 ```
 
 The scene uses NumPy. Graphical export uses Pillow, and MP4 requires
@@ -179,27 +179,27 @@ FFmpeg with libx264. Start at 144 × 44 cells or larger for the greeting.
 Use `--quality medium` for lower render cost. Captures and exports pin the
 selected preset.
 
-[Refinement report](docs/m8.2-christmas-refinement.md) ·
-[Portrait still](captures/m8.2/portrait.png) ·
-[25-second portrait animation](captures/m8.2/portrait.mp4)
+[Integration report](docs/m8.5-integration.md) ·
+[Portrait still](captures/m8.5-integration/christmas-portrait.png) ·
+[25-second portrait animation](captures/m8.5-integration/christmas-portrait.mp4)
 
 ## Refined rose bouquet
 
-`rose-bouquet-m8` grows five seeded roses with individually unfolding petals,
+`rose-bouquet-m8` grows five seeded Hybrid Tea roses with individually unfolding petals,
 a folded paper wrap, a ribbon bow, and extruded **FOR YOU** lettering.
 Use `rose-bouquet` to compare the original composition.
 
 ```powershell
 python main.py --animation rose-bouquet-m8 --fps 30
 python main.py --animation rose-bouquet-m8 --capture roses.ans --columns 144 --rows 44 --time 7.65
-python main.py --animation rose-bouquet-m8 --export roses.mp4 --width 1080 --height 1920 --font-size 15 --quality high --frames 432 --fps 24
+python main.py --animation rose-bouquet-m8 --export roses.mp4 --width 1080 --height 1920 --font-size 12 --quality high --frames 432 --fps 24
 ```
 
 The default preset is medium. The full-size portraits use high quality.
 NumPy powers geometry and Pillow draws glyphs for export. MP4 also needs
 FFmpeg with libx264.
 
-[Refinement report](docs/m8.3-rose-refinement.md) · [Portrait preview](captures/m8.3/portrait.png) · [18-second portrait animation](captures/m8.3/portrait.mp4)
+[Integration report](docs/m8.5-integration.md) · [Portrait preview](captures/m8.5-integration/rose-portrait.png) · [18-second portrait animation](captures/m8.5-integration/rose-portrait.mp4)
 
 ## Graphical playback and offline export
 
@@ -377,9 +377,10 @@ ANSI output also matched the M6 reference at 80 by 28, 144 by 44, and
 
 ## M8 visual quality
 
-M8.4 adds scene-level visual polish to `christmas-m8` and `rose-bouquet-m8`.
-Final artistic approval is pending. The report includes the diagnostic views,
-before-and-after captures, decoded portrait exports, and live review steps.
+M8.5 integrates the selected Rich and Saturated palette into `christmas-m8`
+and `rose-bouquet-m8` and brings the Classic Hybrid Tea prototype into the
+five-flower bouquet. Final artistic approval is pending. The reports include
+before-and-after stills, decoded portrait exports, and performance evidence.
 
 Start terminal playback at medium quality on a 144 × 44 grid with a 30 FPS
 target. For detailed 1080 × 1920 portrait exports, use `--quality high
@@ -387,8 +388,10 @@ target. For detailed 1080 × 1920 portrait exports, use `--quality high
 sizes, 15 px keeps the individual glyphs easier to see. The CLI defaults still apply
 when no options are specified.
 
+- [M8.5 production integration](docs/m8.5-integration.md)
+- [M8.5 color and geometry studies](docs/m8.5-artistic-direction.md)
 - [M8.4 final polish and verification](docs/m8.4-final-polish.md)
-- [Final Christmas portrait](captures/m8.4/christmas-portrait.mp4) and [final Rose portrait](captures/m8.4/rose-portrait.mp4)
+- [Integrated Christmas portrait](captures/m8.5-integration/christmas-portrait.mp4) and [integrated Rose portrait](captures/m8.5-integration/rose-portrait.mp4)
 - [M8 visual audit and baseline captures](docs/m8-visual-audit.md)
 - [M8 roadmap and experiment priorities](docs/m8-roadmap.md)
 - [Visual design guidelines](docs/m8-visual-guidelines.md)
