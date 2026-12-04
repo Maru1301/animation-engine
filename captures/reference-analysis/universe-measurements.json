@@ -1,0 +1,105 @@
+{
+  "source": "UNIVERSE/universe.py",
+  "reference": "be7ed4f59ac7ddd52b300139ce182c2d853de380",
+  "phases": [
+    2.4,
+    7.1,
+    17.0,
+    27.1
+  ],
+  "numpy": "2.4.6",
+  "pygame": "2.5.8",
+  "font": "C:\\WINDOWS\\Fonts\\consola.ttf",
+  "module_import_ms": 439.996,
+  "reference_launcher_target_fps": 30,
+  "native": {
+    "grid": [
+      88,
+      74
+    ],
+    "cell": [
+      9,
+      14
+    ],
+    "font_px": 15,
+    "canvas": [
+      792,
+      1036
+    ],
+    "frames_per_repeat": 16,
+    "repeats": 3,
+    "working_set_mib": [
+      60.5,
+      77.6
+    ],
+    "cell_generation_ms": [
+      16.958,
+      31.044
+    ],
+    "pixel_paint_ms": [
+      0.0,
+      0.0
+    ],
+    "presentation_ms": [
+      14.324,
+      15.787
+    ],
+    "draw_ms": [
+      31.8,
+      45.736
+    ],
+    "nonblank_cell_fraction": [
+      0.221,
+      0.84
+    ],
+    "submitted_surface_samples": [
+      0.0,
+      0.0
+    ]
+  },
+  "matched": {
+    "grid": [
+      88,
+      74
+    ],
+    "cell": [
+      9,
+      14
+    ],
+    "font_px": 15,
+    "canvas": [
+      792,
+      1036
+    ],
+    "frames_per_repeat": 16,
+    "repeats": 3,
+    "working_set_mib": [
+      62.0,
+      77.6
+    ],
+    "cell_generation_ms": [
+      16.974,
+      30.567
+    ],
+    "pixel_paint_ms": [
+      0.0,
+      0.0
+    ],
+    "presentation_ms": [
+      13.965,
+      15.361
+    ],
+    "draw_ms": [
+      32.447,
+      45.004
+    ],
+    "nonblank_cell_fraction": [
+      0.221,
+      0.84
+    ],
+    "submitted_surface_samples": [
+      0.0,
+      0.0
+    ]
+  }
+}

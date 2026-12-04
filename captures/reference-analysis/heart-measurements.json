@@ -1,0 +1,105 @@
+{
+  "source": "HEART/heart.py",
+  "reference": "be7ed4f59ac7ddd52b300139ce182c2d853de380",
+  "phases": [
+    2.6,
+    6.6,
+    10.3,
+    15.5
+  ],
+  "numpy": "2.4.6",
+  "pygame": "2.5.8",
+  "font": "C:\\WINDOWS\\Fonts\\consolab.ttf",
+  "module_import_ms": 16.635,
+  "reference_launcher_target_fps": 30,
+  "native": {
+    "grid": [
+      88,
+      74
+    ],
+    "cell": [
+      9,
+      14
+    ],
+    "font_px": 15,
+    "canvas": [
+      792,
+      1036
+    ],
+    "frames_per_repeat": 16,
+    "repeats": 3,
+    "working_set_mib": [
+      66.1,
+      73.9
+    ],
+    "cell_generation_ms": [
+      7.699,
+      9.53
+    ],
+    "pixel_paint_ms": [
+      0.0,
+      0.0
+    ],
+    "presentation_ms": [
+      12.402,
+      13.562
+    ],
+    "draw_ms": [
+      19.945,
+      22.24
+    ],
+    "nonblank_cell_fraction": [
+      0.305,
+      0.312
+    ],
+    "submitted_surface_samples": [
+      40662.5,
+      48999.0
+    ]
+  },
+  "matched": {
+    "grid": [
+      88,
+      74
+    ],
+    "cell": [
+      9,
+      14
+    ],
+    "font_px": 15,
+    "canvas": [
+      792,
+      1036
+    ],
+    "frames_per_repeat": 16,
+    "repeats": 3,
+    "working_set_mib": [
+      85.5,
+      93.6
+    ],
+    "cell_generation_ms": [
+      7.357,
+      8.822
+    ],
+    "pixel_paint_ms": [
+      0.0,
+      0.0
+    ],
+    "presentation_ms": [
+      12.168,
+      13.026
+    ],
+    "draw_ms": [
+      19.144,
+      21.275
+    ],
+    "nonblank_cell_fraction": [
+      0.305,
+      0.312
+    ],
+    "submitted_surface_samples": [
+      40662.5,
+      48999.0
+    ]
+  }
+}

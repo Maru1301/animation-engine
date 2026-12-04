@@ -1,0 +1,106 @@
+{
+  "source": "EIFFEL-TOWER/eiffel_tower.py",
+  "reference": "be7ed4f59ac7ddd52b300139ce182c2d853de380",
+  "phases": [
+    2.4,
+    6.4,
+    11.5,
+    16.6
+  ],
+  "numpy": "2.4.6",
+  "pygame": "2.5.8",
+  "font": "C:\\WINDOWS\\Fonts\\consola.ttf",
+  "module_import_ms": 142.484,
+  "reference_launcher_target_fps": 30,
+  "cached_primary_model_points": 39249,
+  "native": {
+    "grid": [
+      88,
+      74
+    ],
+    "cell": [
+      9,
+      14
+    ],
+    "font_px": 15,
+    "canvas": [
+      792,
+      1036
+    ],
+    "frames_per_repeat": 16,
+    "repeats": 3,
+    "working_set_mib": [
+      73.2,
+      82.9
+    ],
+    "cell_generation_ms": [
+      8.97,
+      15.6
+    ],
+    "pixel_paint_ms": [
+      0.0,
+      0.0
+    ],
+    "presentation_ms": [
+      16.127,
+      18.206
+    ],
+    "draw_ms": [
+      25.944,
+      30.259
+    ],
+    "nonblank_cell_fraction": [
+      0.209,
+      0.259
+    ],
+    "submitted_surface_samples": [
+      0.0,
+      0.0
+    ]
+  },
+  "matched": {
+    "grid": [
+      88,
+      74
+    ],
+    "cell": [
+      9,
+      14
+    ],
+    "font_px": 15,
+    "canvas": [
+      792,
+      1036
+    ],
+    "frames_per_repeat": 16,
+    "repeats": 3,
+    "working_set_mib": [
+      72.2,
+      84.4
+    ],
+    "cell_generation_ms": [
+      8.58,
+      14.658
+    ],
+    "pixel_paint_ms": [
+      0.0,
+      0.0
+    ],
+    "presentation_ms": [
+      15.889,
+      17.681
+    ],
+    "draw_ms": [
+      25.414,
+      29.715
+    ],
+    "nonblank_cell_fraction": [
+      0.209,
+      0.259
+    ],
+    "submitted_surface_samples": [
+      0.0,
+      0.0
+    ]
+  }
+}

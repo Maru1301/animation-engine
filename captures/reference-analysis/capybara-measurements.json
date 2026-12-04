@@ -1,0 +1,106 @@
+{
+  "source": "CAPYBARA/capybara.py",
+  "reference": "be7ed4f59ac7ddd52b300139ce182c2d853de380",
+  "phases": [
+    1.8,
+    7.0,
+    12.8,
+    15.15
+  ],
+  "numpy": "2.4.6",
+  "pygame": "2.5.8",
+  "font": "C:\\WINDOWS\\Fonts\\consola.ttf",
+  "module_import_ms": 1046.847,
+  "reference_launcher_target_fps": 30,
+  "cached_primary_model_points": 32510,
+  "native": {
+    "grid": [
+      113,
+      103
+    ],
+    "cell": [
+      7,
+      10
+    ],
+    "font_px": 11,
+    "canvas": [
+      791,
+      1030
+    ],
+    "frames_per_repeat": 16,
+    "repeats": 3,
+    "working_set_mib": [
+      66.0,
+      94.3
+    ],
+    "cell_generation_ms": [
+      26.231,
+      31.774
+    ],
+    "pixel_paint_ms": [
+      0.0,
+      0.0
+    ],
+    "presentation_ms": [
+      13.51,
+      14.604
+    ],
+    "draw_ms": [
+      39.865,
+      45.648
+    ],
+    "nonblank_cell_fraction": [
+      0.386,
+      0.421
+    ],
+    "submitted_surface_samples": [
+      44244.5,
+      49891.45
+    ]
+  },
+  "matched": {
+    "grid": [
+      88,
+      74
+    ],
+    "cell": [
+      9,
+      14
+    ],
+    "font_px": 15,
+    "canvas": [
+      792,
+      1036
+    ],
+    "frames_per_repeat": 16,
+    "repeats": 3,
+    "working_set_mib": [
+      67.4,
+      94.3
+    ],
+    "cell_generation_ms": [
+      24.815,
+      30.021
+    ],
+    "pixel_paint_ms": [
+      0.0,
+      0.0
+    ],
+    "presentation_ms": [
+      13.687,
+      14.944
+    ],
+    "draw_ms": [
+      38.495,
+      43.521
+    ],
+    "nonblank_cell_fraction": [
+      0.419,
+      0.447
+    ],
+    "submitted_surface_samples": [
+      44244.5,
+      49891.45
+    ]
+  }
+}

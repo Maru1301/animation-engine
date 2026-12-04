@@ -1,0 +1,106 @@
+{
+  "source": "DUO-OWL/duo_owl.py",
+  "reference": "be7ed4f59ac7ddd52b300139ce182c2d853de380",
+  "phases": [
+    2.4,
+    6.6,
+    10.8,
+    16.7
+  ],
+  "numpy": "2.4.6",
+  "pygame": "2.5.8",
+  "font": "C:\\WINDOWS\\Fonts\\consola.ttf",
+  "module_import_ms": 47.903,
+  "reference_launcher_target_fps": 30,
+  "cached_primary_model_points": 50200,
+  "native": {
+    "grid": [
+      88,
+      74
+    ],
+    "cell": [
+      9,
+      14
+    ],
+    "font_px": 15,
+    "canvas": [
+      792,
+      1036
+    ],
+    "frames_per_repeat": 16,
+    "repeats": 3,
+    "working_set_mib": [
+      65.2,
+      71.2
+    ],
+    "cell_generation_ms": [
+      10.009,
+      11.164
+    ],
+    "pixel_paint_ms": [
+      0.0,
+      0.0
+    ],
+    "presentation_ms": [
+      13.63,
+      14.786
+    ],
+    "draw_ms": [
+      23.9,
+      25.715
+    ],
+    "nonblank_cell_fraction": [
+      0.389,
+      0.407
+    ],
+    "submitted_surface_samples": [
+      31505.5,
+      32949.0
+    ]
+  },
+  "matched": {
+    "grid": [
+      88,
+      74
+    ],
+    "cell": [
+      9,
+      14
+    ],
+    "font_px": 15,
+    "canvas": [
+      792,
+      1036
+    ],
+    "frames_per_repeat": 16,
+    "repeats": 3,
+    "working_set_mib": [
+      66.6,
+      75.6
+    ],
+    "cell_generation_ms": [
+      9.787,
+      10.956
+    ],
+    "pixel_paint_ms": [
+      0.0,
+      0.0
+    ],
+    "presentation_ms": [
+      14.02,
+      15.077
+    ],
+    "draw_ms": [
+      23.557,
+      25.965
+    ],
+    "nonblank_cell_fraction": [
+      0.389,
+      0.407
+    ],
+    "submitted_surface_samples": [
+      31505.5,
+      32949.0
+    ]
+  }
+}

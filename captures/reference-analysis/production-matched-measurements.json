@@ -1,0 +1,102 @@
+{
+  "revision": "0cb94c5",
+  "grid": [
+    88,
+    74
+  ],
+  "cell": [
+    9,
+    14
+  ],
+  "font_px": 15,
+  "canvas": [
+    792,
+    1036
+  ],
+  "repeats": 3,
+  "timed_frames_per_repeat": 16,
+  "results": {
+    "christmas-m8": {
+      "geometry_ms": [
+        3.038,
+        4.369
+      ],
+      "point_renderer_ms": [
+        5.489,
+        7.145
+      ],
+      "presentation_ms": [
+        6.496,
+        7.978
+      ],
+      "draw_ms": [
+        15.801,
+        17.754
+      ],
+      "nonblank_cell_fraction": [
+        0.279,
+        0.31
+      ],
+      "allocated_point_samples": [
+        91848.0,
+        91848.0
+      ]
+    },
+    "rose-bouquet-m8": {
+      "geometry_ms": [
+        3.83,
+        4.534
+      ],
+      "point_renderer_ms": [
+        3.739,
+        4.925
+      ],
+      "presentation_ms": [
+        6.638,
+        7.94
+      ],
+      "draw_ms": [
+        14.866,
+        16.496
+      ],
+      "nonblank_cell_fraction": [
+        0.272,
+        0.341
+      ],
+      "allocated_point_samples": [
+        53319.0,
+        53319.0
+      ]
+    },
+    "torus-3d": {
+      "geometry_ms": [
+        0.01,
+        0.016
+      ],
+      "point_renderer_ms": [
+        1.354,
+        1.706
+      ],
+      "presentation_ms": [
+        4.465,
+        5.174
+      ],
+      "draw_ms": [
+        5.723,
+        6.722
+      ],
+      "nonblank_cell_fraction": [
+        0.138,
+        0.182
+      ],
+      "allocated_point_samples": [
+        18432.0,
+        18432.0
+      ]
+    }
+  },
+  "process_working_set_mib_after_all_scenes": [
+    75.9,
+    90.1
+  ]
+}

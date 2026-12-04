@@ -1,0 +1,101 @@
+{
+  "betta-fish-motion.mp4": {
+    "decoded_sample_indices": [
+      10,
+      40
+    ],
+    "windows": 2,
+    "frames_per_window": 30,
+    "fps": 24,
+    "full_decode_frame_count": 60,
+    "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 792x1030, 8793 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  },
+  "capybara-motion.mp4": {
+    "decoded_sample_indices": [
+      10,
+      40
+    ],
+    "windows": 2,
+    "frames_per_window": 30,
+    "fps": 24,
+    "full_decode_frame_count": 60,
+    "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 792x1030, 6717 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  },
+  "duo-owl-motion.mp4": {
+    "decoded_sample_indices": [
+      10,
+      40
+    ],
+    "windows": 2,
+    "frames_per_window": 30,
+    "fps": 24,
+    "full_decode_frame_count": 60,
+    "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 792x1036, 6251 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  },
+  "eiffel-tower-motion.mp4": {
+    "decoded_sample_indices": [
+      10,
+      40
+    ],
+    "windows": 2,
+    "frames_per_window": 30,
+    "fps": 24,
+    "full_decode_frame_count": 60,
+    "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 792x1036, 1596 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  },
+  "heart-motion.mp4": {
+    "decoded_sample_indices": [
+      10,
+      40
+    ],
+    "windows": 2,
+    "frames_per_window": 30,
+    "fps": 24,
+    "full_decode_frame_count": 60,
+    "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 792x1036, 4467 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  },
+  "poolrooms-motion.mp4": {
+    "decoded_sample_indices": [
+      10,
+      40
+    ],
+    "windows": 2,
+    "frames_per_window": 30,
+    "fps": 24,
+    "full_decode_frame_count": 60,
+    "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 792x1032, 5654 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  },
+  "rose-bouquet-motion.mp4": {
+    "decoded_sample_indices": [
+      10,
+      40
+    ],
+    "windows": 2,
+    "frames_per_window": 30,
+    "fps": 24,
+    "full_decode_frame_count": 60,
+    "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 792x1050, 5728 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  },
+  "snow-globe-motion.mp4": {
+    "decoded_sample_indices": [
+      10,
+      40
+    ],
+    "windows": 2,
+    "frames_per_window": 30,
+    "fps": 24,
+    "full_decode_frame_count": 60,
+    "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 784x1040, 2925 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  },
+  "universe-motion.mp4": {
+    "decoded_sample_indices": [
+      10,
+      40
+    ],
+    "windows": 2,
+    "frames_per_window": 30,
+    "fps": 24,
+    "full_decode_frame_count": 60,
+    "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 792x1036, 9353 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "SNOW-GLOBE/snow_globe.py",
+  "reference": "be7ed4f59ac7ddd52b300139ce182c2d853de380",
+  "phases": [
+    3.0,
+    7.0,
+    11.9,
+    16.1
+  ],
+  "numpy": "2.4.6",
+  "pygame": "2.5.8",
+  "font": "C:\\WINDOWS\\Fonts\\consola.ttf",
+  "module_import_ms": 218.233,
+  "reference_launcher_target_fps": 30,
+  "cached_primary_model_points": 108108,
+  "native": {
+    "grid": [
+      112,
+      104
+    ],
+    "cell": [
+      7,
+      10
+    ],
+    "font_px": 11,
+    "canvas": [
+      784,
+      1040
+    ],
+    "frames_per_repeat": 16,
+    "repeats": 3,
+    "working_set_mib": [
+      106.1,
+      120.0
+    ],
+    "cell_generation_ms": [
+      17.925,
+      23.928
+    ],
+    "pixel_paint_ms": [
+      0.0,
+      0.0
+    ],
+    "presentation_ms": [
+      10.323,
+      11.862
+    ],
+    "draw_ms": [
+      28.888,
+      34.939
+    ],
+    "nonblank_cell_fraction": [
+      0.477,
+      0.504
+    ],
+    "submitted_surface_samples": [
+      77518.0,
+      102705.7
+    ]
+  },
+  "matched": {
+    "grid": [
+      88,
+      74
+    ],
+    "cell": [
+      9,
+      14
+    ],
+    "font_px": 15,
+    "canvas": [
+      792,
+      1036
+    ],
+    "frames_per_repeat": 16,
+    "repeats": 3,
+    "working_set_mib": [
+      108.0,
+      123.1
+    ],
+    "cell_generation_ms": [
+      15.158,
+      19.643
+    ],
+    "pixel_paint_ms": [
+      0.0,
+      0.0
+    ],
+    "presentation_ms": [
+      9.943,
+      10.958
+    ],
+    "draw_ms": [
+      24.878,
+      30.164
+    ],
+    "nonblank_cell_fraction": [
+      0.582,
+      0.609
+    ],
+    "submitted_surface_samples": [
+      77518.0,
+      102705.7
+    ]
+  }
+}

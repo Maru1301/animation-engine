@@ -1,0 +1,105 @@
+{
+  "source": "ROSE-BOUQUET/rose_bouquet.py",
+  "reference": "be7ed4f59ac7ddd52b300139ce182c2d853de380",
+  "phases": [
+    2.8,
+    6.7,
+    13.6,
+    15.3
+  ],
+  "numpy": "2.4.6",
+  "pygame": "2.5.8",
+  "font": "C:\\WINDOWS\\Fonts\\consola.ttf",
+  "module_import_ms": 43.416,
+  "reference_launcher_target_fps": 30,
+  "native": {
+    "grid": [
+      113,
+      105
+    ],
+    "cell": [
+      7,
+      10
+    ],
+    "font_px": 11,
+    "canvas": [
+      791,
+      1050
+    ],
+    "frames_per_repeat": 16,
+    "repeats": 3,
+    "working_set_mib": [
+      81.7,
+      92.4
+    ],
+    "cell_generation_ms": [
+      17.063,
+      22.025
+    ],
+    "pixel_paint_ms": [
+      0.0,
+      0.0
+    ],
+    "presentation_ms": [
+      12.88,
+      14.402
+    ],
+    "draw_ms": [
+      30.081,
+      35.178
+    ],
+    "nonblank_cell_fraction": [
+      0.311,
+      0.327
+    ],
+    "submitted_surface_samples": [
+      69732.0,
+      69732.0
+    ]
+  },
+  "matched": {
+    "grid": [
+      88,
+      74
+    ],
+    "cell": [
+      9,
+      14
+    ],
+    "font_px": 15,
+    "canvas": [
+      792,
+      1036
+    ],
+    "frames_per_repeat": 16,
+    "repeats": 3,
+    "working_set_mib": [
+      89.8,
+      98.8
+    ],
+    "cell_generation_ms": [
+      14.243,
+      16.711
+    ],
+    "pixel_paint_ms": [
+      0.0,
+      0.0
+    ],
+    "presentation_ms": [
+      11.777,
+      13.26
+    ],
+    "draw_ms": [
+      26.069,
+      29.137
+    ],
+    "nonblank_cell_fraction": [
+      0.37,
+      0.381
+    ],
+    "submitted_surface_samples": [
+      69732.0,
+      69732.0
+    ]
+  }
+}

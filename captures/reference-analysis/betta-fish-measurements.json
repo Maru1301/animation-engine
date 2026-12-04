@@ -1,0 +1,105 @@
+{
+  "source": "BETTA-FISH/betta_fish.py",
+  "reference": "be7ed4f59ac7ddd52b300139ce182c2d853de380",
+  "phases": [
+    1.5,
+    4.65,
+    9.0,
+    16.8
+  ],
+  "numpy": "2.4.6",
+  "pygame": "2.5.8",
+  "font": "C:\\WINDOWS\\Fonts\\consola.ttf",
+  "module_import_ms": 59.521,
+  "reference_launcher_target_fps": 30,
+  "native": {
+    "grid": [
+      113,
+      103
+    ],
+    "cell": [
+      7,
+      10
+    ],
+    "font_px": 11,
+    "canvas": [
+      791,
+      1030
+    ],
+    "frames_per_repeat": 16,
+    "repeats": 3,
+    "working_set_mib": [
+      66.1,
+      73.1
+    ],
+    "cell_generation_ms": [
+      28.362,
+      33.281
+    ],
+    "pixel_paint_ms": [
+      0.0,
+      0.0
+    ],
+    "presentation_ms": [
+      13.893,
+      16.425
+    ],
+    "draw_ms": [
+      42.367,
+      47.825
+    ],
+    "nonblank_cell_fraction": [
+      0.222,
+      0.263
+    ],
+    "submitted_surface_samples": [
+      34876.0,
+      34882.0
+    ]
+  },
+  "matched": {
+    "grid": [
+      88,
+      74
+    ],
+    "cell": [
+      9,
+      14
+    ],
+    "font_px": 15,
+    "canvas": [
+      792,
+      1036
+    ],
+    "frames_per_repeat": 16,
+    "repeats": 3,
+    "working_set_mib": [
+      69.1,
+      77.1
+    ],
+    "cell_generation_ms": [
+      27.353,
+      30.021
+    ],
+    "pixel_paint_ms": [
+      0.0,
+      0.0
+    ],
+    "presentation_ms": [
+      13.438,
+      15.034
+    ],
+    "draw_ms": [
+      40.77,
+      44.048
+    ],
+    "nonblank_cell_fraction": [
+      0.231,
+      0.29
+    ],
+    "submitted_surface_samples": [
+      34876.0,
+      34882.0
+    ]
+  }
+}
