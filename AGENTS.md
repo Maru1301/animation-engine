@@ -1,5 +1,9 @@
 # Repository Guidelines
 
+## Project Handoff
+
+On a fresh checkout or when resuming work, read [HANDOFF.md](HANDOFF.md) for setup, headless verification, and current milestone status. Use the linked roadmap and milestone reports to recover project context.
+
 ## Project Structure
 
 - `main.py` and `terminal_animation/__main__.py` provide the CLI. Implement scenes in `terminal_animation/animations/` and register them in its `ANIMATIONS` mapping.
