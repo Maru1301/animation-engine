@@ -17,4 +17,5 @@ The table above records the original visual-first plan. The approved reference-f
 | [R1.1](reference-foundation.md) | Import all nine credited reference programs and establish the visual oracle. | Approved reference foundation. |
 | [R2.1](r2.1-output-infrastructure.md) | Share PNG and FFmpeg output for already rendered RGB frames. | Preserve the import and exact RGB, verify every PNG and clip, and review stage timings. |
 | [R2.2](r2.2-glyph-infrastructure.md) | Share native grid metrics and equivalent RGB and palette atlas and raster functions. | Exact atlases and historical appearance for all nine extracted candidates. |
-| R2.3 | Evaluate shared additive glow primitives. | R2.2 owner review, then exact checks on effect sources, layer order and decoded motion. |
+| [R2.3-A](r2.3a-compositing-and-glow.md) | Share downsampling, optional Gaussian blur, and weighted additive blending. | Exact glow stages and historical motion. |
+| R2.3-B | Evaluate shared persistent trail operations. | R2.3-A owner review, then exact trail attenuation, reset and replay. |

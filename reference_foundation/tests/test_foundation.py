@@ -8,6 +8,7 @@ import unittest
 from unittest.mock import Mock, patch
 
 from reference_foundation import launcher, regression
+from reference_foundation.compositing_review import gaussian, small_case
 from reference_foundation.glyph_review import inspect_fonts
 
 
@@ -167,6 +168,49 @@ class FoundationTests(unittest.TestCase):
                     self.assertEqual(original_fonts, candidate_fonts)
                     self.assertEqual(candidate_fonts[0]["bold"], bold)
                     self.assertEqual(candidate_fonts[0]["size"], original.FONT_PX)
+
+    def test_all_candidates_call_shared_glow_with_tight_layer_feeding_wide(self):
+        with patch.dict(os.environ, SDL_VIDEODRIVER="dummy"):
+            launcher.init_headless()
+            self.addCleanup(pygame.quit)
+            for name in launcher.ARTWORKS:
+                with self.subTest(name=name):
+                    artwork = launcher.load_artwork(name, launcher.CANDIDATE)
+                    renderer = artwork.Renderer()
+                    layers = []
+                    actual_blur = artwork.downsample_blur
+
+                    def record(surface, size, radius):
+                        result = actual_blur(surface, size, radius)
+                        layers.append(result)
+                        return result
+
+                    with (patch.object(artwork, "downsample_blur", side_effect=record) as blur,
+                          patch.object(artwork, "add_weighted_glow", wraps=artwork.add_weighted_glow) as add):
+                        renderer.draw(3.0)
+                    self.assertEqual(blur.call_count, 2)
+                    self.assertEqual(add.call_count, 2)
+                    self.assertIs(blur.call_args_list[0].args[0],
+                                  renderer.art if name == "SNOW-GLOBE" else renderer.out)
+                    self.assertIs(blur.call_args_list[1].args[0], layers[0])
+                    for call, surface in zip(add.call_args_list, layers):
+                        self.assertIs(call.args[0], renderer.out)
+                        self.assertIs(call.args[1], surface)
+
+    def test_poolrooms_subtracts_threshold_between_tight_and_wide_in_both_modes(self):
+        original = launcher.load_artwork("POOLROOMS")
+        candidate = launcher.load_artwork("POOLROOMS", launcher.CANDIDATE)
+        for enabled in (False, True):
+            with self.subTest(enabled=enabled), gaussian(enabled):
+                expected = small_case(original, "POOLROOMS")
+                actual = small_case(candidate, "POOLROOMS")
+                self.assertEqual(expected, actual)
+                stages = actual["stages"]
+                tight = stages["tight_blurred"] if actual["gaussian_radii"] else stages["tight_downsampled"]
+                wide_source = stages["wide_input"]
+                expected_rgba = bytes(value if i % 4 == 3 else max(0, value-96)
+                                      for i, value in enumerate(tight.rgba))
+                self.assertEqual(wide_source.rgba, expected_rgba)
 
 
 if __name__ == "__main__":

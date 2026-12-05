@@ -8,7 +8,7 @@ The visual contract is the pinned upstream program's native RGB output. Each run
 2. Use the same Python process, SDL driver, native renderer defaults, fonts, blur backend, and source seeds. Capture native-size frames including the original HUD and author credit.
 3. Run matched 30 FPS windows at chosen phases. Each window begins with fresh independent renderers and up to 18 non-exported draws for trail history. The matching frame histories make a native pixel check meaningful. Looping artworks include a window that crosses the original reset rule.
 4. Compare every RGB byte before video encoding. On mismatch, report the artwork, timestamp, number of differing pixels, and maximum channel delta, and save the failing candidate frame. Review native PNGs, the reduced side-by-side rows, nearest-neighbor glyph crops, window motion, and decoded frames. The phase reports include raw RGB hashes and color distributions.
-5. Encode the matched candidate motion and decode it in full. Compare the decoded-video hash, native PNG pixels, timestamps, font file hashes and video metadata with the R2.1 archive.
+5. Encode the matched candidate motion and decode it in full. Compare the decoded-video hash, native PNG pixels, timestamps, font file hashes and video metadata with the approved archive selected by `--baseline-dir`. R2.3-A defaults to R2.2.
 6. Measure draw time with the same native renderer settings and timestamp sequence. Rotate call order by sample and repeat, warm the renderer before sampling, and measure independently of that artwork's capture and encoder.
 
 ## Interpreting future changes

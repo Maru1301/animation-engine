@@ -170,7 +170,8 @@ def verify_historical(name, output, report, baseline, ffmpeg):
         [ffmpeg, "-hide_banner", "-v", "error", "-xerror", "-i", str(output / "motion.mp4"),
          "-map", "0:v:0", "-f", "hash", "-hash", "sha256", "-"], text=True)
     decoded_hash = result.strip().removeprefix("SHA256=")
-    if decoded_hash != expected["current_decoded_video_sha256"]:
+    archived_hash = expected.get("matching_archive_video_sha256") or expected["current_decoded_video_sha256"]
+    if decoded_hash != archived_hash:
         raise RuntimeError(f"{name}: decoded-video SHA-256 differs from the archive")
     return {"pngs_exact": len(report["stills"]), "decoded_video_sha256": decoded_hash}
 
@@ -260,8 +261,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("upstream", type=Path)
     parser.add_argument("--artwork", type=str.upper, choices=tuple(ARTWORKS))
-    parser.add_argument("--output-dir", type=Path, default=Path("captures/v2/r2.2"))
-    parser.add_argument("--baseline-dir", type=Path, default=Path("captures/v2/r2.1"))
+    parser.add_argument("--output-dir", type=Path, default=Path("captures/v2/r2.3a"))
+    parser.add_argument("--baseline-dir", type=Path, default=Path("captures/v2/r2.2"))
     parser.add_argument("--ffmpeg", default="ffmpeg")
     args = parser.parse_args()
     verify_inputs(args.upstream)

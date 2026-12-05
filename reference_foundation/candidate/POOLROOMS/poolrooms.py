@@ -29,6 +29,7 @@ from pathlib import Path
 import numpy as np
 import pygame
 
+from ascii_engine.compositing import add_weighted_glow, downsample_blur
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas, multiply_rgb_tint
 
 CREDIT = "@dwcminh.ascii"
@@ -991,23 +992,14 @@ class Renderer:
                 tint[rr, cc] = np.clip(hue * 0.6 + 0.35, 0, 1)
         return char, tint
 
-    @staticmethod
-    def blur(src, size, radius):
-        small = pygame.transform.smoothscale(src, size)
-        if hasattr(pygame.transform, "gaussian_blur"):
-            small = pygame.transform.gaussian_blur(small, max(1, radius))
-        return small
-
     def bloom(self, src):
         # only what is bright glows: a tight glow and a wide one made from it
         w, h = self.w, self.h
-        bright = self.blur(src, (w // 6, h // 6), 2)
+        bright = downsample_blur(src, (w // 6, h // 6), 2)
         bright.fill((96, 96, 96), special_flags=pygame.BLEND_SUB)
-        wide = self.blur(bright, (w // 12, h // 12), 2)
-        for layer, amount in ((bright, 0.80), (wide, 0.55)):
-            layer = pygame.transform.smoothscale(layer, (w, h))
-            layer.fill((int(255 * amount),) * 3, special_flags=pygame.BLEND_MULT)
-            self.out.blit(layer, (0, 0), special_flags=pygame.BLEND_ADD)
+        wide = downsample_blur(bright, (w // 12, h // 12), 2)
+        add_weighted_glow(self.out, bright, 0.80)
+        add_weighted_glow(self.out, wide, 0.55)
 
     def draw(self, t):
         w, h = self.w, self.h

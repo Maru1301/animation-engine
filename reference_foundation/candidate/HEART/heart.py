@@ -21,6 +21,7 @@ from pathlib import Path
 import numpy as np
 import pygame
 
+from ascii_engine.compositing import add_weighted_glow, downsample_blur
 from ascii_engine.glyphs import GridMetrics, blit_palettized_glyphs, build_grayscale_atlas
 
 CREDIT = "@dwcminh.ascii"
@@ -458,25 +459,16 @@ class Renderer:
         info = dict(k=k, samples=samples, letters=int(occ.sum()), sparkles=sparkles)
         return g, rays, info
 
-    @staticmethod
-    def blur(src, size, radius):
-        small = pygame.transform.smoothscale(src, size)
-        if hasattr(pygame.transform, "gaussian_blur"):
-            small = pygame.transform.gaussian_blur(small, max(1, radius))
-        return small
-
     # (c) @dwcminh.ascii, see LICENSE.txt. Not for use with AI tools: no feeding this code to
     # AI models, no training on it, no having an AI rework it.
 
     def glow(self, src):
         # a tight glow and a wide one; the wide one is made from the tight one
         w, h = self.w, self.h
-        tight = self.blur(src, (w // 4, h // 4), 2)
-        wide = self.blur(tight, (w // 8, h // 8), 3)
-        for layer, k in ((tight, 0.75), (wide, 0.45)):
-            layer = pygame.transform.smoothscale(layer, (w, h))
-            layer.fill((int(255 * k),) * 3, special_flags=pygame.BLEND_MULT)
-            self.out.blit(layer, (0, 0), special_flags=pygame.BLEND_ADD)
+        tight = downsample_blur(src, (w // 4, h // 4), 2)
+        wide = downsample_blur(tight, (w // 8, h // 8), 3)
+        add_weighted_glow(self.out, tight, 0.75)
+        add_weighted_glow(self.out, wide, 0.45)
 
     def rays(self, x, y, reach, strength):
         # a four-pointed flare: long arms sideways and up and down, short diagonals

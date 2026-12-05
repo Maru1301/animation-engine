@@ -1,0 +1,70 @@
+{
+  "stage": "unprobed Poolrooms bloom on identical pre-glow snapshots, reset copy excluded",
+  "watched_phases_s": [
+    5.2,
+    9.05,
+    15.5
+  ],
+  "isolated_bloom": {
+    "5.2": {
+      "samples_per_path": 90,
+      "original_ms_p50_p95": [
+        4.8846,
+        6.096
+      ],
+      "candidate_ms_p50_p95": [
+        4.8891,
+        5.9039
+      ],
+      "paired_candidate_minus_original_ms_p50_p95": [
+        -0.005,
+        0.9644
+      ]
+    },
+    "9.05": {
+      "samples_per_path": 90,
+      "original_ms_p50_p95": [
+        5.06,
+        6.5849
+      ],
+      "candidate_ms_p50_p95": [
+        5.0122,
+        6.7832
+      ],
+      "paired_candidate_minus_original_ms_p50_p95": [
+        0.0121,
+        1.3076
+      ]
+    },
+    "15.5": {
+      "samples_per_path": 90,
+      "original_ms_p50_p95": [
+        4.9229,
+        5.8246
+      ],
+      "candidate_ms_p50_p95": [
+        4.9228,
+        5.8613
+      ],
+      "paired_candidate_minus_original_ms_p50_p95": [
+        0.0335,
+        0.927
+      ]
+    }
+  },
+  "unprobed_full_draw": {
+    "samples_per_path": 90,
+    "original_ms_p50_p95": [
+      83.1173,
+      99.6267
+    ],
+    "candidate_ms_p50_p95": [
+      83.538,
+      95.13
+    ],
+    "paired_candidate_minus_original_ms_p50_p95": [
+      -0.0788,
+      9.0419
+    ]
+  }
+}

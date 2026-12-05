@@ -1,0 +1,560 @@
+{
+  "BETTA-FISH": {
+    "baseline": "8562f9e0171ac279300f892a685ec3aeecf98b8e",
+    "canvas": [
+      791,
+      1030
+    ],
+    "frames_per_path": 30,
+    "ms_p50_p95": {
+      "original": {
+        "downsample": [
+          0.7954,
+          1.0917
+        ],
+        "gaussian": [
+          4.997,
+          6.4406
+        ],
+        "upsample": [
+          1.9613,
+          2.5096
+        ],
+        "multiply_and_add": [
+          0.9816,
+          1.5069
+        ],
+        "complete_glow": [
+          8.8535,
+          10.7749
+        ],
+        "artwork_draw": [
+          43.7916,
+          48.8241
+        ]
+      },
+      "candidate": {
+        "downsample": [
+          0.7712,
+          0.9073
+        ],
+        "gaussian": [
+          4.8291,
+          5.848
+        ],
+        "upsample": [
+          1.9455,
+          2.4137
+        ],
+        "multiply_and_add": [
+          0.9481,
+          1.4113
+        ],
+        "complete_glow": [
+          8.5189,
+          10.2948
+        ],
+        "artwork_draw": [
+          44.3363,
+          49.3468
+        ]
+      }
+    }
+  },
+  "CAPYBARA": {
+    "baseline": "8562f9e0171ac279300f892a685ec3aeecf98b8e",
+    "canvas": [
+      791,
+      1030
+    ],
+    "frames_per_path": 30,
+    "ms_p50_p95": {
+      "original": {
+        "downsample": [
+          0.8041,
+          0.8502
+        ],
+        "gaussian": [
+          4.9152,
+          5.179
+        ],
+        "upsample": [
+          1.9071,
+          2.0958
+        ],
+        "multiply_and_add": [
+          0.9454,
+          1.0951
+        ],
+        "complete_glow": [
+          8.6322,
+          9.2092
+        ],
+        "artwork_draw": [
+          47.7206,
+          72.8689
+        ]
+      },
+      "candidate": {
+        "downsample": [
+          0.8164,
+          0.9089
+        ],
+        "gaussian": [
+          4.9344,
+          5.4256
+        ],
+        "upsample": [
+          1.9343,
+          2.1133
+        ],
+        "multiply_and_add": [
+          0.9508,
+          1.109
+        ],
+        "complete_glow": [
+          8.6483,
+          9.3719
+        ],
+        "artwork_draw": [
+          47.5962,
+          68.0032
+        ]
+      }
+    }
+  },
+  "DUO-OWL": {
+    "baseline": "8562f9e0171ac279300f892a685ec3aeecf98b8e",
+    "canvas": [
+      792,
+      1036
+    ],
+    "frames_per_path": 30,
+    "ms_p50_p95": {
+      "original": {
+        "downsample": [
+          0.8192,
+          0.9528
+        ],
+        "gaussian": [
+          5.0024,
+          5.9033
+        ],
+        "upsample": [
+          1.9087,
+          2.3048
+        ],
+        "multiply_and_add": [
+          1.0291,
+          1.3393
+        ],
+        "complete_glow": [
+          8.8234,
+          10.2605
+        ],
+        "artwork_draw": [
+          25.4018,
+          26.4527
+        ]
+      },
+      "candidate": {
+        "downsample": [
+          0.828,
+          0.9608
+        ],
+        "gaussian": [
+          5.0044,
+          5.6715
+        ],
+        "upsample": [
+          1.9156,
+          2.1365
+        ],
+        "multiply_and_add": [
+          1.0212,
+          1.2879
+        ],
+        "complete_glow": [
+          8.8232,
+          9.7837
+        ],
+        "artwork_draw": [
+          25.418,
+          27.3749
+        ]
+      }
+    }
+  },
+  "EIFFEL-TOWER": {
+    "baseline": "8562f9e0171ac279300f892a685ec3aeecf98b8e",
+    "canvas": [
+      792,
+      1036
+    ],
+    "frames_per_path": 30,
+    "ms_p50_p95": {
+      "original": {
+        "downsample": [
+          0.7871,
+          0.9118
+        ],
+        "gaussian": [
+          4.8468,
+          5.8126
+        ],
+        "upsample": [
+          1.8558,
+          2.3168
+        ],
+        "multiply_and_add": [
+          0.8698,
+          1.1064
+        ],
+        "complete_glow": [
+          8.4116,
+          9.8729
+        ],
+        "artwork_draw": [
+          26.088,
+          28.0777
+        ]
+      },
+      "candidate": {
+        "downsample": [
+          0.7766,
+          1.1561
+        ],
+        "gaussian": [
+          4.8957,
+          5.8137
+        ],
+        "upsample": [
+          1.9188,
+          2.3973
+        ],
+        "multiply_and_add": [
+          0.8944,
+          1.2388
+        ],
+        "complete_glow": [
+          8.728,
+          10.0716
+        ],
+        "artwork_draw": [
+          25.4479,
+          28.8693
+        ]
+      }
+    }
+  },
+  "HEART": {
+    "baseline": "8562f9e0171ac279300f892a685ec3aeecf98b8e",
+    "canvas": [
+      792,
+      1036
+    ],
+    "frames_per_path": 30,
+    "ms_p50_p95": {
+      "original": {
+        "downsample": [
+          0.7122,
+          0.8786
+        ],
+        "gaussian": [
+          4.9818,
+          5.9826
+        ],
+        "upsample": [
+          1.9675,
+          2.7321
+        ],
+        "multiply_and_add": [
+          0.9324,
+          1.1475
+        ],
+        "complete_glow": [
+          8.7252,
+          10.9531
+        ],
+        "artwork_draw": [
+          19.3326,
+          22.208
+        ]
+      },
+      "candidate": {
+        "downsample": [
+          0.7131,
+          0.9032
+        ],
+        "gaussian": [
+          4.9964,
+          6.0496
+        ],
+        "upsample": [
+          1.9558,
+          2.6865
+        ],
+        "multiply_and_add": [
+          0.9338,
+          1.1722
+        ],
+        "complete_glow": [
+          8.7219,
+          10.2851
+        ],
+        "artwork_draw": [
+          19.6705,
+          21.9177
+        ]
+      }
+    }
+  },
+  "POOLROOMS": {
+    "baseline": "8562f9e0171ac279300f892a685ec3aeecf98b8e",
+    "canvas": [
+      792,
+      1032
+    ],
+    "frames_per_path": 30,
+    "ms_p50_p95": {
+      "original": {
+        "downsample": [
+          0.5654,
+          0.703
+        ],
+        "gaussian": [
+          2.1481,
+          2.5923
+        ],
+        "upsample": [
+          1.8512,
+          2.3146
+        ],
+        "multiply_and_add": [
+          0.8444,
+          1.1568
+        ],
+        "complete_glow": [
+          5.4406,
+          6.4364
+        ],
+        "artwork_draw": [
+          90.8968,
+          107.0145
+        ]
+      },
+      "candidate": {
+        "downsample": [
+          0.5625,
+          0.6942
+        ],
+        "gaussian": [
+          2.1978,
+          2.7111
+        ],
+        "upsample": [
+          1.955,
+          2.072
+        ],
+        "multiply_and_add": [
+          0.9176,
+          1.0915
+        ],
+        "complete_glow": [
+          5.6476,
+          6.4884
+        ],
+        "artwork_draw": [
+          92.1416,
+          119.6086
+        ]
+      }
+    }
+  },
+  "ROSE-BOUQUET": {
+    "baseline": "8562f9e0171ac279300f892a685ec3aeecf98b8e",
+    "canvas": [
+      791,
+      1050
+    ],
+    "frames_per_path": 30,
+    "ms_p50_p95": {
+      "original": {
+        "downsample": [
+          0.693,
+          0.8197
+        ],
+        "gaussian": [
+          5.144,
+          6.0955
+        ],
+        "upsample": [
+          2.0748,
+          2.3839
+        ],
+        "multiply_and_add": [
+          1.0084,
+          1.2554
+        ],
+        "complete_glow": [
+          9.0139,
+          10.3268
+        ],
+        "artwork_draw": [
+          26.995,
+          30.0294
+        ]
+      },
+      "candidate": {
+        "downsample": [
+          0.7016,
+          0.8245
+        ],
+        "gaussian": [
+          5.1907,
+          5.9355
+        ],
+        "upsample": [
+          2.0151,
+          2.4728
+        ],
+        "multiply_and_add": [
+          0.9687,
+          1.4078
+        ],
+        "complete_glow": [
+          9.0202,
+          10.3061
+        ],
+        "artwork_draw": [
+          26.6092,
+          30.9736
+        ]
+      }
+    }
+  },
+  "SNOW-GLOBE": {
+    "baseline": "8562f9e0171ac279300f892a685ec3aeecf98b8e",
+    "canvas": [
+      784,
+      1040
+    ],
+    "frames_per_path": 30,
+    "ms_p50_p95": {
+      "original": {
+        "downsample": [
+          0.5406,
+          0.6798
+        ],
+        "gaussian": [
+          1.8466,
+          2.1606
+        ],
+        "upsample": [
+          1.0235,
+          1.3357
+        ],
+        "multiply_and_add": [
+          0.6135,
+          0.929
+        ],
+        "complete_glow": [
+          4.1049,
+          5.0543
+        ],
+        "artwork_draw": [
+          27.5601,
+          34.481
+        ]
+      },
+      "candidate": {
+        "downsample": [
+          0.5356,
+          0.6523
+        ],
+        "gaussian": [
+          1.8466,
+          2.1464
+        ],
+        "upsample": [
+          1.014,
+          1.0926
+        ],
+        "multiply_and_add": [
+          0.6043,
+          0.7479
+        ],
+        "complete_glow": [
+          4.1031,
+          4.6498
+        ],
+        "artwork_draw": [
+          26.9406,
+          35.1672
+        ]
+      }
+    }
+  },
+  "UNIVERSE": {
+    "baseline": "8562f9e0171ac279300f892a685ec3aeecf98b8e",
+    "canvas": [
+      792,
+      1036
+    ],
+    "frames_per_path": 30,
+    "ms_p50_p95": {
+      "original": {
+        "downsample": [
+          0.7083,
+          0.8754
+        ],
+        "gaussian": [
+          4.969,
+          5.8205
+        ],
+        "upsample": [
+          1.1229,
+          1.5958
+        ],
+        "multiply_and_add": [
+          0.7237,
+          1.0642
+        ],
+        "complete_glow": [
+          7.6637,
+          9.1521
+        ],
+        "artwork_draw": [
+          18.9096,
+          22.6651
+        ]
+      },
+      "candidate": {
+        "downsample": [
+          0.7084,
+          0.8567
+        ],
+        "gaussian": [
+          4.8118,
+          5.7937
+        ],
+        "upsample": [
+          1.1335,
+          1.5213
+        ],
+        "multiply_and_add": [
+          0.7154,
+          0.8772
+        ],
+        "complete_glow": [
+          7.4094,
+          8.9053
+        ],
+        "artwork_draw": [
+          19.4448,
+          24.1463
+        ]
+      }
+    }
+  }
+}

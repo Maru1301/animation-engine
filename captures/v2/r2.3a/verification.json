@@ -1,0 +1,231 @@
+{
+  "archive": "8562f9e",
+  "pinned_upstream": "be7ed4f59ac7ddd52b300139ce182c2d853de380",
+  "manifest_files_exact": 38,
+  "totals": {
+    "glyph_tiles_exact": 855,
+    "raw_frame_triples": 1830,
+    "archived_pngs_exact": 44,
+    "decoded_frames": 1056,
+    "native_surface_pairs_exact": 888,
+    "small_surface_pairs_exact": 198
+  },
+  "artworks": {
+    "betta-fish": {
+      "candidate_source": "candidate/BETTA-FISH/betta_fish.py",
+      "candidate_draw_byte_identical_to_r22": true,
+      "glyph_tiles_exact": 95,
+      "raw_frame_triples": 210,
+      "archived_pngs_exact": 5,
+      "decoded_frames": 120,
+      "fps": 30,
+      "canvas": [
+        792,
+        1030
+      ],
+      "duration_seconds": 4.0,
+      "padding_right_bottom": [
+        1,
+        0
+      ],
+      "matching_archive_video_sha256": "e8f05d87115a92cb315d5d7f2847d8294bf05c1f940128cd757f20338e495510",
+      "native_surface_pairs_exact": 96,
+      "small_surface_pairs_exact": 22,
+      "returned_surface_allocation_count": 6,
+      "cumulative_allocated_native_pixel_bytes": 7023224,
+      "estimated_peak_live_native_pixel_bytes": 3511612
+    },
+    "capybara": {
+      "candidate_source": "candidate/CAPYBARA/capybara.py",
+      "candidate_draw_byte_identical_to_r22": true,
+      "glyph_tiles_exact": 95,
+      "raw_frame_triples": 210,
+      "archived_pngs_exact": 5,
+      "decoded_frames": 120,
+      "fps": 30,
+      "canvas": [
+        792,
+        1030
+      ],
+      "duration_seconds": 4.0,
+      "padding_right_bottom": [
+        1,
+        0
+      ],
+      "matching_archive_video_sha256": "f5c4f2d9d6d3f92ddefba106b03b8279754543a3724f3769f2fe5ad13324ce95",
+      "native_surface_pairs_exact": 96,
+      "small_surface_pairs_exact": 22,
+      "returned_surface_allocation_count": 6,
+      "cumulative_allocated_native_pixel_bytes": 7023224,
+      "estimated_peak_live_native_pixel_bytes": 3511612
+    },
+    "duo-owl": {
+      "candidate_source": "candidate/DUO-OWL/duo_owl.py",
+      "candidate_draw_byte_identical_to_r22": true,
+      "glyph_tiles_exact": 95,
+      "raw_frame_triples": 210,
+      "archived_pngs_exact": 5,
+      "decoded_frames": 120,
+      "fps": 30,
+      "canvas": [
+        792,
+        1036
+      ],
+      "duration_seconds": 4.0,
+      "padding_right_bottom": [
+        0,
+        0
+      ],
+      "matching_archive_video_sha256": "7bdab631601de82b37fa75921419bc35dc69ceabf060f07183b55eaffd75073b",
+      "native_surface_pairs_exact": 96,
+      "small_surface_pairs_exact": 22,
+      "returned_surface_allocation_count": 6,
+      "cumulative_allocated_native_pixel_bytes": 7076520,
+      "estimated_peak_live_native_pixel_bytes": 3538260
+    },
+    "eiffel-tower": {
+      "candidate_source": "candidate/EIFFEL-TOWER/eiffel_tower.py",
+      "candidate_draw_byte_identical_to_r22": true,
+      "glyph_tiles_exact": 95,
+      "raw_frame_triples": 168,
+      "archived_pngs_exact": 4,
+      "decoded_frames": 96,
+      "fps": 30,
+      "canvas": [
+        792,
+        1036
+      ],
+      "duration_seconds": 3.2,
+      "padding_right_bottom": [
+        0,
+        0
+      ],
+      "matching_archive_video_sha256": "a90bc4d3a60b4b22c26d93d1eb80d02bd20c2e803bd7f3125022035dd6d6e16b",
+      "native_surface_pairs_exact": 96,
+      "small_surface_pairs_exact": 22,
+      "returned_surface_allocation_count": 6,
+      "cumulative_allocated_native_pixel_bytes": 7076520,
+      "estimated_peak_live_native_pixel_bytes": 3538260
+    },
+    "heart": {
+      "candidate_source": "candidate/HEART/heart.py",
+      "candidate_draw_byte_identical_to_r22": true,
+      "glyph_tiles_exact": 95,
+      "raw_frame_triples": 210,
+      "archived_pngs_exact": 5,
+      "decoded_frames": 120,
+      "fps": 30,
+      "canvas": [
+        792,
+        1036
+      ],
+      "duration_seconds": 4.0,
+      "padding_right_bottom": [
+        0,
+        0
+      ],
+      "matching_archive_video_sha256": "e45af627444c4189c7507c0693d269411e0b808185e99f58b49d31ba5a5b7a87",
+      "native_surface_pairs_exact": 96,
+      "small_surface_pairs_exact": 22,
+      "returned_surface_allocation_count": 6,
+      "cumulative_allocated_native_pixel_bytes": 7076520,
+      "estimated_peak_live_native_pixel_bytes": 3538260
+    },
+    "poolrooms": {
+      "candidate_source": "candidate/POOLROOMS/poolrooms.py",
+      "candidate_draw_byte_identical_to_r22": true,
+      "glyph_tiles_exact": 95,
+      "raw_frame_triples": 192,
+      "archived_pngs_exact": 5,
+      "decoded_frames": 120,
+      "fps": 30,
+      "canvas": [
+        792,
+        1032
+      ],
+      "duration_seconds": 4.0,
+      "padding_right_bottom": [
+        0,
+        0
+      ],
+      "matching_archive_video_sha256": "694ed49ecd971d0c026b1177453230b5b25baccb3af36e4578b9b088492beca5",
+      "native_surface_pairs_exact": 96,
+      "small_surface_pairs_exact": 22,
+      "returned_surface_allocation_count": 6,
+      "cumulative_allocated_native_pixel_bytes": 6765792,
+      "estimated_peak_live_native_pixel_bytes": 3382896
+    },
+    "rose-bouquet": {
+      "candidate_source": "candidate/ROSE-BOUQUET/rose_bouquet.py",
+      "candidate_draw_byte_identical_to_r22": true,
+      "glyph_tiles_exact": 95,
+      "raw_frame_triples": 210,
+      "archived_pngs_exact": 5,
+      "decoded_frames": 120,
+      "fps": 30,
+      "canvas": [
+        792,
+        1050
+      ],
+      "duration_seconds": 4.0,
+      "padding_right_bottom": [
+        1,
+        0
+      ],
+      "matching_archive_video_sha256": "5e20fa8f7338a847bac5b5f36bcc499af86ee16e3618571951dcddc1fd957fc5",
+      "native_surface_pairs_exact": 96,
+      "small_surface_pairs_exact": 22,
+      "returned_surface_allocation_count": 6,
+      "cumulative_allocated_native_pixel_bytes": 7160016,
+      "estimated_peak_live_native_pixel_bytes": 3580008
+    },
+    "snow-globe": {
+      "candidate_source": "candidate/SNOW-GLOBE/snow_globe.py",
+      "candidate_draw_byte_identical_to_r22": true,
+      "glyph_tiles_exact": 95,
+      "raw_frame_triples": 210,
+      "archived_pngs_exact": 5,
+      "decoded_frames": 120,
+      "fps": 30,
+      "canvas": [
+        784,
+        1040
+      ],
+      "duration_seconds": 4.0,
+      "padding_right_bottom": [
+        0,
+        0
+      ],
+      "matching_archive_video_sha256": "fcf9bae808bf9185765e0698c130ad4f5a3356f7716df0f1920b34122844fa49",
+      "native_surface_pairs_exact": 120,
+      "small_surface_pairs_exact": 22,
+      "returned_surface_allocation_count": 6,
+      "cumulative_allocated_native_pixel_bytes": 6847360,
+      "estimated_peak_live_native_pixel_bytes": 3423680
+    },
+    "universe": {
+      "candidate_source": "candidate/UNIVERSE/universe.py",
+      "candidate_draw_byte_identical_to_r22": true,
+      "glyph_tiles_exact": 95,
+      "raw_frame_triples": 210,
+      "archived_pngs_exact": 5,
+      "decoded_frames": 120,
+      "fps": 30,
+      "canvas": [
+        792,
+        1036
+      ],
+      "duration_seconds": 4.0,
+      "padding_right_bottom": [
+        0,
+        0
+      ],
+      "matching_archive_video_sha256": "a3a49c71cc31c51f1dc9fb4bd0accd21a689bdeabe500d21b9ea2ffccd79cba3",
+      "native_surface_pairs_exact": 96,
+      "small_surface_pairs_exact": 22,
+      "returned_surface_allocation_count": 6,
+      "cumulative_allocated_native_pixel_bytes": 7076520,
+      "estimated_peak_live_native_pixel_bytes": 3538260
+    }
+  }
+}

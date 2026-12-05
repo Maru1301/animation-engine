@@ -23,6 +23,7 @@ from pathlib import Path
 import numpy as np
 import pygame
 
+from ascii_engine.compositing import add_weighted_glow, downsample_blur
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas, multiply_rgb_tint
 
 MESSAGE = "L E T   I T   S N O W"
@@ -1162,22 +1163,13 @@ class Renderer:
         self.hud_gap = int(hud_px * 1.45)
         self.hint = hint
 
-    @staticmethod
-    def blur(src, size, radius):
-        small = pygame.transform.smoothscale(src, size)
-        if hasattr(pygame.transform, "gaussian_blur"):
-            small = pygame.transform.gaussian_blur(small, max(1, radius))
-        return small
-
     def glow(self):
         # a tight glow and a wide one; the wide one is made from the tight one
         w, h = self.w, self.h
-        tight = self.blur(self.art, (w // 5, h // 5), 1)
-        wide = self.blur(tight, (w // 10, h // 10), 2)
-        for layer, amount in ((tight, 0.65), (wide, 0.42)):
-            layer = pygame.transform.smoothscale(layer, (w, h))
-            layer.fill((int(255 * amount),) * 3, special_flags=pygame.BLEND_MULT)
-            self.out.blit(layer, (0, 0), special_flags=pygame.BLEND_ADD)
+        tight = downsample_blur(self.art, (w // 5, h // 5), 1)
+        wide = downsample_blur(tight, (w // 10, h // 10), 2)
+        add_weighted_glow(self.out, tight, 0.65)
+        add_weighted_glow(self.out, wide, 0.42)
 
     def draw(self, t):
         w, h = self.w, self.h
