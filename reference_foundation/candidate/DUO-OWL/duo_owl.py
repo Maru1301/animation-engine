@@ -23,6 +23,7 @@ import pygame
 
 from ascii_engine.compositing import add_weighted_glow, attenuate_history, downsample_blur, merge_history
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas, multiply_rgb_tint
+from ascii_engine.glyphs.selection import build_pool_table, coordinate_hash, phased_variants, quantize_pool
 
 CREDIT = "@dwcminh.ascii"
 
@@ -52,7 +53,7 @@ FLASH = 0.6                                     # how long a new eye, beak or fo
 BODY, CHEEK_L, CHEEK_R, WING_L, WING_R, FOOT_L, FOOT_R, BEAK, EYE = range(9)
 POOLS = ["1il!;:", "rtfjcvxz=+", "aeoun0{}[]<>", "08B$#&%Q"]   # fill letters, dark -> bright
 C = lambda ch: ord(ch) - 32                     # character -> glyph index
-FILL = np.array([[C(p[k % len(p)]) for k in range(12)] for p in POOLS])
+FILL = build_pool_table(POOLS)
 SLOPE = np.array([C(c) for c in "-/|\\-"])
 
 GREEN = np.array([0.36, 0.86, 0.02])
@@ -465,8 +466,7 @@ _HASH = {}
 
 def HASH(rows, cols):
     if (rows, cols) not in _HASH:
-        r, c = np.mgrid[0:rows, 0:cols]
-        _HASH[rows, cols] = (r * 7919 + c * 104729) % 9973
+        _HASH[rows, cols] = coordinate_hash(rows, cols)
     return _HASH[rows, cols]
 
 
@@ -501,8 +501,8 @@ def bodies(cam, lum, rgb, part, glyph, cols, rows, aspect, t):
                 edge |= out
     h = HASH(rows, cols)
     L = np.where(body, lum[g], 0.0)
-    level = np.clip(((L - 0.42) * 4.6).astype(int), 0, 3)
-    inside = FILL[level, (h + (t * 4 + h % 11).astype(int)) % 12]
+    level = quantize_pool((L - 0.42) * 4.6)
+    inside = FILL[level, phased_variants(h, t, 4)]
     own = np.where(body, glyph[g], -1)
     char = np.where(body, np.where(own >= 0, own, np.where(edge, outline_letter(gx, gy), inside)), 0)
     bright = np.where(edge | (own >= 0), np.maximum(0.85, L), np.clip(0.45 + 0.55 * L / 0.9, 0.45, 1.0))

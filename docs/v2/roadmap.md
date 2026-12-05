@@ -19,4 +19,4 @@ The table above records the original visual-first plan. The approved reference-f
 | [R2.2](r2.2-glyph-infrastructure.md) | Share native grid metrics and equivalent RGB and palette atlas and raster functions. | Exact atlases and historical appearance for all nine extracted candidates. |
 | [R2.3-A](r2.3a-compositing-and-glow.md) | Share downsampling, optional Gaussian blur, and weighted additive blending. | Exact glow stages and historical motion. |
 | [R2.3-B](r2.3b-temporal-trails.md) | Share persistent history attenuation and merge. | Exact intermediate history, authored resets, ordered replay and archive comparisons. |
-| R2.4 | Evaluate exact shared glyph pool construction. | R2.3-B review, then glyph-map and ordered-history parity. |
+| [R2.4](r2.4-glyph-selection.md) | Share pool construction and proven selection arithmetic. | Exact pool tables, intermediate glyph maps, ordered history, and archived frames and clips. |

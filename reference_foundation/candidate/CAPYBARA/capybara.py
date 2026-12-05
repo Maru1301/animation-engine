@@ -29,6 +29,7 @@ import pygame
 
 from ascii_engine.compositing import add_weighted_glow, attenuate_history, downsample_blur, merge_history
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas, multiply_rgb_tint
+from ascii_engine.glyphs.selection import build_pool_table, phased_variants
 
 CREDIT = "@dwcminh.ascii"
 
@@ -65,7 +66,7 @@ MARK = TEETH + 1                                # strokes and marks that keep th
 HARD = np.arange(MARK + 1) < MARK               # every part gets an outline where it meets another
 POOLS = ["1il!;:", "rtfjcvxz=+", "aeoun0{}[]<>", "08B$#&%Q"]   # fill letters, dark -> bright
 C = lambda ch: ord(ch) - 32                     # character -> glyph index
-FILL = np.array([[C(p[k % len(p)]) for k in range(12)] for p in POOLS])
+FILL = build_pool_table(POOLS)
 SLOPE = np.array([C(c) for c in "-/|\\-"])
 
 FUR_INK = np.array([1.00, 0.68, 0.34])          # golden caramel
@@ -1115,7 +1116,7 @@ def bodies(sx, sy, z, lum, rgb, part, glyph, dim, cols, rows, t, outline=True, s
     h = HASH(rows, cols)
     L = np.where(body, lum[g], 0.0)
     level = np.clip(((L - 0.42) * 4.6).astype(int) - sparse, 0, 3)
-    inside = FILL[level, (h + (t * 4 + h % 11).astype(int)) % 12]
+    inside = FILL[level, phased_variants(h, t, 4)]
     char = np.where(body, np.where(own >= 0, own, np.where(edge, outline_letter(gx, gy), inside)), 0)
     bright = np.where(own >= 0, L, np.where(edge, np.maximum(0.85, L), np.clip(0.45 + 0.55 * L / 0.9, 0.45, 1.0)))
     col = np.where(body[..., None], rgb[g] * (np.minimum(bright, 1.4) * dim[g])[..., None], 0.0)

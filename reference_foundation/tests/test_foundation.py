@@ -17,6 +17,31 @@ pygame = launcher.pygame
 
 
 class FoundationTests(unittest.TestCase):
+    def test_candidates_build_selection_tables_once_and_execute_shared_operators(self):
+        from ascii_engine.glyphs import selection
+
+        with patch.dict(os.environ, SDL_VIDEODRIVER="dummy", SDL_AUDIODRIVER="dummy"):
+            launcher.init_headless()
+            try:
+                for name in launcher.ARTWORKS:
+                    with self.subTest(artwork=name), patch.object(
+                            selection, "build_pool_table", wraps=selection.build_pool_table) as table:
+                        artwork = launcher.load_artwork(name, launcher.CANDIDATE)
+                        expected = len(artwork.POOLS) + 1 if name == "SNOW-GLOBE" else 1
+                        self.assertEqual(table.call_count, expected)
+                        renderer = artwork.Renderer()
+                        if name in {"CAPYBARA", "HEART"}:
+                            renderer.draw(6.0)
+                            renderer.draw(6.0 + 1 / 30)
+                        else:
+                            with patch.object(artwork, "quantize_pool", wraps=selection.quantize_pool) as quantize:
+                                renderer.draw(6.0)
+                                renderer.draw(6.0 + 1 / 30)
+                            self.assertGreaterEqual(quantize.call_count, 2)
+                        self.assertEqual(table.call_count, expected)
+            finally:
+                pygame.quit()
+
     def test_manifest_covers_every_import_byte_for_byte(self):
         self.assertEqual(set(launcher.ARTWORKS), set(regression.PHASES))
         self.assertEqual(len(launcher.ARTWORKS), 9)

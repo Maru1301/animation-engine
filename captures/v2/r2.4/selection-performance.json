@@ -1,0 +1,434 @@
+{
+  "baseline": "e727059",
+  "replay": {
+    "grid": [
+      103,
+      113
+    ],
+    "dtype": "<f8",
+    "operations": {
+      "pool_table": {
+        "original": {
+          "p50_us": 27.679,
+          "p95_us": 32.255
+        },
+        "candidate": {
+          "p50_us": 15.262,
+          "p95_us": 26.287
+        },
+        "allocation": {
+          "original": {
+            "output_bytes": 384,
+            "retained_traced_bytes": 864,
+            "peak_traced_bytes": 1504
+          },
+          "candidate": {
+            "output_bytes": 384,
+            "retained_traced_bytes": 808,
+            "peak_traced_bytes": 1448
+          }
+        }
+      },
+      "coordinate_grid": {
+        "original": {
+          "p50_us": 148.982,
+          "p95_us": 200.769
+        },
+        "candidate": {
+          "p50_us": 148.641,
+          "p95_us": 185.203
+        },
+        "allocation": {
+          "original": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 94088,
+            "peak_traced_bytes": 467016
+          },
+          "candidate": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 94088,
+            "peak_traced_bytes": 467016
+          }
+        }
+      },
+      "quantize_scaled_brightness": {
+        "original": {
+          "p50_us": 21.993,
+          "p95_us": 37.432
+        },
+        "candidate": {
+          "p50_us": 22.503,
+          "p95_us": 36.407
+        },
+        "allocation": {
+          "original": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 94664,
+            "peak_traced_bytes": 188272
+          },
+          "candidate": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 94664,
+            "peak_traced_bytes": 188272
+          }
+        }
+      },
+      "phased_variant": {
+        "original": {
+          "p50_us": 140.829,
+          "p95_us": 164.895
+        },
+        "candidate": {
+          "p50_us": 140.687,
+          "p95_us": 160.788
+        },
+        "allocation": {
+          "original": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 93288,
+            "peak_traced_bytes": 253240
+          },
+          "candidate": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 93288,
+            "peak_traced_bytes": 253240
+          }
+        }
+      },
+      "table_index": {
+        "original": {
+          "p50_us": 60.628,
+          "p95_us": 71.636
+        },
+        "candidate": {
+          "p50_us": 60.483,
+          "p95_us": 74.009
+        },
+        "allocation": {
+          "original": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 93264,
+            "peak_traced_bytes": 96424
+          },
+          "candidate": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 93264,
+            "peak_traced_bytes": 96424
+          }
+        }
+      },
+      "combined_fill_with_cached_hash_and_table": {
+        "original": {
+          "p50_us": 201.94,
+          "p95_us": 249.319
+        },
+        "candidate": {
+          "p50_us": 197.38,
+          "p95_us": 222.636
+        },
+        "allocation": {
+          "original": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 94688,
+            "peak_traced_bytes": 347848
+          },
+          "candidate": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 94688,
+            "peak_traced_bytes": 347848
+          }
+        }
+      }
+    }
+  },
+  "artwork_draw": {
+    "BETTA-FISH": [
+      {
+        "original": {
+          "p50_us": 80300.1,
+          "p95_us": 130083.12
+        },
+        "candidate": {
+          "p50_us": 82089.1,
+          "p95_us": 155911.18
+        }
+      },
+      {
+        "original": {
+          "p50_us": 81603.3,
+          "p95_us": 114557.98
+        },
+        "candidate": {
+          "p50_us": 81890.9,
+          "p95_us": 103253.12
+        }
+      },
+      {
+        "original": {
+          "p50_us": 75653.8,
+          "p95_us": 91583.66
+        },
+        "candidate": {
+          "p50_us": 72148.3,
+          "p95_us": 96228.78
+        }
+      }
+    ],
+    "CAPYBARA": [
+      {
+        "original": {
+          "p50_us": 82243.1,
+          "p95_us": 100280.24
+        },
+        "candidate": {
+          "p50_us": 81496.2,
+          "p95_us": 103467.14
+        }
+      },
+      {
+        "original": {
+          "p50_us": 92077.9,
+          "p95_us": 123083.21999999999
+        },
+        "candidate": {
+          "p50_us": 93870.9,
+          "p95_us": 129964.19999999998
+        }
+      },
+      {
+        "original": {
+          "p50_us": 84927.6,
+          "p95_us": 134750.54
+        },
+        "candidate": {
+          "p50_us": 82007.9,
+          "p95_us": 119731.95999999999
+        }
+      }
+    ],
+    "DUO-OWL": [
+      {
+        "original": {
+          "p50_us": 40504.0,
+          "p95_us": 48904.32
+        },
+        "candidate": {
+          "p50_us": 41169.2,
+          "p95_us": 53482.34
+        }
+      },
+      {
+        "original": {
+          "p50_us": 42590.4,
+          "p95_us": 84395.79999999996
+        },
+        "candidate": {
+          "p50_us": 41671.5,
+          "p95_us": 63812.84
+        }
+      },
+      {
+        "original": {
+          "p50_us": 40240.9,
+          "p95_us": 51830.82
+        },
+        "candidate": {
+          "p50_us": 40413.8,
+          "p95_us": 54986.579999999994
+        }
+      }
+    ],
+    "EIFFEL-TOWER": [
+      {
+        "original": {
+          "p50_us": 43592.6,
+          "p95_us": 55999.159999999996
+        },
+        "candidate": {
+          "p50_us": 42640.5,
+          "p95_us": 55991.18
+        }
+      },
+      {
+        "original": {
+          "p50_us": 40715.3,
+          "p95_us": 51424.74
+        },
+        "candidate": {
+          "p50_us": 40924.4,
+          "p95_us": 49690.1
+        }
+      },
+      {
+        "original": {
+          "p50_us": 38811.8,
+          "p95_us": 47438.22
+        },
+        "candidate": {
+          "p50_us": 39463.9,
+          "p95_us": 47602.0
+        }
+      }
+    ],
+    "HEART": [
+      {
+        "original": {
+          "p50_us": 35847.7,
+          "p95_us": 46886.49999999999
+        },
+        "candidate": {
+          "p50_us": 34152.4,
+          "p95_us": 49615.659999999996
+        }
+      },
+      {
+        "original": {
+          "p50_us": 36576.8,
+          "p95_us": 48440.899999999994
+        },
+        "candidate": {
+          "p50_us": 36038.3,
+          "p95_us": 52193.68
+        }
+      },
+      {
+        "original": {
+          "p50_us": 35236.6,
+          "p95_us": 52605.94
+        },
+        "candidate": {
+          "p50_us": 34620.8,
+          "p95_us": 45693.62
+        }
+      }
+    ],
+    "POOLROOMS": [
+      {
+        "original": {
+          "p50_us": 140708.5,
+          "p95_us": 177479.34
+        },
+        "candidate": {
+          "p50_us": 142015.7,
+          "p95_us": 175678.41999999998
+        }
+      },
+      {
+        "original": {
+          "p50_us": 149188.5,
+          "p95_us": 188133.18
+        },
+        "candidate": {
+          "p50_us": 148262.0,
+          "p95_us": 174921.34
+        }
+      },
+      {
+        "original": {
+          "p50_us": 149282.6,
+          "p95_us": 198517.27999999997
+        },
+        "candidate": {
+          "p50_us": 152382.3,
+          "p95_us": 212508.0
+        }
+      }
+    ],
+    "ROSE-BOUQUET": [
+      {
+        "original": {
+          "p50_us": 50430.0,
+          "p95_us": 68755.48
+        },
+        "candidate": {
+          "p50_us": 52869.0,
+          "p95_us": 68899.76
+        }
+      },
+      {
+        "original": {
+          "p50_us": 40902.0,
+          "p95_us": 53330.81999999999
+        },
+        "candidate": {
+          "p50_us": 41067.1,
+          "p95_us": 55212.06
+        }
+      },
+      {
+        "original": {
+          "p50_us": 41070.2,
+          "p95_us": 59483.399999999994
+        },
+        "candidate": {
+          "p50_us": 40873.9,
+          "p95_us": 58262.939999999995
+        }
+      }
+    ],
+    "SNOW-GLOBE": [
+      {
+        "original": {
+          "p50_us": 40480.9,
+          "p95_us": 49757.979999999996
+        },
+        "candidate": {
+          "p50_us": 40323.2,
+          "p95_us": 64894.44
+        }
+      },
+      {
+        "original": {
+          "p50_us": 43042.8,
+          "p95_us": 51191.84
+        },
+        "candidate": {
+          "p50_us": 46318.7,
+          "p95_us": 57976.74
+        }
+      },
+      {
+        "original": {
+          "p50_us": 40523.1,
+          "p95_us": 47416.299999999996
+        },
+        "candidate": {
+          "p50_us": 40016.9,
+          "p95_us": 51218.259999999995
+        }
+      }
+    ],
+    "UNIVERSE": [
+      {
+        "original": {
+          "p50_us": 32223.3,
+          "p95_us": 51962.939999999995
+        },
+        "candidate": {
+          "p50_us": 32687.2,
+          "p95_us": 49976.56
+        }
+      },
+      {
+        "original": {
+          "p50_us": 37267.2,
+          "p95_us": 50872.66
+        },
+        "candidate": {
+          "p50_us": 35821.9,
+          "p95_us": 51446.45999999999
+        }
+      },
+      {
+        "original": {
+          "p50_us": 31462.0,
+          "p95_us": 37162.0
+        },
+        "candidate": {
+          "p50_us": 30099.6,
+          "p95_us": 40262.58
+        }
+      }
+    ]
+  }
+}

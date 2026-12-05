@@ -23,6 +23,7 @@ import pygame
 
 from ascii_engine.compositing import add_weighted_glow, attenuate_history, downsample_blur, merge_history
 from ascii_engine.glyphs import GridMetrics, blit_palettized_glyphs, build_grayscale_atlas
+from ascii_engine.glyphs.selection import build_pool_table
 
 CREDIT = "@dwcminh.ascii"
 HERE = Path(__file__).parent
@@ -61,7 +62,7 @@ DIM, ACCENT, SIGN = (118, 104, 112), (255, 112, 140), (190, 170, 182)
 
 POOLS = ["1il!;:", "rtfjcvxz=+", "aeoun0{}[]<>", "08B$#&%Q"]   # fill letters, dark -> bright
 C = lambda ch: ord(ch) - 32                     # character -> glyph index
-FILL = np.array([[C(p[k % len(p)]) for k in range(12)] for p in POOLS])
+FILL = build_pool_table(POOLS)
 SLOPE = np.array([C(c) for c in "-/|\\-"])
 MONO = "consolas,menlo,dejavusansmono,couriernew,monospace"
 MATH, MATH_ITALIC = "C:/Windows/Fonts/times.ttf", "C:/Windows/Fonts/timesi.ttf"

@@ -25,6 +25,7 @@ import pygame
 
 from ascii_engine.compositing import add_weighted_glow, downsample_blur
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas, multiply_rgb_tint
+from ascii_engine.glyphs.selection import build_pool_table, coordinate_hash, phased_variants, quantize_pool
 
 MESSAGE = "L E T   I T   S N O W"
 MSG_CELLS = 1.45                                # how many cells each letter of it takes
@@ -65,7 +66,7 @@ POOLS = [["1il!;:", "rtfjcvxz=+", "aeoun0{}[]<>", "08B$#&%Q"],     # letters, fo
          [":", "=+", "%&", "@#"],                                    # brass
          ["-", "-~", "~~=", "~=~"],                                  # snow lying soft on the roof
          [".o", "oc", "oO", "O@"]]                                   # the snowman: round letters for snowballs
-FILL = np.array([[[C(p[lv][j % len(p[lv])]) for j in range(12)] for lv in range(4)] for p in POOLS])
+FILL = np.stack([build_pool_table(family) for family in POOLS])
 POOL = np.array([1, 0, 0, 0, 0, 4, 0, 2, 1, 0, 3, 5, 0, 0])
 OUTLINED = np.array([1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 0], bool)
 HARD = np.isin(np.arange(14), (LOG, ROOF, FRAME, RSNOW, STONE, BASE, BRASS, MAN, CLOTH))
@@ -746,8 +747,7 @@ _HASH = {}
 
 def HASH(rows, cols):
     if (rows, cols) not in _HASH:
-        r, c = np.mgrid[0:rows, 0:cols]
-        _HASH[rows, cols] = (r * 7919 + c * 104729) % 9973
+        _HASH[rows, cols] = coordinate_hash(rows, cols)
     return _HASH[rows, cols]
 
 
@@ -786,8 +786,8 @@ def bodies(sx, sy, z, lum, rgb, part, glyph, cols, rows, t):
                 edge |= out
     h = HASH(rows, cols)
     L = np.where(body, lum[g], 0.0)
-    level = np.clip((L * 3.0).astype(int), 0, 3)
-    inside = FILL[POOL[np.maximum(prt, 0)], level, (h + (t * 1.5 + h % 11).astype(int)) % 12]
+    level = quantize_pool(L * 3.0)
+    inside = FILL[POOL[np.maximum(prt, 0)], level, phased_variants(h, t, 1.5)]
     char = np.where(body, np.where(own >= 0, own, np.where(edge, outline_letter(gx, gy), inside)), 0)
     bright = np.where(own >= 0, L, np.where(edge, np.maximum(0.85, L), np.clip(0.45 + 0.55 * L / 0.9, 0.45, 1.0)))
     col = np.where(body[..., None], rgb[g] * np.minimum(bright, 1.4)[..., None], 0.0)
@@ -1052,7 +1052,7 @@ def make_ground():
 
 
 GROUND_P, GROUND_L = make_ground()
-GROUND_GLYPH = np.array([[C(p[j % len(p)]) for j in range(12)] for p in (".", "-.", "--=", "=-")])
+GROUND_GLYPH = build_pool_table((".", "-.", "--=", "=-"))
 SKY = np.random.default_rng(5).random((320, 3))
 SNOWFALL = 1000                                 # flakes falling outside the globe
 OUTSIDE = np.random.default_rng(13).random((SNOWFALL, 5))

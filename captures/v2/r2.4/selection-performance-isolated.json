@@ -1,0 +1,210 @@
+{
+  "baseline": "e727059",
+  "replay": {
+    "grid": [
+      103,
+      113
+    ],
+    "dtype": "<f8",
+    "operations": {
+      "pool_table": {
+        "original": {
+          "p50_us": 12.392,
+          "p95_us": 24.759
+        },
+        "candidate": {
+          "p50_us": 10.026,
+          "p95_us": 20.31
+        },
+        "allocation": {
+          "original": {
+            "output_bytes": 384,
+            "retained_traced_bytes": 864,
+            "peak_traced_bytes": 1504
+          },
+          "candidate": {
+            "output_bytes": 384,
+            "retained_traced_bytes": 808,
+            "peak_traced_bytes": 1448
+          }
+        }
+      },
+      "coordinate_grid": {
+        "original": {
+          "p50_us": 113.004,
+          "p95_us": 128.938
+        },
+        "candidate": {
+          "p50_us": 111.468,
+          "p95_us": 125.048
+        },
+        "allocation": {
+          "original": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 94088,
+            "peak_traced_bytes": 467016
+          },
+          "candidate": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 94088,
+            "peak_traced_bytes": 467016
+          }
+        }
+      },
+      "quantize_scaled_brightness": {
+        "original": {
+          "p50_us": 15.511,
+          "p95_us": 16.858
+        },
+        "candidate": {
+          "p50_us": 15.5,
+          "p95_us": 17.094
+        },
+        "allocation": {
+          "original": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 94664,
+            "peak_traced_bytes": 188272
+          },
+          "candidate": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 94664,
+            "peak_traced_bytes": 188272
+          }
+        }
+      },
+      "phased_variant": {
+        "original": {
+          "p50_us": 85.904,
+          "p95_us": 93.467
+        },
+        "candidate": {
+          "p50_us": 85.997,
+          "p95_us": 93.381
+        },
+        "allocation": {
+          "original": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 93288,
+            "peak_traced_bytes": 253240
+          },
+          "candidate": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 93288,
+            "peak_traced_bytes": 253240
+          }
+        }
+      },
+      "table_index": {
+        "original": {
+          "p50_us": 37.862,
+          "p95_us": 39.076
+        },
+        "candidate": {
+          "p50_us": 38.535,
+          "p95_us": 43.889
+        },
+        "allocation": {
+          "original": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 93264,
+            "peak_traced_bytes": 96424
+          },
+          "candidate": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 93264,
+            "peak_traced_bytes": 96424
+          }
+        }
+      },
+      "combined_fill_with_cached_hash_and_table": {
+        "original": {
+          "p50_us": 138.491,
+          "p95_us": 152.408
+        },
+        "candidate": {
+          "p50_us": 139.673,
+          "p95_us": 163.173
+        },
+        "allocation": {
+          "original": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 94688,
+            "peak_traced_bytes": 347848
+          },
+          "candidate": {
+            "output_bytes": 93112,
+            "retained_traced_bytes": 94688,
+            "peak_traced_bytes": 347848
+          }
+        }
+      }
+    }
+  },
+  "artwork_draw": {
+    "SNOW-GLOBE": [
+      {
+        "original": {
+          "p50_us": 34822.5,
+          "p95_us": 38346.78
+        },
+        "candidate": {
+          "p50_us": 35061.2,
+          "p95_us": 39433.100000000006
+        }
+      },
+      {
+        "original": {
+          "p50_us": 35056.1,
+          "p95_us": 38453.719999999994
+        },
+        "candidate": {
+          "p50_us": 35548.3,
+          "p95_us": 37705.14
+        }
+      },
+      {
+        "original": {
+          "p50_us": 33725.1,
+          "p95_us": 36754.62
+        },
+        "candidate": {
+          "p50_us": 33668.4,
+          "p95_us": 36798.4
+        }
+      }
+    ],
+    "ROSE-BOUQUET": [
+      {
+        "original": {
+          "p50_us": 31251.1,
+          "p95_us": 36699.6
+        },
+        "candidate": {
+          "p50_us": 31639.6,
+          "p95_us": 35949.5
+        }
+      },
+      {
+        "original": {
+          "p50_us": 31504.0,
+          "p95_us": 35477.5
+        },
+        "candidate": {
+          "p50_us": 31182.7,
+          "p95_us": 34529.18
+        }
+      },
+      {
+        "original": {
+          "p50_us": 30922.8,
+          "p95_us": 32844.56
+        },
+        "candidate": {
+          "p50_us": 31086.5,
+          "p95_us": 33424.16
+        }
+      }
+    ]
+  }
+}

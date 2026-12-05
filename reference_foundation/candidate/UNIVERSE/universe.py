@@ -30,6 +30,7 @@ import pygame
 
 from ascii_engine.compositing import add_weighted_glow, attenuate_history, downsample_blur, merge_history
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas, multiply_rgb_tint
+from ascii_engine.glyphs.selection import build_pool_table, phased_variants, quantize_pool
 
 CREDIT = "@dwcminh.ascii"
 
@@ -61,7 +62,7 @@ SEAM = np.zeros((N_PARTS, N_PARTS), bool)
 SEAM[LAND, OCEAN] = SEAM[ICE, OCEAN] = True                     # coastlines
 POOLS = ["1il!;:", "rtfjcvxz=+", "aeoun0{}[]<>", "08B$#&%Q"]   # fill letters, dark -> bright
 C = lambda ch: ord(ch) - 32                     # character -> glyph index
-FILL = np.array([[C(p[k % len(p)]) for k in range(12)] for p in POOLS])
+FILL = build_pool_table(POOLS)
 SLOPE = np.array([C(c) for c in "-/|\\-"])
 
 WHITE = np.array([1.00, 0.98, 0.94])
@@ -910,8 +911,8 @@ def orrery(t, cols, rows, aspect, cell):
             if dx == 0 or dy == 0:
                 edge |= out
     h2 = hsh.reshape(shape2)
-    level = np.clip(((L - 0.42) * 4.6).astype(int), 0, 3)
-    char = np.where(own >= 0, own, np.where(solid, FILL[level, (h2 + (t * 4 + h2 % 11).astype(int)) % 12], 0))
+    level = quantize_pool((L - 0.42) * 4.6)
+    char = np.where(own >= 0, own, np.where(solid, FILL[level, phased_variants(h2, t, 4)], 0))
     char = np.where(edge, outline_letter(gx, gy), char)
     bright = np.where(own >= 0, L, np.where(edge, np.maximum(0.85, L), np.clip(0.45 + 0.55 * L / 0.9, 0.45, 1.0)))
     col = rgb.reshape(rows, cols, 3) * np.where((prt >= 0) | (own >= 0), np.minimum(bright, 1.45), 0.0)[..., None]
@@ -1160,8 +1161,8 @@ def frame(t, cols, rows, aspect, cell):
                 edge |= out
                 rim |= off
     h2 = hsh.reshape(shape2)
-    level = np.clip(((L - 0.42) * 4.6).astype(int), 0, 3)
-    inside = FILL[level, (h2 + (t * 4 + h2 % 11).astype(int)) % 12]
+    level = quantize_pool((L - 0.42) * 4.6)
+    inside = FILL[level, phased_variants(h2, t, 4)]
     char = np.where(own >= 0, own, np.where(body, inside, 0))
     char = np.where(edge & (solid | rim) & (own < 0), outline_letter(gx, gy), char)
     bright = np.where(own >= 0, L, np.where(edge, np.maximum(0.85, L), np.clip(0.45 + 0.55 * L / 0.9, 0.45, 1.0)))

@@ -25,6 +25,7 @@ import pygame
 
 from ascii_engine.compositing import add_weighted_glow, attenuate_history, downsample_blur, merge_history
 from ascii_engine.glyphs import GridMetrics, blit_palettized_glyphs, build_grayscale_atlas
+from ascii_engine.glyphs.selection import build_pool_table, coordinate_hash, phased_variants, quantize_pool
 
 CREDIT = "@dwcminh.ascii"
 MESSAGE = "F O R   Y O U   <3"                    # typed out under the bouquet; the <3 is red and beats
@@ -49,7 +50,7 @@ FLASH = 0.6                                     # how long something new glows w
 
 POOLS = ["1il!;:", "rtfjcvxz=+", "aeoun0{}[]<>", "08B$#&%Q"]   # fill letters, dark -> bright
 C = lambda ch: ord(ch) - 32                     # character -> glyph index
-FILL = np.array([[C(p[k % len(p)]) for k in range(12)] for p in POOLS])
+FILL = build_pool_table(POOLS)
 
 # what each point is, and its colour
 (STEM, LEAF, SEPAL, PETAL, EDGE, GLINT, PAPER, PAPER_IN, RIBBON, DUST, GOLD, FOLIAGE, BLOSSOM,
@@ -731,10 +732,9 @@ def frame(t, cols, rows, cw, ch):
                 edge |= out
 
     # letters: outline strokes, the inside filled by brightness and changing slowly
-    r, c = np.mgrid[0:rows, 0:cols]
-    h = (r * 7919 + c * 104729) % 9973
-    level = np.clip((lum * 3.2).astype(int), 0, 3)
-    inside = FILL[level, (h + (t * 4 + h % 11).astype(int)) % 12]
+    h = coordinate_hash(rows, cols)
+    level = quantize_pool(lum * 3.2)
+    inside = FILL[level, phased_variants(h, t, 4)]
     sparkle = body & (tag == GLINT)
     char = np.where(body, np.where(edge, outline_letter(gx, gy), inside), 0)
     char = np.where(sparkle, C("*"), char)

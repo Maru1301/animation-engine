@@ -31,6 +31,7 @@ import pygame
 
 from ascii_engine.compositing import add_weighted_glow, downsample_blur
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas, multiply_rgb_tint
+from ascii_engine.glyphs.selection import build_pool_table, quantize_pool
 
 CREDIT = "@dwcminh.ascii"
 
@@ -100,8 +101,7 @@ K_HAZE, K_CEIL, K_FLOOR, K_LEFT, K_RIGHT, K_WATER, K_GLASS, K_PILLAR = range(8) 
 
 POOLS = ["     .", "  . - ", " .-~ .", ".~-~= "]   # the water, calm to bright
 C = lambda ch: ord(ch) - 32                     # character -> glyph index
-ramp = lambda p: np.array([[C(s[k % len(s)]) for k in range(12)] for s in p])
-WATER_FILL = ramp(POOLS)
+WATER_FILL = build_pool_table(POOLS)
 SLOPE_G = np.array([C(c) for c in "-/|\\"])
 
 GROUND = 0.74                                   # how much of the painting shows under the letters
@@ -916,7 +916,7 @@ class Renderer:
         char = np.where(~same, np.where(across & down, C("+"), np.where(across, C("|"), C("-"))), char)
         # open water further off, and the ceiling: by how bright the painting is there
         lum = cell @ np.array([0.30, 0.55, 0.15])
-        level = np.clip(((lum - 0.12) / 0.12 + (self.hash % 100) / 100.0 - 0.5).astype(int), 0, 3)
+        level = quantize_pool((lum - 0.12) / 0.12 + (self.hash % 100) / 100.0 - 0.5)
         quick = (self.hash + int(t * 4.2)) % 12                # 84 steps a loop, so it comes round with it
         water = (k == K_WATER) & (char == 0) & (self.hash % 2 == 0)        # every other cell: the painting shows between
         char = np.where(water, WATER_FILL[level, quick], char)
