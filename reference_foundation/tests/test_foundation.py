@@ -8,6 +8,7 @@ import unittest
 from unittest.mock import Mock, patch
 
 from reference_foundation import launcher, regression
+from reference_foundation.glyph_review import inspect_fonts
 
 
 pygame = launcher.pygame
@@ -121,7 +122,7 @@ class FoundationTests(unittest.TestCase):
                         return seen
 
                     original = launcher.load_artwork(name)
-                    adapted = launcher.load_artwork(name)
+                    adapted = launcher.load_artwork(name, launcher.CANDIDATE)
                     original_capture = []
                     with patch.object(pygame.image, "save", side_effect=lambda image, _: original_capture.append(
                             pygame.image.tobytes(image, "RGB"))):
@@ -133,6 +134,39 @@ class FoundationTests(unittest.TestCase):
                     native = pygame.image.load(image)
                     self.assertEqual(native.get_size(), (original.COLS*original.CW, original.ROWS*original.CH))
                     self.assertEqual([pygame.image.tobytes(native, "RGB")], original_capture)
+
+    def test_each_candidate_executes_shared_atlas_and_raster_operations(self):
+        with patch.dict(os.environ, SDL_VIDEODRIVER="dummy", SDL_AUDIODRIVER="dummy"):
+            launcher.init_headless()
+            self.addCleanup(pygame.quit)
+            for name in launcher.ARTWORKS:
+                with self.subTest(name=name):
+                    artwork = launcher.load_artwork(name, launcher.CANDIDATE)
+                    self.assertTrue(Path(artwork.__file__).is_relative_to(launcher.CANDIDATE))
+                    palette = name in {"HEART", "ROSE-BOUQUET"}
+                    build = "build_grayscale_atlas" if palette else "build_rgb_atlas"
+                    raster = "blit_palettized_glyphs" if palette else "blit_rgb_glyphs"
+                    with (patch.object(artwork, build, wraps=getattr(artwork, build)) as atlas,
+                          patch.object(artwork, raster, wraps=getattr(artwork, raster)) as blit):
+                        renderer = artwork.Renderer()
+                        renderer.draw(3.0)
+                        renderer.draw(3.0 + 1/30)
+                    atlas.assert_called_once()
+                    self.assertEqual(blit.call_count, 2)
+
+    def test_candidate_font_resolution_preserves_regular_and_bold_requests(self):
+        with patch.dict(os.environ, SDL_VIDEODRIVER="dummy"):
+            launcher.init_headless()
+            self.addCleanup(pygame.quit)
+            for name, bold in (("BETTA-FISH", False), ("HEART", True)):
+                with self.subTest(name=name):
+                    original = launcher.load_artwork(name)
+                    candidate = launcher.load_artwork(name, launcher.CANDIDATE)
+                    _, original_fonts = inspect_fonts(original)
+                    _, candidate_fonts = inspect_fonts(candidate)
+                    self.assertEqual(original_fonts, candidate_fonts)
+                    self.assertEqual(candidate_fonts[0]["bold"], bold)
+                    self.assertEqual(candidate_fonts[0]["size"], original.FONT_PX)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,722 @@
+{
+  "BETTA-FISH": {
+    "atlas_bytes_original_candidate": [
+      19950,
+      19950
+    ],
+    "micro_samples_per_path": 60,
+    "draw_samples_per_path": 30,
+    "stage_ms_p50_p95": {
+      "font_initialization": {
+        "original": [
+          0.1242,
+          0.1638
+        ],
+        "candidate": [
+          0.1246,
+          0.1506
+        ]
+      },
+      "atlas_construction_excluding_font": {
+        "original": [
+          1.1957,
+          1.2936
+        ],
+        "candidate": [
+          1.1892,
+          1.2853
+        ]
+      },
+      "glyph_lookup": {
+        "original": [
+          0.5678,
+          0.5973
+        ],
+        "candidate": [
+          0.567,
+          0.6651
+        ]
+      },
+      "tile_assembly_after_lookup": {
+        "original": [
+          0.6902,
+          0.8335
+        ],
+        "candidate": [
+          0.6916,
+          0.9988
+        ]
+      },
+      "glyph_lookup_assembly_and_blit": {
+        "original": [
+          2.814,
+          3.3455
+        ],
+        "candidate": [
+          2.8118,
+          3.281
+        ]
+      },
+      "tint_application": {
+        "original": [
+          1.2746,
+          1.9652
+        ],
+        "candidate": [
+          1.2718,
+          2.1236
+        ]
+      },
+      "total_artwork_draw": {
+        "original": [
+          43.8258,
+          48.5428
+        ],
+        "candidate": [
+          43.3079,
+          49.8991
+        ]
+      }
+    }
+  },
+  "CAPYBARA": {
+    "atlas_bytes_original_candidate": [
+      19950,
+      19950
+    ],
+    "micro_samples_per_path": 60,
+    "draw_samples_per_path": 30,
+    "stage_ms_p50_p95": {
+      "font_initialization": {
+        "original": [
+          0.1263,
+          0.1396
+        ],
+        "candidate": [
+          0.1254,
+          0.1345
+        ]
+      },
+      "atlas_construction_excluding_font": {
+        "original": [
+          1.0463,
+          1.1645
+        ],
+        "candidate": [
+          1.0394,
+          1.2457
+        ]
+      },
+      "glyph_lookup": {
+        "original": [
+          0.8882,
+          1.0377
+        ],
+        "candidate": [
+          0.8834,
+          0.997
+        ]
+      },
+      "tile_assembly_after_lookup": {
+        "original": [
+          1.011,
+          3.0547
+        ],
+        "candidate": [
+          1.0056,
+          3.0881
+        ]
+      },
+      "glyph_lookup_assembly_and_blit": {
+        "original": [
+          4.0534,
+          5.6147
+        ],
+        "candidate": [
+          3.8658,
+          5.0296
+        ]
+      },
+      "tint_application": {
+        "original": [
+          1.562,
+          2.0621
+        ],
+        "candidate": [
+          1.5658,
+          1.8724
+        ]
+      },
+      "total_artwork_draw": {
+        "original": [
+          50.1239,
+          74.4853
+        ],
+        "candidate": [
+          50.7415,
+          77.187
+        ]
+      }
+    }
+  },
+  "DUO-OWL": {
+    "atlas_bytes_original_candidate": [
+      35910,
+      35910
+    ],
+    "micro_samples_per_path": 60,
+    "draw_samples_per_path": 30,
+    "stage_ms_p50_p95": {
+      "font_initialization": {
+        "original": [
+          0.135,
+          0.1442
+        ],
+        "candidate": [
+          0.1348,
+          0.1504
+        ]
+      },
+      "atlas_construction_excluding_font": {
+        "original": [
+          1.0871,
+          1.2621
+        ],
+        "candidate": [
+          1.0868,
+          1.1932
+        ]
+      },
+      "glyph_lookup": {
+        "original": [
+          0.5484,
+          0.6704
+        ],
+        "candidate": [
+          0.5484,
+          0.6173
+        ]
+      },
+      "tile_assembly_after_lookup": {
+        "original": [
+          0.8062,
+          0.8721
+        ],
+        "candidate": [
+          0.8072,
+          0.9109
+        ]
+      },
+      "glyph_lookup_assembly_and_blit": {
+        "original": [
+          3.0708,
+          3.9283
+        ],
+        "candidate": [
+          3.0902,
+          3.6776
+        ]
+      },
+      "tint_application": {
+        "original": [
+          1.2482,
+          1.464
+        ],
+        "candidate": [
+          1.2342,
+          1.5334
+        ]
+      },
+      "total_artwork_draw": {
+        "original": [
+          25.0502,
+          27.9504
+        ],
+        "candidate": [
+          24.763,
+          28.4124
+        ]
+      }
+    }
+  },
+  "EIFFEL-TOWER": {
+    "atlas_bytes_original_candidate": [
+      35910,
+      35910
+    ],
+    "micro_samples_per_path": 60,
+    "draw_samples_per_path": 30,
+    "stage_ms_p50_p95": {
+      "font_initialization": {
+        "original": [
+          0.1335,
+          0.1461
+        ],
+        "candidate": [
+          0.1332,
+          0.1497
+        ]
+      },
+      "atlas_construction_excluding_font": {
+        "original": [
+          1.2014,
+          1.3542
+        ],
+        "candidate": [
+          1.1864,
+          1.2853
+        ]
+      },
+      "glyph_lookup": {
+        "original": [
+          0.5663,
+          0.6127
+        ],
+        "candidate": [
+          0.5663,
+          0.6563
+        ]
+      },
+      "tile_assembly_after_lookup": {
+        "original": [
+          0.7498,
+          0.9125
+        ],
+        "candidate": [
+          0.7476,
+          0.9069
+        ]
+      },
+      "glyph_lookup_assembly_and_blit": {
+        "original": [
+          3.09,
+          3.7112
+        ],
+        "candidate": [
+          3.0922,
+          3.5132
+        ]
+      },
+      "tint_application_unchanged": {
+        "original": [
+          2.256,
+          2.8041
+        ],
+        "candidate": [
+          2.2593,
+          2.9214
+        ]
+      },
+      "total_artwork_draw": {
+        "original": [
+          28.4663,
+          32.7368
+        ],
+        "candidate": [
+          28.152,
+          33.5937
+        ]
+      }
+    }
+  },
+  "HEART": {
+    "atlas_bytes_original_candidate": [
+      11970,
+      11970
+    ],
+    "micro_samples_per_path": 60,
+    "draw_samples_per_path": 30,
+    "stage_ms_p50_p95": {
+      "font_initialization": {
+        "original": [
+          0.1191,
+          0.1461
+        ],
+        "candidate": [
+          0.1184,
+          0.1482
+        ]
+      },
+      "atlas_construction_excluding_font": {
+        "original": [
+          1.0389,
+          1.517
+        ],
+        "candidate": [
+          1.0261,
+          1.1356
+        ]
+      },
+      "glyph_lookup": {
+        "original": [
+          0.0799,
+          0.092
+        ],
+        "candidate": [
+          0.08,
+          0.0865
+        ]
+      },
+      "tile_assembly_after_lookup": {
+        "original": [
+          0.3019,
+          0.3271
+        ],
+        "candidate": [
+          0.301,
+          0.3529
+        ]
+      },
+      "glyph_lookup_assembly_and_blit": {
+        "original": [
+          1.0156,
+          1.4106
+        ],
+        "candidate": [
+          1.0027,
+          1.1314
+        ]
+      },
+      "tint_application_unchanged": {
+        "original": [
+          0.7303,
+          0.8803
+        ],
+        "candidate": [
+          0.7302,
+          0.9222
+        ]
+      },
+      "total_artwork_draw": {
+        "original": [
+          20.1908,
+          22.3384
+        ],
+        "candidate": [
+          20.2615,
+          22.21
+        ]
+      }
+    }
+  },
+  "POOLROOMS": {
+    "atlas_bytes_original_candidate": [
+      27360,
+      27360
+    ],
+    "micro_samples_per_path": 60,
+    "draw_samples_per_path": 30,
+    "stage_ms_p50_p95": {
+      "font_initialization": {
+        "original": [
+          0.1254,
+          0.1349
+        ],
+        "candidate": [
+          0.1248,
+          0.136
+        ]
+      },
+      "atlas_construction_excluding_font": {
+        "original": [
+          1.2091,
+          1.3956
+        ],
+        "candidate": [
+          1.2412,
+          1.4334
+        ]
+      },
+      "glyph_lookup": {
+        "original": [
+          0.5544,
+          0.6253
+        ],
+        "candidate": [
+          0.5559,
+          0.5932
+        ]
+      },
+      "tile_assembly_after_lookup": {
+        "original": [
+          0.7556,
+          0.8006
+        ],
+        "candidate": [
+          0.7554,
+          0.8261
+        ]
+      },
+      "glyph_lookup_assembly_and_blit": {
+        "original": [
+          2.8576,
+          3.0872
+        ],
+        "candidate": [
+          2.8708,
+          3.6596
+        ]
+      },
+      "tint_application": {
+        "original": [
+          1.2666,
+          1.5073
+        ],
+        "candidate": [
+          1.2478,
+          1.604
+        ]
+      },
+      "total_artwork_draw": {
+        "original": [
+          92.3004,
+          101.9666
+        ],
+        "candidate": [
+          92.1455,
+          107.2717
+        ]
+      }
+    }
+  },
+  "ROSE-BOUQUET": {
+    "atlas_bytes_original_candidate": [
+      6650,
+      6650
+    ],
+    "micro_samples_per_path": 60,
+    "draw_samples_per_path": 30,
+    "stage_ms_p50_p95": {
+      "font_initialization": {
+        "original": [
+          0.1165,
+          0.1217
+        ],
+        "candidate": [
+          0.1162,
+          0.1211
+        ]
+      },
+      "atlas_construction_excluding_font": {
+        "original": [
+          0.977,
+          1.2831
+        ],
+        "candidate": [
+          0.965,
+          1.2628
+        ]
+      },
+      "glyph_lookup": {
+        "original": [
+          0.1338,
+          0.1551
+        ],
+        "candidate": [
+          0.1337,
+          0.16
+        ]
+      },
+      "tile_assembly_after_lookup": {
+        "original": [
+          0.2992,
+          0.3239
+        ],
+        "candidate": [
+          0.2982,
+          0.32
+        ]
+      },
+      "glyph_lookup_assembly_and_blit": {
+        "original": [
+          0.6952,
+          0.7393
+        ],
+        "candidate": [
+          0.6948,
+          0.7869
+        ]
+      },
+      "tint_application_unchanged": {
+        "original": [
+          0.7824,
+          0.8739
+        ],
+        "candidate": [
+          0.783,
+          0.8532
+        ]
+      },
+      "total_artwork_draw": {
+        "original": [
+          27.119,
+          33.5656
+        ],
+        "candidate": [
+          27.2602,
+          33.5888
+        ]
+      }
+    }
+  },
+  "SNOW-GLOBE": {
+    "atlas_bytes_original_candidate": [
+      19950,
+      19950
+    ],
+    "micro_samples_per_path": 60,
+    "draw_samples_per_path": 30,
+    "stage_ms_p50_p95": {
+      "font_initialization": {
+        "original": [
+          0.1233,
+          0.1335
+        ],
+        "candidate": [
+          0.1232,
+          0.1305
+        ]
+      },
+      "atlas_construction_excluding_font": {
+        "original": [
+          1.0228,
+          1.1483
+        ],
+        "candidate": [
+          1.0126,
+          1.1012
+        ]
+      },
+      "glyph_lookup": {
+        "original": [
+          0.5474,
+          0.6333
+        ],
+        "candidate": [
+          0.5452,
+          0.6436
+        ]
+      },
+      "tile_assembly_after_lookup": {
+        "original": [
+          0.7102,
+          0.8653
+        ],
+        "candidate": [
+          0.7148,
+          0.8986
+        ]
+      },
+      "glyph_lookup_assembly_and_blit": {
+        "original": [
+          3.0764,
+          3.3675
+        ],
+        "candidate": [
+          3.1002,
+          3.4512
+        ]
+      },
+      "tint_application": {
+        "original": [
+          1.3704,
+          1.7991
+        ],
+        "candidate": [
+          1.379,
+          1.5104
+        ]
+      },
+      "total_artwork_draw": {
+        "original": [
+          30.0354,
+          34.2212
+        ],
+        "candidate": [
+          29.8584,
+          33.3229
+        ]
+      }
+    }
+  },
+  "UNIVERSE": {
+    "atlas_bytes_original_candidate": [
+      35910,
+      35910
+    ],
+    "micro_samples_per_path": 60,
+    "draw_samples_per_path": 30,
+    "stage_ms_p50_p95": {
+      "font_initialization": {
+        "original": [
+          0.1324,
+          0.2146
+        ],
+        "candidate": [
+          0.1317,
+          0.2068
+        ]
+      },
+      "atlas_construction_excluding_font": {
+        "original": [
+          1.1371,
+          1.3256
+        ],
+        "candidate": [
+          1.1336,
+          1.3534
+        ]
+      },
+      "glyph_lookup": {
+        "original": [
+          0.6003,
+          0.6998
+        ],
+        "candidate": [
+          0.6253,
+          0.693
+        ]
+      },
+      "tile_assembly_after_lookup": {
+        "original": [
+          0.7448,
+          0.8738
+        ],
+        "candidate": [
+          0.7451,
+          0.8675
+        ]
+      },
+      "glyph_lookup_assembly_and_blit": {
+        "original": [
+          3.207,
+          3.7985
+        ],
+        "candidate": [
+          3.2132,
+          4.008
+        ]
+      },
+      "tint_application": {
+        "original": [
+          1.3913,
+          1.7497
+        ],
+        "candidate": [
+          1.4013,
+          1.5612
+        ]
+      },
+      "total_artwork_draw": {
+        "original": [
+          21.5416,
+          25.4288
+        ],
+        "candidate": [
+          21.6478,
+          25.5578
+        ]
+      }
+    }
+  }
+}

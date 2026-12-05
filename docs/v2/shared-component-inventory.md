@@ -2,6 +2,8 @@
 
 The inventory compares the preserved source. Names below shorten the artwork names to Betta, Capybara, Duo, Eiffel, Heart, Poolrooms, Rose, Snow, and Universe. A candidate can be extracted only after a matched rendering test demonstrates that its behavior survives the move. [Current visual gate](visual-regression-strategy.md)
 
+R2.1 shares output plumbing. R2.2 shares explicit grid dimensions across all nine candidates, the RGB atlas and blit across seven, and the grayscale atlas and palettized blit across Rose and Heart. Six RGB candidates share the nearest-neighbor tint multiply. Eiffel's copy-and-tint helper and the two palettized renderers' scratch-surface tint remain artwork-owned. [R2.2 migration and evidence](r2.2-glyph-infrastructure.md)
+
 | Candidate and callers | Exact similarities and behavioral differences | Dependencies, configuration, and risk |
 | --- | --- | --- |
 | Window, clock, and screenshots · all nine | All draw once at zero and use a 30 FPS window clock, capped elapsed time, scaled native surfaces, and the same screenshot and pause controls. Poolrooms keeps elapsed-time overflow, most other loops reset to zero after the boundary, Snow and Eiffel keep running, and Betta has a runtime color switch. Heart sizes from renderer dimensions. | Pygame display, input, screenshot path and loop policy. Low extraction complexity. Compare fitted window pixels and scripted controls before changing playback. [Betta main](../../reference_foundation/upstream/BETTA-FISH/betta_fish.py#L948) · [Heart main](../../reference_foundation/upstream/HEART/heart.py#L559) · [Poolrooms main](../../reference_foundation/upstream/POOLROOMS/poolrooms.py#L1055) · [Snow main](../../reference_foundation/upstream/SNOW-GLOBE/snow_globe.py#L1224) |

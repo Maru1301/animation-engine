@@ -16,7 +16,7 @@ from PIL import Image, ImageDraw, ImageOps, __version__ as PILLOW
 from ascii_engine.output import encode_video, write_png
 
 from .launcher import (
-    ARTWORKS, FPS, MANIFEST, UPSTREAM, advance, create_renderer,
+    ARTWORKS, CANDIDATE, FPS, MANIFEST, UPSTREAM, advance, create_renderer,
     init_headless, load_artwork, pygame,
 )
 
@@ -43,7 +43,7 @@ PHASES = {
     "UNIVERSE": ((2.4, "Launch pad"), (7.1, "Ascent"), (17.0, "Orrery"),
                  (27.1, "Cosmic scale")),
 }
-VARIANTS = ("Original upstream", "Imported", "Adapted launcher")
+VARIANTS = ("Original upstream", "Preserved import", "Extracted candidate")
 CLIP_TICKS = 24
 PREROLL_TICKS = 18
 
@@ -147,14 +147,45 @@ def decoded_contact(path, ffmpeg, stills, canvas, output):
     save_sheet(frames, canvas, 3, output)
 
 
-def capture(name, upstream, output, ffmpeg):
+def verify_historical(name, output, report, baseline, ffmpeg):
+    original = baseline / name.lower()
+    previous = json.loads((original / "report.json").read_text(encoding="utf8"))
+    hashes = json.loads((baseline / "verification.json").read_text(encoding="utf8"))
+    expected = hashes["artworks"][name.lower()]
+    if report["windows"] != previous["windows"] or report["compared_frames"] != previous["compared_frames"]:
+        raise RuntimeError(f"{name}: historical replay schedule changed")
+    if report["mono_font"] != previous["mono_font"] or report.get("equation_fonts") != previous.get("equation_fonts"):
+        raise RuntimeError(f"{name}: historical font file, hash or weight changed")
+    for still, old in zip(report["stills"], previous["stills"], strict=True):
+        with Image.open(original / old["file"]) as image, Image.open(output / still["file"]) as candidate:
+            if (image.mode, image.size, image.tobytes()) != (candidate.mode, candidate.size, candidate.tobytes()):
+                raise RuntimeError(f"{name} {still['file']}: archived PNG pixels changed")
+        if still["time"] != old["time"] or still["rgb_sha256"] != old["rgb_sha256"]:
+            raise RuntimeError(f"{name} {still['file']}: archived RGB evidence differs")
+    actual = report["video"]
+    for key in ("canvas", "fps", "decoded_frames", "duration_seconds", "padding_right_bottom"):
+        if actual[key] != expected[key]:
+            raise RuntimeError(f"{name}: historical video {key} changed")
+    result = subprocess.check_output(
+        [ffmpeg, "-hide_banner", "-v", "error", "-xerror", "-i", str(output / "motion.mp4"),
+         "-map", "0:v:0", "-f", "hash", "-hash", "sha256", "-"], text=True)
+    decoded_hash = result.strip().removeprefix("SHA256=")
+    if decoded_hash != expected["current_decoded_video_sha256"]:
+        raise RuntimeError(f"{name}: decoded-video SHA-256 differs from the archive")
+    return {"pngs_exact": len(report["stills"]), "decoded_video_sha256": decoded_hash}
+
+
+def capture(name, upstream, output, ffmpeg, baseline):
     original = load_artwork(name, upstream)
     imported = load_artwork(name)
-    factories = (original.Renderer, imported.Renderer, lambda: create_renderer(imported))
+    candidate = load_artwork(name, CANDIDATE)
+    factories = (original.Renderer, imported.Renderer, lambda: create_renderer(candidate))
     size = original.COLS * original.CW, original.ROWS * original.CH
     windows = list(schedule(name, original))
     stills, tiles, crops = [], [], []
-    report = {"artwork": name, "source": ARTWORKS[name], "windows": [], "native_canvas": size,
+    report = {"artwork": name, "source": ARTWORKS[name], "candidate_source": f"candidate/{ARTWORKS[name]}",
+              "candidate_source_sha256": sha256((CANDIDATE / ARTWORKS[name]).read_bytes()),
+              "windows": [], "native_canvas": size,
               "grid": [original.COLS, original.ROWS], "cell": [original.CW, original.CH],
               "font_px": original.FONT_PX, "loop_seconds": getattr(original, "LOOP", None),
               "compared_frames": 0, "different_frames": dict.fromkeys(VARIANTS[1:], 0)}
@@ -180,7 +211,7 @@ def capture(name, upstream, output, ffmpeg):
         motion_frame = 0
         for window, (label, times, preroll) in enumerate(windows, start=1):
             renderers = [factory() for factory in factories]
-            report["windows"].append({"phase": label, "preroll": preroll, "times": times[preroll:]})
+            report["windows"].append({"phase": label, "preroll": preroll, "times": list(times[preroll:])})
             for tick, timestamp in enumerate(times):
                 pixels = [pygame.image.tobytes(renderer.draw(timestamp), "RGB") for renderer in renderers]
                 report["compared_frames"] += 1
@@ -194,7 +225,7 @@ def capture(name, upstream, output, ffmpeg):
                 if tick == preroll + (CLIP_TICKS//2 - (1 if label == "Loop boundary" else 0)):
                     images = [Image.frombytes("RGB", size, frame) for frame in pixels]
                     filename = f"phase-{window}.png"
-                    write_png(pixels[0], output / filename, width=size[0], height=size[1], overwrite=True)
+                    write_png(pixels[2], output / filename, width=size[0], height=size[1], overwrite=True)
                     with Image.open(output / filename) as saved:
                         if saved.mode != "RGB" or saved.size != size or saved.tobytes() != pixels[0]:
                             raise RuntimeError(f"{name} {filename}: PNG changed RGB pixels")
@@ -208,7 +239,7 @@ def capture(name, upstream, output, ffmpeg):
                             crop = image.crop((w//2-50, h//2-65, w//2+50, h//2+65))
                             crops.append((variant, crop.resize((200, 260), Image.Resampling.NEAREST)))
                 if tick >= preroll:
-                    yield pixels[0]
+                    yield pixels[2]
                     motion_frame += 1
 
     video = output / "motion.mp4"
@@ -220,6 +251,7 @@ def capture(name, upstream, output, ffmpeg):
     save_sheet(crops, (200, 260), 3, output / "glyph-detail.jpg")
     decoded_contact(video, ffmpeg, stills, (256, round(256*size[1]/size[0]/2)*2),
                     output / "decoded-motion.jpg")
+    report["historical"] = verify_historical(name, output, report, baseline, ffmpeg)
     (output / "report.json").write_text(json.dumps(report, indent=2)+"\n", encoding="utf8")
     return report
 
@@ -228,7 +260,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("upstream", type=Path)
     parser.add_argument("--artwork", type=str.upper, choices=tuple(ARTWORKS))
-    parser.add_argument("--output-dir", type=Path, default=Path("captures/v2/r2.1"))
+    parser.add_argument("--output-dir", type=Path, default=Path("captures/v2/r2.2"))
+    parser.add_argument("--baseline-dir", type=Path, default=Path("captures/v2/r2.1"))
     parser.add_argument("--ffmpeg", default="ffmpeg")
     args = parser.parse_args()
     verify_inputs(args.upstream)
@@ -236,7 +269,7 @@ def main():
     init_headless()
     try:
         for name in (args.artwork,) if args.artwork else ARTWORKS:
-            report = capture(name, args.upstream, args.output_dir / name.lower(), args.ffmpeg)
+            report = capture(name, args.upstream, args.output_dir / name.lower(), args.ffmpeg, args.baseline_dir)
             print(f"{name}: {report['compared_frames']} exact RGB frame triples", flush=True)
     finally:
         pygame.quit()

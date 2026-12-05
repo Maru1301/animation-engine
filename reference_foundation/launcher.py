@@ -1,4 +1,4 @@
-"""Play or capture an unmodified reference artwork."""
+"""Play or capture a preserved reference artwork or its extracted candidate."""
 
 import argparse
 import importlib.util
@@ -16,6 +16,7 @@ import pygame
 
 ROOT = Path(__file__).resolve().parent
 UPSTREAM = ROOT / "upstream"
+CANDIDATE = ROOT / "candidate"
 MANIFEST = json.loads((ROOT / "manifest.json").read_text(encoding="utf8"))
 ARTWORKS = {
     Path(path).parent.name: path
@@ -115,6 +116,7 @@ def parse_args(argv=None):
     parser.add_argument("--time", type=float, default=6.0, help="Timestamp for screenshot")
     parser.add_argument("--seconds", type=float, help="Export length from the start")
     parser.add_argument("--ffmpeg", default="ffmpeg")
+    parser.add_argument("--candidate", action="store_true", help="Run the extracted implementation")
     args = parser.parse_args(argv)
     if not math.isfinite(args.time) or args.time < 0:
         parser.error("--time must be finite and nonnegative")
@@ -130,7 +132,7 @@ def main():
         os.environ["SDL_VIDEODRIVER"] = "dummy"
         init_headless()
     try:
-        artwork = load_artwork(args.artwork)
+        artwork = load_artwork(args.artwork, CANDIDATE) if args.candidate else load_artwork(args.artwork)
         slug = args.artwork.lower()
         if args.action == "window":
             play(args.artwork, artwork, args.output_dir)
