@@ -1,0 +1,228 @@
+{
+  "remote": "https://github.com/dwcminh/ascii-art",
+  "commit": "be7ed4f59ac7ddd52b300139ce182c2d853de380",
+  "credit": "@dwcminh.ascii",
+  "files": {
+    "BETTA-FISH/LICENSE.txt": {
+      "git_blob": "8a3dffc4095146a6c0c19cf7c830d1cd703b7416",
+      "sha256": "223ade74aa78336f0ec8557dd40f9d15f3627e76827653f674a060f290fc3f30",
+      "bytes": 1018
+    },
+    "BETTA-FISH/README.md": {
+      "git_blob": "f1f572d5a7cdda731512347e2ce7c35e409dae87",
+      "sha256": "80dcc94aeae4a4098723e85bebc808dd1908767c91f4175360e8898c6060aaa8",
+      "bytes": 2175
+    },
+    "BETTA-FISH/betta_fish.py": {
+      "git_blob": "82c420e29daf5a6f7ced69b4eeaaaef19930c35d",
+      "sha256": "88b250659cad8d77676a4e612b10fcbc8d9d2fb79185d74d42e9e263998135dd",
+      "bytes": 48876
+    },
+    "BETTA-FISH/requirements.txt": {
+      "git_blob": "25f9407482f08e9acb01afae21d1703a7de33794",
+      "sha256": "2649d72dc19b17a828c46c16fa4eb18448afeda1aeab8d05319f6daa03fa324f",
+      "bytes": 27
+    },
+    "CAPYBARA/LICENSE.txt": {
+      "git_blob": "e1b6e16e64f3b13b0a03f35b3fd997e00cb80a55",
+      "sha256": "ab66cae633de7a208cc1ce0847383fba6f7865c12375bfbee99f63c94dcfe391",
+      "bytes": 1012
+    },
+    "CAPYBARA/README.md": {
+      "git_blob": "d0078c7722875414fe5f7afd48051540feef668d",
+      "sha256": "64126f5358ab8c7602700c8e1f71fea798ab2ce5919bdbfee2016eb544333d89",
+      "bytes": 2271
+    },
+    "CAPYBARA/capybara.py": {
+      "git_blob": "1353faadc4fa408a8dd6362915d9e215ab4a70b1",
+      "sha256": "a213cca42c6068c002373a2d1c762ddf62a35beafbb24b0b79e460537642c71d",
+      "bytes": 63394
+    },
+    "CAPYBARA/requirements.txt": {
+      "git_blob": "25f9407482f08e9acb01afae21d1703a7de33794",
+      "sha256": "2649d72dc19b17a828c46c16fa4eb18448afeda1aeab8d05319f6daa03fa324f",
+      "bytes": 27
+    },
+    "DUO-OWL/LICENSE.txt": {
+      "git_blob": "137aef377b0d8d2d779959e959e28ad9dbd90454",
+      "sha256": "8a412df4205946a932e1fea969501c1e99ebb6718a88d2289d8fe1fa0e8ac980",
+      "bytes": 1200
+    },
+    "DUO-OWL/README.md": {
+      "git_blob": "ecc0a2de306bcfea32328c638954f73fb9f03bab",
+      "sha256": "90ccca09d95290d1ac341ebe9cd81f95067f8a3b4f6432ef8e74cac79673bb7d",
+      "bytes": 2212
+    },
+    "DUO-OWL/duo_owl.py": {
+      "git_blob": "64fdee39991075507dc044605127f1e191da80ca",
+      "sha256": "263b3f71938a3617c053bd0a3d8277253c0a2abeaa8f243c332357d77db2cbe7",
+      "bytes": 44804
+    },
+    "DUO-OWL/requirements.txt": {
+      "git_blob": "25f9407482f08e9acb01afae21d1703a7de33794",
+      "sha256": "2649d72dc19b17a828c46c16fa4eb18448afeda1aeab8d05319f6daa03fa324f",
+      "bytes": 27
+    },
+    "EIFFEL-TOWER/LICENSE.txt": {
+      "git_blob": "923b60717ea03c703cf6a0c24fa47071f7e465e9",
+      "sha256": "e05bf6fd733a200d61b3dc6869d03a9e69e5eae37d31ab5864cb679b03cb18d2",
+      "bytes": 1016
+    },
+    "EIFFEL-TOWER/README.md": {
+      "git_blob": "806aa56085f6d7a89c3af8a4e17dc8b3d6cc3ad4",
+      "sha256": "93f75fd13e937f1da63c02df8b5beb767c55e41bfd68be2d2f93bc679204c795",
+      "bytes": 2053
+    },
+    "EIFFEL-TOWER/eiffel_tower.py": {
+      "git_blob": "56183d12b64827ac7cdf3d6daf7e42dbabcd0a1d",
+      "sha256": "35582acd81d2070030c052177e618a5c12ce42873cdc47c9861140b0d92c41c6",
+      "bytes": 44962
+    },
+    "EIFFEL-TOWER/requirements.txt": {
+      "git_blob": "25f9407482f08e9acb01afae21d1703a7de33794",
+      "sha256": "2649d72dc19b17a828c46c16fa4eb18448afeda1aeab8d05319f6daa03fa324f",
+      "bytes": 27
+    },
+    "HEART/LICENSE.txt": {
+      "git_blob": "dab5e5304976268b7fb27f7162c3532790ef583f",
+      "sha256": "693a2e869f610fd0abd24f6968e295f6b3c0638de2a14c5847091b34f6a88225",
+      "bytes": 1013
+    },
+    "HEART/README.md": {
+      "git_blob": "41899857abd752090cea18cf4e371e320148eb06",
+      "sha256": "6db31ad5107899f001f6d4f9de9249cbc88d5eafedb43c3955903cfa8d3877ff",
+      "bytes": 1986
+    },
+    "HEART/heart.py": {
+      "git_blob": "d142891bd096eeb34ddfdf4a6fdded0ff0aaca1a",
+      "sha256": "60bdbc07c5e8c3cfc88c981185924642a1bdc2ac5563e9fc818cd1150d434baf",
+      "bytes": 28980
+    },
+    "HEART/requirements.txt": {
+      "git_blob": "25f9407482f08e9acb01afae21d1703a7de33794",
+      "sha256": "2649d72dc19b17a828c46c16fa4eb18448afeda1aeab8d05319f6daa03fa324f",
+      "bytes": 27
+    },
+    "LICENSE.txt": {
+      "git_blob": "e89a1442a524b7571b92f1cc08f1728e2451d81c",
+      "sha256": "e94536f190c49496de4232547f1cc1f4844ba8559553d26ac7cdaa10fc75342e",
+      "bytes": 1352
+    },
+    "POOLROOMS/LICENSE.txt": {
+      "git_blob": "42214fa8370aaaf43ad0068d13caa150505753c1",
+      "sha256": "6098d1f54be00897d4dc9195e32e45e7f2eed2a874277f7cc10b6df9e9743ba9",
+      "bytes": 1013
+    },
+    "POOLROOMS/README.md": {
+      "git_blob": "4fcd14966978555561fbed63d98828e4028b39ad",
+      "sha256": "2096c8c5a6db5aba29392c5f622917030e936014bc04a7a9587e8e746ecbc456",
+      "bytes": 2072
+    },
+    "POOLROOMS/poolrooms.py": {
+      "git_blob": "425ab1206d16175e362c6685736ae66742df039b",
+      "sha256": "337bf2966292517e50efc6efcba28c03cbb9aeff2f661c1adeb8bc0b66f0cba1",
+      "bytes": 62221
+    },
+    "POOLROOMS/requirements.txt": {
+      "git_blob": "25f9407482f08e9acb01afae21d1703a7de33794",
+      "sha256": "2649d72dc19b17a828c46c16fa4eb18448afeda1aeab8d05319f6daa03fa324f",
+      "bytes": 27
+    },
+    "README.md": {
+      "git_blob": "97275ee52e19427e0a17c68e0f32b27f68afc8e5",
+      "sha256": "d2d91ee701dee8fd91ac6207326bb2285c37eb995e2aaf08d2f2a681dc5ae8c5",
+      "bytes": 2865
+    },
+    "ROSE-BOUQUET/LICENSE.txt": {
+      "git_blob": "242bd3143d534ff2fefe7e23a66877b038067bcd",
+      "sha256": "34fad654888ae18aafe0caeaf64afb69b886a6a62b3252a42b361da728043278",
+      "bytes": 1016
+    },
+    "ROSE-BOUQUET/README.md": {
+      "git_blob": "515a54eb26a25eb8432ed915ea884fa1f0c1679a",
+      "sha256": "14b4ae3523cd8c6df1d63c15ebef55b66e4b55e431aa1b439a05bf9edcc4aad1",
+      "bytes": 2058
+    },
+    "ROSE-BOUQUET/requirements.txt": {
+      "git_blob": "25f9407482f08e9acb01afae21d1703a7de33794",
+      "sha256": "2649d72dc19b17a828c46c16fa4eb18448afeda1aeab8d05319f6daa03fa324f",
+      "bytes": 27
+    },
+    "ROSE-BOUQUET/rose_bouquet.py": {
+      "git_blob": "fe6b37d5523b7c4645daf4355f4182c0f3665fa6",
+      "sha256": "ae2f4a107229b780c138f00141d1759c2ff1aa0cb9f57b7a2029e7947b31ce22",
+      "bytes": 49852
+    },
+    "SNOW-GLOBE/LICENSE.txt": {
+      "git_blob": "7abda1dd23ead46127ddfe55cf04ead5afb8fe85",
+      "sha256": "4f26f504a9141c7a9feab209573ede92d1f52b97191190f409a88ed6c94580d6",
+      "bytes": 1014
+    },
+    "SNOW-GLOBE/README.md": {
+      "git_blob": "3ecc12fe8095a587bef818fd1d6bd4f665372ddf",
+      "sha256": "6c5b7e522e0704a6b66d2fa528531716ef73b77238d6138014fc0171888dfb74",
+      "bytes": 1856
+    },
+    "SNOW-GLOBE/requirements.txt": {
+      "git_blob": "25f9407482f08e9acb01afae21d1703a7de33794",
+      "sha256": "2649d72dc19b17a828c46c16fa4eb18448afeda1aeab8d05319f6daa03fa324f",
+      "bytes": 27
+    },
+    "SNOW-GLOBE/snow_globe.py": {
+      "git_blob": "e1a83b841c2900c6bdca7ddcff71e46bc4b231eb",
+      "sha256": "17b0beb725a7101d81649f9b074566138fab198c4931ae13c1e982c837b33a9c",
+      "bytes": 62976
+    },
+    "UNIVERSE/LICENSE.txt": {
+      "git_blob": "d48af4a1b986541bfff9d036c33d0bd13d12edbc",
+      "sha256": "deaab8607878c610c87859688ce4b07e107f280b795b0c9e3bd88f2156cfcb3a",
+      "bytes": 1012
+    },
+    "UNIVERSE/README.md": {
+      "git_blob": "0ba92ca84ddda2bd9c331789afd9deec217c0384",
+      "sha256": "e36e72ddecc39fe3b07589d17f309d7f7dab42a181b1055d4a1f33912261f6ee",
+      "bytes": 2268
+    },
+    "UNIVERSE/requirements.txt": {
+      "git_blob": "25f9407482f08e9acb01afae21d1703a7de33794",
+      "sha256": "2649d72dc19b17a828c46c16fa4eb18448afeda1aeab8d05319f6daa03fa324f",
+      "bytes": 27
+    },
+    "UNIVERSE/universe.py": {
+      "git_blob": "33f90dbc3587cb839464c97b02924b01e6ffe701",
+      "sha256": "1c129cc2b5a82d1552b44f18457ce6728d2d6654121b04f14f776358a3474920",
+      "bytes": 84396
+    }
+  },
+  "excluded": [
+    ".github/FUNDING.yml",
+    ".gitignore",
+    "BETTA-FISH/.gitignore",
+    "BETTA-FISH/preview.gif",
+    "BETTA-FISH/reel.mp4",
+    "CAPYBARA/.gitignore",
+    "CAPYBARA/preview.gif",
+    "CAPYBARA/reel.mp4",
+    "DUO-OWL/.gitignore",
+    "DUO-OWL/preview.gif",
+    "DUO-OWL/reel.mp4",
+    "EIFFEL-TOWER/.gitignore",
+    "EIFFEL-TOWER/preview.gif",
+    "EIFFEL-TOWER/reel.mp4",
+    "HEART/.gitignore",
+    "HEART/preview.gif",
+    "HEART/reel.mp4",
+    "POOLROOMS/.gitignore",
+    "POOLROOMS/preview.gif",
+    "POOLROOMS/reel.mp4",
+    "ROSE-BOUQUET/.gitignore",
+    "ROSE-BOUQUET/preview.gif",
+    "ROSE-BOUQUET/reel.mp4",
+    "SNOW-GLOBE/.gitignore",
+    "SNOW-GLOBE/preview.gif",
+    "SNOW-GLOBE/reel.mp4",
+    "UNIVERSE/.gitignore",
+    "UNIVERSE/preview.gif",
+    "UNIVERSE/reel.mp4"
+  ]
+}
