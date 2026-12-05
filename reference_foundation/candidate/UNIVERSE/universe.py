@@ -28,7 +28,7 @@ from pathlib import Path
 import numpy as np
 import pygame
 
-from ascii_engine.compositing import add_weighted_glow, downsample_blur
+from ascii_engine.compositing import add_weighted_glow, attenuate_history, downsample_blur, merge_history
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas, multiply_rgb_tint
 
 CREDIT = "@dwcminh.ascii"
@@ -1350,8 +1350,8 @@ class Renderer:
         if self.last_t is None or t < self.last_t:
             self.trail.fill((0, 0, 0))                          # restarted: no trails from before
         self.last_t = t
-        self.trail.fill((int(info["trail"] * 255),) * 3, special_flags=pygame.BLEND_MULT)
-        self.trail.blit(self.art, (0, 0), special_flags=pygame.BLEND_MAX)
+        attenuate_history(self.trail, info["trail"])
+        merge_history(self.trail, self.art)
         self.out.fill((0, 0, 0))
         self.out.blit(self.trail, (0, 0))
         self.glow(self.out)

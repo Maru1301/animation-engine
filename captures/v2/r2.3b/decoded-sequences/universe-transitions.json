@@ -1,0 +1,20 @@
+{
+  "frames": 48,
+  "fps": 30,
+  "canvas": [
+    792,
+    1036
+  ],
+  "native_canvas": [
+    792,
+    1036
+  ],
+  "padding_right_bottom": [
+    0,
+    0
+  ],
+  "decoded_frames": 48,
+  "duration_seconds": 1.6,
+  "encode_pipeline_seconds": 2.319,
+  "decode_seconds": 0.1
+}

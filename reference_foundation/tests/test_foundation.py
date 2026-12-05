@@ -10,6 +10,7 @@ from unittest.mock import Mock, patch
 from reference_foundation import launcher, regression
 from reference_foundation.compositing_review import gaussian, small_case
 from reference_foundation.glyph_review import inspect_fonts
+from reference_foundation.trail_review import CONTROLS, TRAIL_ARTWORKS, instrument, snapshot, window_trace
 
 
 pygame = launcher.pygame
@@ -245,6 +246,65 @@ class FoundationTests(unittest.TestCase):
                 expected_rgba = bytes(value if i % 4 == 3 else max(0, value-96)
                                       for i, value in enumerate(tight.rgba))
                 self.assertEqual(wide_source.rgba, expected_rgba)
+
+    def test_trail_candidates_use_shared_operations_on_their_own_surfaces(self):
+        with patch.dict(os.environ, SDL_VIDEODRIVER="dummy"):
+            launcher.init_headless()
+            self.addCleanup(pygame.quit)
+            for name in launcher.ARTWORKS:
+                with self.subTest(artwork=name):
+                    artwork = launcher.load_artwork(name, launcher.CANDIDATE)
+                    renderer = artwork.Renderer()
+                    renderer.draw(10)
+                    if name in CONTROLS:
+                        self.assertFalse(hasattr(renderer, "trail"))
+                        continue
+                    history = renderer.trail
+                    sibling = artwork.Renderer()
+                    sibling_rgba = pygame.image.tobytes(sibling.trail, "RGBA")
+                    with (patch.object(artwork, "attenuate_history", wraps=artwork.attenuate_history) as fade,
+                          patch.object(artwork, "merge_history", wraps=artwork.merge_history) as merge):
+                        renderer.draw(10 + 1/30)
+                    fade.assert_called_once()
+                    merge.assert_called_once()
+                    self.assertIs(fade.call_args.args[0], history)
+                    self.assertIs(merge.call_args.args[0], history)
+                    self.assertIs(renderer.trail, history)
+                    self.assertIsNot(sibling.trail, history)
+                    self.assertEqual(pygame.image.tobytes(sibling.trail, "RGBA"), sibling_rgba)
+                    self.assertIsNone(sibling.last_t)
+
+    def test_history_transitions_match_upstream_including_universe_shots(self):
+        with patch.dict(os.environ, SDL_VIDEODRIVER="dummy"):
+            launcher.init_headless()
+            self.addCleanup(pygame.quit)
+            for name in TRAIL_ARTWORKS:
+                with self.subTest(artwork=name):
+                    before = instrument(launcher.load_artwork(name))
+                    after = instrument(launcher.load_artwork(name, launcher.CANDIDATE))
+                    times = (8.16, 8.16, 8.55, 9.0, 7.0, 17.5, 24.2) if name == "UNIVERSE" else (
+                        7.0, 7.0, 7.2, 9.25, 7.0, 14.1)
+                    decisions = []
+                    gains = []
+                    for time in times:
+                        expected = snapshot(before, time)
+                        actual = snapshot(after, time)
+                        self.assertEqual(actual, expected)
+                        decisions.append(actual[1]["reset"])
+                        gains.append(actual[1]["retention_byte"])
+                    self.assertEqual(decisions[:5], [True, False, False, False, True])
+                    if name == "UNIVERSE":
+                        self.assertGreater(len(set(gains)), 2)
+
+    def test_restart_after_pause_matches_original_window_clock(self):
+        with patch.dict(os.environ, SDL_VIDEODRIVER="dummy", SDL_AUDIODRIVER="dummy"):
+            self.addCleanup(pygame.quit)
+            first = window_trace("BETTA-FISH", launcher.load_artwork("BETTA-FISH"), candidate=False)
+            second = window_trace("BETTA-FISH", launcher.load_artwork("BETTA-FISH", launcher.CANDIDATE),
+                                  candidate=True)
+            self.assertEqual(first, second)
+            self.assertEqual(first["displayed"][1], first["displayed"][3])
+            self.assertEqual(first["draws"][-2][0], 0.0)
 
 
 if __name__ == "__main__":

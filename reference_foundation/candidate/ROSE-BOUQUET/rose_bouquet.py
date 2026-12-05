@@ -23,7 +23,7 @@ from pathlib import Path
 import numpy as np
 import pygame
 
-from ascii_engine.compositing import add_weighted_glow, downsample_blur
+from ascii_engine.compositing import add_weighted_glow, attenuate_history, downsample_blur, merge_history
 from ascii_engine.glyphs import GridMetrics, blit_palettized_glyphs, build_grayscale_atlas
 
 CREDIT = "@dwcminh.ascii"
@@ -918,8 +918,8 @@ class Renderer:
         if self.last_t is None or t < self.last_t:
             self.trail.fill((0, 0, 0))                          # restarted: no trails from before
         self.last_t = t
-        self.trail.fill((int(TRAIL * 255),) * 3, special_flags=pygame.BLEND_MULT)
-        self.trail.blit(self.tinted(col * ~steady[..., None], self.moving), (0, 0), special_flags=pygame.BLEND_MAX)
+        attenuate_history(self.trail, TRAIL)
+        merge_history(self.trail, self.tinted(col * ~steady[..., None], self.moving))
         self.out.blit(self.trail, (0, 0))
         self.out.blit(self.tinted(col * steady[..., None], self.still), (0, 0), special_flags=pygame.BLEND_MAX)
         if info["message"]:                                     # drawn before the glow, so it glows too

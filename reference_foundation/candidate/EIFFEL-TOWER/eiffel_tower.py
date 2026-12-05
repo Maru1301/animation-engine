@@ -18,7 +18,7 @@ from pathlib import Path
 import numpy as np
 import pygame
 
-from ascii_engine.compositing import add_weighted_glow, downsample_blur
+from ascii_engine.compositing import add_weighted_glow, attenuate_history, downsample_blur, merge_history
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas
 
 CREDIT = "@dwcminh.ascii"
@@ -905,8 +905,8 @@ class Renderer:
             self.trail.fill((0, 0, 0))                          # restarted: no trails from before
         self.last_t = t
         # everything leaves a short fading trail, except what is marked steady (the beacon)
-        self.trail.fill((int(TRAIL * 255),) * 3, special_flags=pygame.BLEND_MULT)
-        self.trail.blit(self.tinted(self.art, col * ~steady[..., None]), (0, 0), special_flags=pygame.BLEND_MAX)
+        attenuate_history(self.trail, TRAIL)
+        merge_history(self.trail, self.tinted(self.art, col * ~steady[..., None]))
         self.out.fill((0, 0, 0))
         self.out.blit(self.trail, (0, 0))
         if steady.any():

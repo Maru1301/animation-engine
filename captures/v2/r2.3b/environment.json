@@ -1,0 +1,15 @@
+{
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "pygame-ce": "2.5.8",
+  "pillow": "12.3.0",
+  "sdl": [
+    2,
+    32,
+    10
+  ],
+  "ffmpeg": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "target_fps": 30,
+  "gaussian_blur_available": true,
+  "smoothscale_backend": "SSE2"
+}

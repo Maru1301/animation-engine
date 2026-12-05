@@ -1,0 +1,653 @@
+{
+  "BETTA-FISH": {
+    "baseline": "842534e",
+    "ms_p50_p95": {
+      "original": {
+        "attenuation": {
+          "samples": 42,
+          "times": [
+            0.28,
+            0.331
+          ]
+        },
+        "merge": {
+          "samples": 42,
+          "times": [
+            0.2508,
+            0.2761
+          ]
+        },
+        "compose_history": {
+          "samples": 42,
+          "times": [
+            0.3556,
+            0.4121
+          ]
+        },
+        "total_trail_ops": {
+          "samples": 42,
+          "times": [
+            0.8967,
+            1.0959
+          ]
+        },
+        "clear": {
+          "samples": 5,
+          "times": [
+            0.0934,
+            0.1048
+          ]
+        },
+        "artwork_draw": {
+          "samples": 42,
+          "times": [
+            53.5534,
+            61.4094
+          ]
+        }
+      },
+      "candidate": {
+        "attenuation": {
+          "samples": 42,
+          "times": [
+            0.2844,
+            0.3293
+          ]
+        },
+        "merge": {
+          "samples": 42,
+          "times": [
+            0.2464,
+            0.288
+          ]
+        },
+        "compose_history": {
+          "samples": 42,
+          "times": [
+            0.3549,
+            0.4924
+          ]
+        },
+        "total_trail_ops": {
+          "samples": 42,
+          "times": [
+            0.8942,
+            1.0343
+          ]
+        },
+        "clear": {
+          "samples": 5,
+          "times": [
+            0.0947,
+            0.1031
+          ]
+        },
+        "artwork_draw": {
+          "samples": 42,
+          "times": [
+            53.8352,
+            67.1104
+          ]
+        }
+      }
+    }
+  },
+  "CAPYBARA": {
+    "baseline": "842534e",
+    "ms_p50_p95": {
+      "original": {
+        "attenuation": {
+          "samples": 42,
+          "times": [
+            0.2842,
+            0.3163
+          ]
+        },
+        "merge": {
+          "samples": 42,
+          "times": [
+            0.2538,
+            0.319
+          ]
+        },
+        "compose_history": {
+          "samples": 42,
+          "times": [
+            0.3566,
+            0.4381
+          ]
+        },
+        "total_trail_ops": {
+          "samples": 42,
+          "times": [
+            0.9018,
+            1.0835
+          ]
+        },
+        "clear": {
+          "samples": 5,
+          "times": [
+            0.1016,
+            0.1084
+          ]
+        },
+        "artwork_draw": {
+          "samples": 42,
+          "times": [
+            51.1724,
+            61.3025
+          ]
+        }
+      },
+      "candidate": {
+        "attenuation": {
+          "samples": 42,
+          "times": [
+            0.2854,
+            0.3195
+          ]
+        },
+        "merge": {
+          "samples": 42,
+          "times": [
+            0.2512,
+            0.3142
+          ]
+        },
+        "compose_history": {
+          "samples": 42,
+          "times": [
+            0.3595,
+            0.4603
+          ]
+        },
+        "total_trail_ops": {
+          "samples": 42,
+          "times": [
+            0.905,
+            1.0318
+          ]
+        },
+        "clear": {
+          "samples": 5,
+          "times": [
+            0.0978,
+            0.1078
+          ]
+        },
+        "artwork_draw": {
+          "samples": 42,
+          "times": [
+            52.0644,
+            61.4167
+          ]
+        }
+      }
+    }
+  },
+  "DUO-OWL": {
+    "baseline": "842534e",
+    "ms_p50_p95": {
+      "original": {
+        "attenuation": {
+          "samples": 42,
+          "times": [
+            0.2719,
+            0.3133
+          ]
+        },
+        "merge": {
+          "samples": 42,
+          "times": [
+            0.2495,
+            0.2871
+          ]
+        },
+        "compose_history": {
+          "samples": 42,
+          "times": [
+            0.2152,
+            0.2572
+          ]
+        },
+        "total_trail_ops": {
+          "samples": 42,
+          "times": [
+            0.7479,
+            0.8833
+          ]
+        },
+        "clear": {
+          "samples": 5,
+          "times": [
+            0.0945,
+            0.1047
+          ]
+        },
+        "artwork_draw": {
+          "samples": 42,
+          "times": [
+            32.6707,
+            41.174
+          ]
+        }
+      },
+      "candidate": {
+        "attenuation": {
+          "samples": 42,
+          "times": [
+            0.273,
+            0.3164
+          ]
+        },
+        "merge": {
+          "samples": 42,
+          "times": [
+            0.2503,
+            0.3177
+          ]
+        },
+        "compose_history": {
+          "samples": 42,
+          "times": [
+            0.2157,
+            0.2665
+          ]
+        },
+        "total_trail_ops": {
+          "samples": 42,
+          "times": [
+            0.7454,
+            0.875
+          ]
+        },
+        "clear": {
+          "samples": 5,
+          "times": [
+            0.0898,
+            0.1199
+          ]
+        },
+        "artwork_draw": {
+          "samples": 42,
+          "times": [
+            33.7591,
+            43.5549
+          ]
+        }
+      }
+    }
+  },
+  "EIFFEL-TOWER": {
+    "baseline": "842534e",
+    "ms_p50_p95": {
+      "original": {
+        "attenuation": {
+          "samples": 42,
+          "times": [
+            0.2854,
+            0.3125
+          ]
+        },
+        "merge": {
+          "samples": 42,
+          "times": [
+            0.2996,
+            0.3314
+          ]
+        },
+        "compose_history": {
+          "samples": 42,
+          "times": [
+            0.2538,
+            0.2897
+          ]
+        },
+        "total_trail_ops": {
+          "samples": 42,
+          "times": [
+            0.843,
+            0.9439
+          ]
+        },
+        "clear": {
+          "samples": 5,
+          "times": [
+            0.0995,
+            0.1117
+          ]
+        },
+        "artwork_draw": {
+          "samples": 42,
+          "times": [
+            31.9638,
+            36.0163
+          ]
+        }
+      },
+      "candidate": {
+        "attenuation": {
+          "samples": 42,
+          "times": [
+            0.2862,
+            0.3148
+          ]
+        },
+        "merge": {
+          "samples": 42,
+          "times": [
+            0.3019,
+            0.3497
+          ]
+        },
+        "compose_history": {
+          "samples": 42,
+          "times": [
+            0.2524,
+            0.2996
+          ]
+        },
+        "total_trail_ops": {
+          "samples": 42,
+          "times": [
+            0.8576,
+            0.963
+          ]
+        },
+        "clear": {
+          "samples": 5,
+          "times": [
+            0.1018,
+            0.1293
+          ]
+        },
+        "artwork_draw": {
+          "samples": 42,
+          "times": [
+            32.3161,
+            36.9183
+          ]
+        }
+      }
+    }
+  },
+  "HEART": {
+    "baseline": "842534e",
+    "ms_p50_p95": {
+      "original": {
+        "attenuation": {
+          "samples": 42,
+          "times": [
+            0.2715,
+            0.3045
+          ]
+        },
+        "merge": {
+          "samples": 42,
+          "times": [
+            0.2476,
+            0.3134
+          ]
+        },
+        "compose_history": {
+          "samples": 42,
+          "times": [
+            0.2456,
+            0.3423
+          ]
+        },
+        "total_trail_ops": {
+          "samples": 42,
+          "times": [
+            0.7931,
+            0.9675
+          ]
+        },
+        "clear": {
+          "samples": 5,
+          "times": [
+            0.0885,
+            0.0954
+          ]
+        },
+        "artwork_draw": {
+          "samples": 42,
+          "times": [
+            22.8588,
+            24.6164
+          ]
+        }
+      },
+      "candidate": {
+        "attenuation": {
+          "samples": 42,
+          "times": [
+            0.2754,
+            0.3129
+          ]
+        },
+        "merge": {
+          "samples": 42,
+          "times": [
+            0.2799,
+            0.337
+          ]
+        },
+        "compose_history": {
+          "samples": 42,
+          "times": [
+            0.2397,
+            0.3029
+          ]
+        },
+        "total_trail_ops": {
+          "samples": 42,
+          "times": [
+            0.8046,
+            0.9345
+          ]
+        },
+        "clear": {
+          "samples": 5,
+          "times": [
+            0.0882,
+            0.0962
+          ]
+        },
+        "artwork_draw": {
+          "samples": 42,
+          "times": [
+            22.986,
+            24.9134
+          ]
+        }
+      }
+    }
+  },
+  "ROSE-BOUQUET": {
+    "baseline": "842534e",
+    "ms_p50_p95": {
+      "original": {
+        "attenuation": {
+          "samples": 42,
+          "times": [
+            0.2892,
+            0.3254
+          ]
+        },
+        "merge": {
+          "samples": 42,
+          "times": [
+            0.2585,
+            0.3294
+          ]
+        },
+        "compose_history": {
+          "samples": 42,
+          "times": [
+            0.3831,
+            0.458
+          ]
+        },
+        "total_trail_ops": {
+          "samples": 42,
+          "times": [
+            0.9406,
+            1.1405
+          ]
+        },
+        "clear": {
+          "samples": 5,
+          "times": [
+            0.0875,
+            0.0938
+          ]
+        },
+        "artwork_draw": {
+          "samples": 42,
+          "times": [
+            32.0962,
+            36.1033
+          ]
+        }
+      },
+      "candidate": {
+        "attenuation": {
+          "samples": 42,
+          "times": [
+            0.2956,
+            0.3201
+          ]
+        },
+        "merge": {
+          "samples": 42,
+          "times": [
+            0.2601,
+            0.3316
+          ]
+        },
+        "compose_history": {
+          "samples": 42,
+          "times": [
+            0.3839,
+            0.4364
+          ]
+        },
+        "total_trail_ops": {
+          "samples": 42,
+          "times": [
+            0.9527,
+            1.0914
+          ]
+        },
+        "clear": {
+          "samples": 5,
+          "times": [
+            0.0927,
+            0.0989
+          ]
+        },
+        "artwork_draw": {
+          "samples": 42,
+          "times": [
+            30.7652,
+            34.509
+          ]
+        }
+      }
+    }
+  },
+  "UNIVERSE": {
+    "baseline": "842534e",
+    "ms_p50_p95": {
+      "original": {
+        "attenuation": {
+          "samples": 42,
+          "times": [
+            0.2718,
+            0.2983
+          ]
+        },
+        "merge": {
+          "samples": 42,
+          "times": [
+            0.246,
+            0.2784
+          ]
+        },
+        "compose_history": {
+          "samples": 42,
+          "times": [
+            0.21,
+            0.2422
+          ]
+        },
+        "total_trail_ops": {
+          "samples": 42,
+          "times": [
+            0.7348,
+            0.8345
+          ]
+        },
+        "clear": {
+          "samples": 5,
+          "times": [
+            0.0991,
+            0.1041
+          ]
+        },
+        "artwork_draw": {
+          "samples": 42,
+          "times": [
+            25.5164,
+            29.7007
+          ]
+        }
+      },
+      "candidate": {
+        "attenuation": {
+          "samples": 42,
+          "times": [
+            0.2728,
+            0.3027
+          ]
+        },
+        "merge": {
+          "samples": 42,
+          "times": [
+            0.2445,
+            0.2836
+          ]
+        },
+        "compose_history": {
+          "samples": 42,
+          "times": [
+            0.2108,
+            0.232
+          ]
+        },
+        "total_trail_ops": {
+          "samples": 42,
+          "times": [
+            0.7486,
+            0.8611
+          ]
+        },
+        "clear": {
+          "samples": 5,
+          "times": [
+            0.0938,
+            0.1078
+          ]
+        },
+        "artwork_draw": {
+          "samples": 42,
+          "times": [
+            25.5226,
+            31.4034
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "baseline": "842534e",
+  "units": "ms p50 and p95",
+  "Universe": {
+    "isolated_attenuation_and_merge": {
+      "0.09": {
+        "samples_per_path": 180,
+        "original": [
+          0.4944,
+          0.7395
+        ],
+        "candidate": [
+          0.4966,
+          0.7253
+        ],
+        "paired_candidate_minus_original": [
+          -0.0076,
+          0.1533
+        ]
+      },
+      "0.45": {
+        "samples_per_path": 180,
+        "original": [
+          0.4784,
+          0.6997
+        ],
+        "candidate": [
+          0.4894,
+          0.7192
+        ],
+        "paired_candidate_minus_original": [
+          0.0197,
+          0.1651
+        ]
+      }
+    },
+    "full_draw_sample_windows_s": [
+      8.2,
+      16.3,
+      22.4
+    ],
+    "full_draw_unprobed": {
+      "samples_per_path": 90,
+      "original": [
+        23.2889,
+        44.6109
+      ],
+      "candidate": [
+        22.4068,
+        46.2733
+      ],
+      "paired_candidate_minus_original": [
+        0.0127,
+        4.9437
+      ]
+    },
+    "same_module_crossover": {
+      "samples_per_path": 240,
+      "uses_same_module_globals": true,
+      "original": [
+        20.5214,
+        39.8534
+      ],
+      "candidate": [
+        20.3928,
+        39.369
+      ],
+      "paired_candidate_minus_original": [
+        -0.0187,
+        3.0916
+      ],
+      "within_window_p95_deltas": [
+        {
+          "phase": 8.2,
+          "p95_delta_ms": 2.9314
+        },
+        {
+          "phase": 13.6,
+          "p95_delta_ms": -5.8408
+        },
+        {
+          "phase": 15.8,
+          "p95_delta_ms": -0.1676
+        },
+        {
+          "phase": 16.6,
+          "p95_delta_ms": 0.6255
+        },
+        {
+          "phase": 19.4,
+          "p95_delta_ms": -0.7769
+        },
+        {
+          "phase": 22.4,
+          "p95_delta_ms": 2.0709
+        },
+        {
+          "phase": 24.2,
+          "p95_delta_ms": -0.195
+        },
+        {
+          "phase": 27.1,
+          "p95_delta_ms": -0.4203
+        },
+        {
+          "phase": 8.2,
+          "p95_delta_ms": -1.2211
+        },
+        {
+          "phase": 16.6,
+          "p95_delta_ms": 0.9101
+        }
+      ]
+    }
+  },
+  "Rose": {
+    "isolated_attenuation_and_merge": {
+      "0.45": {
+        "samples_per_path": 180,
+        "original": [
+          0.3927,
+          0.6669
+        ],
+        "candidate": [
+          0.3919,
+          0.6916
+        ],
+        "paired_candidate_minus_original": [
+          -0.0319,
+          0.2485
+        ]
+      }
+    },
+    "full_draw_sample_windows_s": [
+      6.7,
+      13.6,
+      15.3
+    ],
+    "full_draw_unprobed": {
+      "samples_per_path": 90,
+      "original": [
+        25.956,
+        32.4083
+      ],
+      "candidate": [
+        25.7129,
+        33.1206
+      ],
+      "paired_candidate_minus_original": [
+        -0.1498,
+        2.2184
+      ]
+    }
+  }
+}

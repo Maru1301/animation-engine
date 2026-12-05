@@ -21,7 +21,7 @@ from pathlib import Path
 import numpy as np
 import pygame
 
-from ascii_engine.compositing import add_weighted_glow, downsample_blur
+from ascii_engine.compositing import add_weighted_glow, attenuate_history, downsample_blur, merge_history
 from ascii_engine.glyphs import GridMetrics, blit_palettized_glyphs, build_grayscale_atlas
 
 CREDIT = "@dwcminh.ascii"
@@ -515,8 +515,8 @@ class Renderer:
         self.last_t = t
         col = g.col * (g.char > 0)[..., None]
         # trails: moving letters fade out behind them; the solid heart stays crisp
-        self.trail.fill((int(0.45 * 255),) * 3, special_flags=pygame.BLEND_MULT)
-        self.trail.blit(self.tinted(col * g.moving[..., None], self.moving_s), (0, 0), special_flags=pygame.BLEND_MAX)
+        attenuate_history(self.trail, 0.45)
+        merge_history(self.trail, self.tinted(col * g.moving[..., None], self.moving_s))
         self.out.blit(self.trail, (0, 0))
         self.out.blit(self.tinted(col * ~g.moving[..., None], self.still_s), (0, 0), special_flags=pygame.BLEND_MAX)
         for x, y, reach, strength in rays:
