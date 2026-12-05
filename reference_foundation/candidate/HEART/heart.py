@@ -129,7 +129,7 @@ COLS, ROWS = 88, 74                             # 792 x 1036 px
 
 
 class Renderer:
-    def __init__(self, cols=COLS, rows=ROWS, cw=CW, ch=CH, font_px=FONT_PX, hud_px=15, hint=True):
+    def __init__(self, cols=COLS, rows=ROWS, cw=CW, ch=CH, font_px=FONT_PX, hud_px=15, hint=True, *, show_diagnostics=True):
         pygame.font.init()
         self.cols, self.rows, self.cw, self.ch = cols, rows, cw, ch
         grid = GridMetrics(cols, rows, cw, ch)
@@ -146,6 +146,7 @@ class Renderer:
         self.tint = pygame.Surface((cols, rows))
         self.moving_s, self.still_s = pygame.Surface((w, h)), pygame.Surface((w, h))
         self.hint = hint
+        self.show_diagnostics = show_diagnostics
         self.last_t = None
         self.small = pygame.font.SysFont(MONO, hud_px)
         self.hud_gap = int(hud_px * 1.45)
@@ -493,6 +494,8 @@ class Renderer:
         eq = self.equation
         y = 0.792 * self.h
         self.out.blit(eq, (round((self.w - eq.get_width()) / 2), round(y)))
+        if not self.show_diagnostics:
+            return
         hot = float(np.clip(1 - (t - T_LOCK) / 0.6, 0, 1)) if t >= T_LOCK else 0.0
         c = K_C + (np.array([255, 250, 245]) - K_C) * hot
         c = tuple(int(v) for v in c)
@@ -520,6 +523,8 @@ class Renderer:
             self.rays(x, y, reach, strength)
         self.draw_equation(t, info["k"])
         self.glow(self.out)
+        if not self.show_diagnostics:
+            return self.out
 
         # HUD: credit and counts at the bottom left, the clock at the top right
         lines = [f"k {info['k']:6.2f}    waves {info['k'] * R3 / np.pi:4.1f}    samples {info['samples']}",

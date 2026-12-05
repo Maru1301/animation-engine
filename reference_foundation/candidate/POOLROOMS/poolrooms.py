@@ -336,7 +336,7 @@ def pillar_pictures():
 
 
 class Renderer:
-    def __init__(self, cols=COLS, rows=ROWS, cw=CW, ch=CH, font_px=FONT_PX, hud_px=15, hint=True):
+    def __init__(self, cols=COLS, rows=ROWS, cw=CW, ch=CH, font_px=FONT_PX, hud_px=15, hint=True, *, show_diagnostics=True):
         self.cols, self.rows, self.cw, self.ch = cols, rows, cw, ch
         grid = GridMetrics(cols, rows, cw, ch)
         self.w, self.h = w, h = grid.canvas_size
@@ -350,6 +350,7 @@ class Renderer:
         self.small = pygame.font.SysFont(MONO, hud_px)
         self.hud_gap = int(hud_px * 1.45)
         self.hint = hint
+        self.show_diagnostics = show_diagnostics
         self.hash = np.random.default_rng(1).integers(0, 9973, (rows, cols))
         self.tinted = {}
         d = np.hypot(*np.meshgrid(np.linspace(-1, 1, 64), np.linspace(-1, 1, 64)))
@@ -1012,6 +1013,8 @@ class Renderer:
         self.out.fill((int(255 * GROUND),) * 3, special_flags=pygame.BLEND_MULT)
         self.out.blit(self.art, (0, 0), special_flags=pygame.BLEND_ADD)
         self.bloom(self.out)
+        if not self.show_diagnostics:
+            return self.out
         lamps = len(self.lamp_cells)
         stars = len(self.stars[0][0])
         rings = sum(1 for age, _, _ in drops(t) if age < RING_LIFE)

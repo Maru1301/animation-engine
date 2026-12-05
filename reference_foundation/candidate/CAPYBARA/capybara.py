@@ -1259,7 +1259,7 @@ TRAIL = 0.45                                    # how much of the last frame sta
 
 
 class Renderer:
-    def __init__(self, cols=COLS, rows=ROWS, cw=CW, ch=CH, font_px=FONT_PX, hud_px=15, hint=True):
+    def __init__(self, cols=COLS, rows=ROWS, cw=CW, ch=CH, font_px=FONT_PX, hud_px=15, hint=True, *, show_diagnostics=True):
         self.cols, self.rows, self.cw, self.ch = cols, rows, cw, ch
         grid = GridMetrics(cols, rows, cw, ch)
         self.w, self.h = grid.canvas_size
@@ -1271,6 +1271,7 @@ class Renderer:
         self.small = pygame.font.SysFont(MONO, hud_px)
         self.hud_gap = int(hud_px * 1.45)
         self.hint = hint
+        self.show_diagnostics = show_diagnostics
         self.last_t = None
 
     def glow(self, src):
@@ -1294,6 +1295,8 @@ class Renderer:
         self.out.fill((0, 0, 0))
         self.out.blit(self.trail, (0, 0))
         self.glow(self.out)
+        if not self.show_diagnostics:
+            return self.out
         lines = [f"bobs {info['bobs']:>2}    oranges {info['oranges']}    yuzu {info['yuzu']}    leaves {info['leaves']:>2}"
                  f"    snow {info['snow']:>3}    sparks {info['sparks']:>3}",
                  f"letters {info['letters']:,}"]

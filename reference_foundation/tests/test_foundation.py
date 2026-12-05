@@ -76,21 +76,55 @@ class FoundationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "nested"
             renderer = SimpleNamespace(draw=lambda _: pygame.Surface((4, 3)))
-            artwork = SimpleNamespace(COLS=2, ROWS=1, CW=2, CH=3, Renderer=lambda: renderer)
+            artwork = SimpleNamespace(COLS=2, ROWS=1, CW=2, CH=3, Renderer=Mock(return_value=renderer))
             encoder = Mock(side_effect=lambda frames, path, **settings: {"frames": len(list(frames))})
             args = ["launcher", "universe", "export", "--seconds", "0.1",
                     "--output-dir", str(output), "--ffmpeg", "custom-ffmpeg"]
             with (patch("sys.argv", args), patch.dict(os.environ),
                   patch.object(launcher, "init_headless"),
-                  patch.object(launcher, "load_artwork", return_value=artwork),
+                  patch.object(launcher, "load_artwork", return_value=artwork) as load,
                   patch.object(launcher, "encode_video", encoder),
                   contextlib.redirect_stdout(io.StringIO()) as report):
                 launcher.main()
+            load.assert_called_once_with("UNIVERSE", launcher.CANDIDATE)
+            artwork.Renderer.assert_called_once_with(show_diagnostics=False)
             self.assertTrue(output.is_dir())
             self.assertEqual(encoder.call_args.args[1], output / "universe.mp4")
             self.assertEqual(encoder.call_args.kwargs,
                              {"width": 4, "height": 3, "fps": 30, "ffmpeg": "custom-ffmpeg"})
             self.assertIn('"frames": 3', report.getvalue())
+
+    def test_production_skips_debug_layers_for_every_candidate(self):
+        with patch.dict(os.environ, SDL_VIDEODRIVER="dummy"):
+            launcher.init_headless()
+            self.addCleanup(pygame.quit)
+            for name in launcher.ARTWORKS:
+                with self.subTest(artwork=name):
+                    artwork = launcher.load_artwork(name, launcher.CANDIDATE)
+                    production = launcher.create_renderer(artwork, show_diagnostics=False)
+                    production.small = Mock(wraps=production.small)
+                    if name == "HEART":
+                        production.k_up = Mock(wraps=production.k_up)
+                    method = "bloom" if name == "POOLROOMS" else "glow"
+                    glow = getattr(production, method)
+                    composited = []
+
+                    def capture(*args):
+                        glow(*args)
+                        composited.append(pygame.image.tobytes(production.out, "RGB"))
+
+                    with patch.object(production, method, side_effect=capture):
+                        clean = production.draw(9.0)
+                    self.assertEqual([pygame.image.tobytes(clean, "RGB")], composited)
+                    production.small.render.assert_not_called()
+                    if name == "HEART":
+                        production.k_up.render.assert_not_called()
+                    development = launcher.create_renderer(artwork)
+                    development.small = Mock(wraps=development.small)
+                    development.draw(9.0)
+                    labels = [call.args[0] for call in development.small.render.call_args_list]
+                    self.assertIn(artwork.CREDIT, labels)
+                    self.assertTrue(any("t 09.00s" in label for label in labels))
 
     def test_original_and_adapted_window_draw_exactly_the_same_first_frames(self):
         # Fixed clock and desktop geometry. Exercise the original main, adapter loop, and

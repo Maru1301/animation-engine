@@ -8,4 +8,4 @@ Run the candidate through the launcher from the repository root.
 python -m reference_foundation.launcher BETTA-FISH window --candidate
 ```
 
-R2.2 changes only the character dimensions, glyph atlas and raster operations listed in the milestone report. The candidate scripts retain scene-specific code and on-screen credits. [Extraction report](../../docs/v2/r2.2-glyph-infrastructure.md)
+The launcher defaults to production presentation. Add `--dev` to show the status overlays and original on-screen credit. Running the candidate script's own entry point uses its development presentation. [Launcher modes](../../docs/v2/reference-foundation.md#run-an-artwork)

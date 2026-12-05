@@ -34,8 +34,10 @@ def load_artwork(name, root=UPSTREAM):
     return module
 
 
-def create_renderer(artwork):
-    return artwork.Renderer()
+def create_renderer(artwork, *, show_diagnostics=True):
+    if show_diagnostics:
+        return artwork.Renderer()
+    return artwork.Renderer(show_diagnostics=False)
 
 
 def advance(artwork, timestamp, delta):
@@ -54,9 +56,9 @@ def init_headless():
     pygame.display.set_mode((1, 1))
 
 
-def play(name, artwork, output):
+def play(name, artwork, output, *, show_diagnostics=True):
     pygame.init()
-    renderer = create_renderer(artwork)
+    renderer = create_renderer(artwork, show_diagnostics=show_diagnostics)
     native = (artwork.COLS * artwork.CW, artwork.ROWS * artwork.CH)
     size = artwork.window_size(*native) if name == "HEART" else artwork.window_size()
     window = pygame.display.set_mode(size)
@@ -80,8 +82,9 @@ def play(name, artwork, output):
                 timestamp = 0.0
             if event.key == pygame.K_c and name == "BETTA-FISH":
                 artwork.COLOUR_CHANGE = not artwork.COLOUR_CHANGE
-                mode = "on" if artwork.COLOUR_CHANGE else "off"
-                pygame.display.set_caption(f"{title} · colours {mode}")
+                if show_diagnostics:
+                    mode = "on" if artwork.COLOUR_CHANGE else "off"
+                    pygame.display.set_caption(f"{title} · colours {mode}")
             if event.key == pygame.K_s:
                 save_surface(frame, output / f"{name.lower()}-{time.time_ns()}.png")
         delta = clock.tick(FPS) / 1000
@@ -116,7 +119,10 @@ def parse_args(argv=None):
     parser.add_argument("--time", type=float, default=6.0, help="Timestamp for screenshot")
     parser.add_argument("--seconds", type=float, help="Export length from the start")
     parser.add_argument("--ffmpeg", default="ffmpeg")
-    parser.add_argument("--candidate", action="store_true", help="Run the extracted implementation")
+    sources = parser.add_mutually_exclusive_group()
+    sources.add_argument("--candidate", action="store_true", help="Use the extracted implementation (default)")
+    sources.add_argument("--oracle", action="store_true", help="Use the untouched reference with its original HUD")
+    parser.add_argument("--dev", action="store_true", help="Show the author credit, clock, and status overlays")
     args = parser.parse_args(argv)
     if not math.isfinite(args.time) or args.time < 0:
         parser.error("--time must be finite and nonnegative")
@@ -132,14 +138,16 @@ def main():
         os.environ["SDL_VIDEODRIVER"] = "dummy"
         init_headless()
     try:
-        artwork = load_artwork(args.artwork, CANDIDATE) if args.candidate else load_artwork(args.artwork)
+        artwork = load_artwork(args.artwork, UPSTREAM if args.oracle else CANDIDATE)
+        show_diagnostics = args.dev or args.oracle
         slug = args.artwork.lower()
         if args.action == "window":
-            play(args.artwork, artwork, args.output_dir)
+            play(args.artwork, artwork, args.output_dir, show_diagnostics=show_diagnostics)
         elif args.action == "screenshot":
-            screenshot(create_renderer(artwork), args.time, args.output_dir / f"{slug}-{args.time:g}s.png")
+            renderer = create_renderer(artwork, show_diagnostics=show_diagnostics)
+            screenshot(renderer, args.time, args.output_dir / f"{slug}-{args.time:g}s.png")
         else:
-            renderer = create_renderer(artwork)
+            renderer = create_renderer(artwork, show_diagnostics=show_diagnostics)
             duration = args.seconds if args.seconds is not None else getattr(
                 artwork, "LOOP", REVIEW_END.get(args.artwork))
             timestamp = 0.0

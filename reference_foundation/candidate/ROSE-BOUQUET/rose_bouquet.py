@@ -879,7 +879,7 @@ def glyph_atlas(cw, ch, font_px):
 
 
 class Renderer:
-    def __init__(self, cols=COLS, rows=ROWS, cw=CW, ch=CH, font_px=FONT_PX, hud_px=15, hint=True):
+    def __init__(self, cols=COLS, rows=ROWS, cw=CW, ch=CH, font_px=FONT_PX, hud_px=15, hint=True, *, show_diagnostics=True):
         self.cols, self.rows, self.cw, self.ch = cols, rows, cw, ch
         grid = GridMetrics(cols, rows, cw, ch)
         self.w, self.h = grid.canvas_size
@@ -893,6 +893,7 @@ class Renderer:
         self.big = pygame.font.SysFont(MONO, message_px(self.w))           # the message, bigger than the grid
         self.hud_gap = int(hud_px * 1.45)
         self.hint = hint
+        self.show_diagnostics = show_diagnostics
         self.last_t = None
 
     def glow(self, src):
@@ -927,6 +928,8 @@ class Renderer:
                 g = self.big.render(letter, True, tuple(int(255 * v) for v in rgb))
                 self.out.blit(g, (int(x - g.get_width() / 2), int(m["y"] - g.get_height() / 2)))
         self.glow(self.out)
+        if not self.show_diagnostics:
+            return self.out
         first = (f"growing {info['grown'] * 100:5.1f}%" if info["grown"] < 1
                  else f"roses open {info['open']:>2}/{N_ROSES}      petals falling {info['falling']:>2}")
         lines = [first, f"letters {info['letters']:,}"]

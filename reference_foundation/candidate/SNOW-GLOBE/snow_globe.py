@@ -1150,7 +1150,7 @@ DIM, ACCENT, SIGN = (100, 110, 132), (150, 210, 255), (176, 184, 210)
 
 
 class Renderer:
-    def __init__(self, cols=COLS, rows=ROWS, cw=CW, ch=CH, font_px=FONT_PX, hud_px=15, hint=True):
+    def __init__(self, cols=COLS, rows=ROWS, cw=CW, ch=CH, font_px=FONT_PX, hud_px=15, hint=True, *, show_diagnostics=True):
         self.cols, self.rows, self.cw, self.ch = cols, rows, cw, ch
         grid = GridMetrics(cols, rows, cw, ch)
         self.w, self.h = grid.canvas_size
@@ -1162,6 +1162,7 @@ class Renderer:
         self.big = pygame.font.SysFont(MONO, int(font_px * 1.4))
         self.hud_gap = int(hud_px * 1.45)
         self.hint = hint
+        self.show_diagnostics = show_diagnostics
 
     def glow(self):
         # a tight glow and a wide one; the wide one is made from the tight one
@@ -1188,6 +1189,8 @@ class Renderer:
         self.out.fill((4, 6, 12))
         self.out.blit(self.art, (0, 0), special_flags=pygame.BLEND_ADD)
         self.glow()
+        if not self.show_diagnostics:
+            return self.out
         lines = [f"rotation {info['deg']:06.2f}°      lights {info['lights']:>3}      snowflakes {info['flakes']:>4}",
                  f"letters {info['letters']:,}"]
         if self.hint:
