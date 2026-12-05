@@ -5,7 +5,7 @@ from pathlib import Path
 import tempfile
 from types import SimpleNamespace
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from reference_foundation import launcher, regression
 
@@ -70,6 +70,26 @@ class FoundationTests(unittest.TestCase):
             self.assertEqual(seen, [0, 1/30, 2/30, .081])
             self.assertEqual(pygame.image.load(image).get_size(), (4, 3))
 
+    def test_launcher_export_keeps_existing_flags_and_uses_native_rgb_frames(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "nested"
+            renderer = SimpleNamespace(draw=lambda _: pygame.Surface((4, 3)))
+            artwork = SimpleNamespace(COLS=2, ROWS=1, CW=2, CH=3, Renderer=lambda: renderer)
+            encoder = Mock(side_effect=lambda frames, path, **settings: {"frames": len(list(frames))})
+            args = ["launcher", "universe", "export", "--seconds", "0.1",
+                    "--output-dir", str(output), "--ffmpeg", "custom-ffmpeg"]
+            with (patch("sys.argv", args), patch.dict(os.environ),
+                  patch.object(launcher, "init_headless"),
+                  patch.object(launcher, "load_artwork", return_value=artwork),
+                  patch.object(launcher, "encode_video", encoder),
+                  contextlib.redirect_stdout(io.StringIO()) as report):
+                launcher.main()
+            self.assertTrue(output.is_dir())
+            self.assertEqual(encoder.call_args.args[1], output / "universe.mp4")
+            self.assertEqual(encoder.call_args.kwargs,
+                             {"width": 4, "height": 3, "fps": 30, "ffmpeg": "custom-ffmpeg"})
+            self.assertIn('"frames": 3', report.getvalue())
+
     def test_original_and_adapted_window_draw_exactly_the_same_first_frames(self):
         # Fixed clock and desktop geometry. Exercise the original main, adapter loop, and
         # adapter screenshot control using SDL's in-memory display.
@@ -78,11 +98,11 @@ class FoundationTests(unittest.TestCase):
                 with self.subTest(artwork=name), tempfile.TemporaryDirectory() as directory:
                     output = Path(directory)
 
-                    def play_window(run, screenshot=False):
+                    def play_window(run):
                         seen = []
 
                         def events():
-                            if len(seen) == 1 and screenshot:
+                            if len(seen) == 1:
                                 return [pygame.event.Event(pygame.KEYDOWN, key=pygame.K_s)]
                             if len(seen) == 2:
                                 return [pygame.event.Event(pygame.QUIT)]
@@ -102,13 +122,17 @@ class FoundationTests(unittest.TestCase):
 
                     original = launcher.load_artwork(name)
                     adapted = launcher.load_artwork(name)
-                    upstream_frames = play_window(original.main)
-                    adapter_frames = play_window(lambda: launcher.play(name, adapted, output), screenshot=True)
+                    original_capture = []
+                    with patch.object(pygame.image, "save", side_effect=lambda image, _: original_capture.append(
+                            pygame.image.tobytes(image, "RGB"))):
+                        upstream_frames = play_window(original.main)
+                    adapter_frames = play_window(lambda: launcher.play(name, adapted, output))
                     self.assertEqual(len(upstream_frames), 2)
                     self.assertEqual(upstream_frames, adapter_frames)
                     image, = output.glob("*.png")
-                    self.assertEqual(pygame.image.load(image).get_size(),
-                                     (original.COLS*original.CW, original.ROWS*original.CH))
+                    native = pygame.image.load(image)
+                    self.assertEqual(native.get_size(), (original.COLS*original.CW, original.ROWS*original.CH))
+                    self.assertEqual([pygame.image.tobytes(native, "RGB")], original_capture)
 
 
 if __name__ == "__main__":

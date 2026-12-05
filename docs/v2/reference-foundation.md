@@ -31,17 +31,20 @@ Use any of these names with any action. The second column also gives the entry p
 
 In the launcher window, Space pauses, R restarts, S saves the current native-size surface, and Esc exits. Betta also uses C for its original color toggle. Use `--output-dir` to place captures outside the repository during local review. The screenshot action evaluates from time zero at 30 FPS to preserve accumulated trails and adds the exact requested timestamp when it falls between ticks. Export defaults to one cycle for the seven looping pieces and to review lengths of 20 s for Eiffel Tower and 24 s for Snow Globe. Use `--seconds` to specify another export length or `--ffmpeg` for an explicit executable. H.264 output can add one pixel of padding on odd dimensions. [Launcher](../../reference_foundation/launcher.py)
 
+R2.1 moves the file writers into the artwork-independent `ascii_engine.output` package. Timestamped CLI screenshots still replace the same destination when repeated. Window captures use unique names, and MP4 export replaces the old file only after successful full decoding and stream verification. Odd dimensions are padded at the right or bottom. [R2.1 output infrastructure](r2.1-output-infrastructure.md)
+
 ## Reproduce and test
 
 ```powershell
 git clone https://github.com/dwcminh/ascii-art.git ../ascii-art-r11
 git -C ../ascii-art-r11 checkout --detach be7ed4f59ac7ddd52b300139ce182c2d853de380
 python -m reference_foundation.regression ../ascii-art-r11 --output-dir output/reference-foundation
+python -m unittest discover -s ascii_engine/tests -v
 python -m unittest discover -s reference_foundation/tests -v
 python -m unittest discover -s experiments/v2/tests -v
 python -m unittest discover -s tests -q
 ```
 
-Use `--artwork ROSE-BOUQUET` with the regression command to verify a single piece. The physical display, refresh cadence, and cross-platform font equivalence require separate verification. The committed evidence uses the SDL dummy display with the native surface dimensions. [Regression strategy](visual-regression-strategy.md)
+Use `--artwork ROSE-BOUQUET` with the regression command to verify a single piece. The default regression destination is now `captures/v2/r2.1`. Use a separate `--output-dir` to keep reruns apart from review evidence. The physical display, refresh cadence, and cross-platform font equivalence require separate verification. The committed evidence uses the SDL dummy display with the native surface dimensions. [Regression strategy](visual-regression-strategy.md)
 
 Verification passed all 104 V1 tests, five standalone V2 tests, and six foundation tests. The foundation suite includes startup pixel parity and screenshot capture for all nine artwork windows using a fixed clock. The separate phased regression completed all nine native pipelines and decoded every evidence clip. [Regression and timing results](reference-visual-baselines.md#regression-and-performance-results)

@@ -13,8 +13,10 @@ from time import perf_counter_ns
 import numpy as np
 from PIL import Image, ImageDraw, ImageOps, __version__ as PILLOW
 
+from ascii_engine.output import encode_video, write_png
+
 from .launcher import (
-    ARTWORKS, FPS, MANIFEST, UPSTREAM, advance, create_renderer, encode,
+    ARTWORKS, FPS, MANIFEST, UPSTREAM, advance, create_renderer,
     init_headless, load_artwork, pygame,
 )
 
@@ -192,10 +194,13 @@ def capture(name, upstream, output, ffmpeg):
                 if tick == preroll + (CLIP_TICKS//2 - (1 if label == "Loop boundary" else 0)):
                     images = [Image.frombytes("RGB", size, frame) for frame in pixels]
                     filename = f"phase-{window}.png"
-                    images[0].save(output / filename)
+                    write_png(pixels[0], output / filename, width=size[0], height=size[1], overwrite=True)
+                    with Image.open(output / filename) as saved:
+                        if saved.mode != "RGB" or saved.size != size or saved.tobytes() != pixels[0]:
+                            raise RuntimeError(f"{name} {filename}: PNG changed RGB pixels")
                     stills.append({"file": filename, "label": label, "time": timestamp,
                                    "motion_frame": motion_frame, "rgb_sha256": sha256(pixels[0]),
-                                   "color": metrics(images[0])})
+                                   "png_rgb_exact": True, "color": metrics(images[0])})
                     for variant, image in zip(VARIANTS, images):
                         tiles.append((f"{variant} | {timestamp:.2f}s", image))
                         if window == 3:
@@ -207,7 +212,8 @@ def capture(name, upstream, output, ffmpeg):
                     motion_frame += 1
 
     video = output / "motion.mp4"
-    report["video"] = encode(compare_windows(), size, video, ffmpeg)
+    report["video"] = encode_video(compare_windows(), video, width=size[0], height=size[1], fps=FPS,
+                                   ffmpeg=ffmpeg)
     report["stills"] = stills
     report["draw_benchmark"] = measure(factories, windows[2][1][-30:])
     save_sheet(tiles, (240, 315), 3, output / "comparison.jpg")
@@ -222,7 +228,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("upstream", type=Path)
     parser.add_argument("--artwork", type=str.upper, choices=tuple(ARTWORKS))
-    parser.add_argument("--output-dir", type=Path, default=Path("captures/v2/reference-foundation"))
+    parser.add_argument("--output-dir", type=Path, default=Path("captures/v2/r2.1"))
     parser.add_argument("--ffmpeg", default="ffmpeg")
     args = parser.parse_args()
     verify_inputs(args.upstream)

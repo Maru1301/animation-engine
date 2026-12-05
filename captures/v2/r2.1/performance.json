@@ -1,0 +1,113 @@
+{
+  "baseline": "f2bd413996efadb1d566abed9ac791f35646aad7",
+  "artworks": {
+    "ROSE-BOUQUET": {
+      "canvas": [
+        791,
+        1050
+      ],
+      "frames_per_export": 16,
+      "repeats": 5,
+      "p50_p95": {
+        "R1.1": {
+          "draw_ms": [
+            29.086,
+            38.466
+          ],
+          "rgb_conversion_ms": [
+            2.002,
+            2.419
+          ],
+          "screenshot_ms": [
+            70.601,
+            75.405
+          ],
+          "encode_buffered_ms": [
+            195.0,
+            206.4
+          ],
+          "export_with_decode_ms": [
+            761.683,
+            798.387
+          ]
+        },
+        "R2.1": {
+          "draw_ms": [
+            29.383,
+            36.73
+          ],
+          "rgb_conversion_ms": [
+            2.053,
+            2.551
+          ],
+          "screenshot_ms": [
+            41.816,
+            55.107
+          ],
+          "encode_buffered_ms": [
+            196.0,
+            204.2
+          ],
+          "export_with_decode_ms": [
+            798.072,
+            814.948
+          ]
+        }
+      }
+    },
+    "UNIVERSE": {
+      "canvas": [
+        792,
+        1036
+      ],
+      "frames_per_export": 16,
+      "repeats": 5,
+      "p50_p95": {
+        "R1.1": {
+          "draw_ms": [
+            22.506,
+            27.587
+          ],
+          "rgb_conversion_ms": [
+            2.082,
+            2.639
+          ],
+          "screenshot_ms": [
+            52.636,
+            54.756
+          ],
+          "encode_buffered_ms": [
+            191.0,
+            200.6
+          ],
+          "export_with_decode_ms": [
+            646.925,
+            670.08
+          ]
+        },
+        "R2.1": {
+          "draw_ms": [
+            22.165,
+            27.356
+          ],
+          "rgb_conversion_ms": [
+            2.037,
+            2.403
+          ],
+          "screenshot_ms": [
+            34.038,
+            38.515
+          ],
+          "encode_buffered_ms": [
+            192.0,
+            205.4
+          ],
+          "export_with_decode_ms": [
+            619.566,
+            698.929
+          ]
+        }
+      }
+    }
+  }
+}

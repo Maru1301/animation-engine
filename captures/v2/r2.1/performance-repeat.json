@@ -1,0 +1,129 @@
+{
+  "baseline": "f2bd413996efadb1d566abed9ac791f35646aad7",
+  "artworks": {
+    "ROSE-BOUQUET": {
+      "canvas": [
+        791,
+        1050
+      ],
+      "frames_per_export": 16,
+      "repeats": 5,
+      "p50_p95": {
+        "R1.1": {
+          "draw_ms": [
+            27.037,
+            32.975
+          ],
+          "rgb_conversion_ms": [
+            1.769,
+            2.417
+          ],
+          "screenshot_ms": [
+            67.424,
+            72.969
+          ],
+          "encode_buffered_ms": [
+            191.0,
+            191.8
+          ],
+          "verify_and_finalize_buffered_ms": [
+            86.592,
+            91.748
+          ],
+          "export_with_decode_ms": [
+            706.011,
+            747.846
+          ]
+        },
+        "R2.1": {
+          "draw_ms": [
+            26.569,
+            32.48
+          ],
+          "rgb_conversion_ms": [
+            1.757,
+            2.2
+          ],
+          "screenshot_ms": [
+            40.343,
+            50.534
+          ],
+          "encode_buffered_ms": [
+            189.0,
+            207.8
+          ],
+          "verify_and_finalize_buffered_ms": [
+            88.457,
+            92.96
+          ],
+          "export_with_decode_ms": [
+            702.637,
+            753.732
+          ]
+        }
+      }
+    },
+    "UNIVERSE": {
+      "canvas": [
+        792,
+        1036
+      ],
+      "frames_per_export": 16,
+      "repeats": 5,
+      "p50_p95": {
+        "R1.1": {
+          "draw_ms": [
+            19.84,
+            22.96
+          ],
+          "rgb_conversion_ms": [
+            1.788,
+            2.282
+          ],
+          "screenshot_ms": [
+            49.501,
+            51.775
+          ],
+          "encode_buffered_ms": [
+            192.0,
+            193.6
+          ],
+          "verify_and_finalize_buffered_ms": [
+            67.481,
+            68.91
+          ],
+          "export_with_decode_ms": [
+            566.944,
+            609.122
+          ]
+        },
+        "R2.1": {
+          "draw_ms": [
+            19.868,
+            22.684
+          ],
+          "rgb_conversion_ms": [
+            1.761,
+            2.157
+          ],
+          "screenshot_ms": [
+            30.96,
+            33.895
+          ],
+          "encode_buffered_ms": [
+            186.0,
+            200.8
+          ],
+          "verify_and_finalize_buffered_ms": [
+            68.317,
+            81.247
+          ],
+          "export_with_decode_ms": [
+            584.714,
+            603.072
+          ]
+        }
+      }
+    }
+  }
+}

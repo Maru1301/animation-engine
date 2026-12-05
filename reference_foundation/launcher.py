@@ -6,8 +6,9 @@ import json
 import math
 import os
 from pathlib import Path
-import subprocess
 import time
+
+from ascii_engine.output import encode_video, write_png
 
 os.environ.setdefault("PYGAME_HIDE_SUPPORT_PROMPT", "1")
 import pygame
@@ -81,7 +82,7 @@ def play(name, artwork, output):
                 mode = "on" if artwork.COLOUR_CHANGE else "off"
                 pygame.display.set_caption(f"{title} · colours {mode}")
             if event.key == pygame.K_s:
-                pygame.image.save(frame, output / f"{name.lower()}-{time.time_ns()}.png")
+                save_surface(frame, output / f"{name.lower()}-{time.time_ns()}.png")
         delta = clock.tick(FPS) / 1000
         if not paused:
             timestamp = advance(artwork, timestamp, min(delta, 1 / 15))
@@ -97,41 +98,13 @@ def screenshot(renderer, timestamp, path):
         frame = renderer.draw(tick / FPS)
     if last_tick / FPS < timestamp:
         frame = renderer.draw(timestamp)
-    pygame.image.save(frame, path)
+    save_surface(frame, path, overwrite=True)
 
 
-def encode(frames, size, path, ffmpeg):
-    """Encode a stream of native RGB frames and check its full decode."""
-    width, height = size
-    command = [ffmpeg, "-hide_banner", "-loglevel", "error", "-y",
-               "-f", "rawvideo", "-pixel_format", "rgb24", "-video_size", f"{width}x{height}",
-               "-framerate", str(FPS), "-i", "pipe:0", "-an",
-               "-vf", "pad=ceil(iw/2)*2:ceil(ih/2)*2",
-               "-c:v", "libx264", "-preset", "fast", "-crf", "18", "-pix_fmt", "yuv420p",
-               str(path)]
-    began = time.perf_counter()
-    count = 0
-    with subprocess.Popen(command, stdin=subprocess.PIPE) as process:
-        try:
-            for frame in frames:
-                process.stdin.write(frame)
-                count += 1
-        finally:
-            process.stdin.close()
-        if process.wait():
-            raise RuntimeError(f"FFmpeg encoding failed for {path}")
-    encode_seconds = time.perf_counter() - began
-    result = subprocess.run(
-        [ffmpeg, "-hide_banner", "-v", "error", "-xerror", "-i", str(path),
-         "-an", "-progress", "pipe:1", "-f", "null", "-"],
-        capture_output=True, text=True, check=True,
-    )
-    decoded = [int(line.partition("=")[2]) for line in result.stdout.splitlines()
-               if line.startswith("frame=")]
-    if not decoded or not count or decoded[-1] != count:
-        raise RuntimeError(f"Expected {count} decoded frames for {path}, got {decoded[-1:]}")
-    return {"frames": count, "fps": FPS, "canvas": [width + width % 2, height + height % 2],
-            "encode_pipeline_seconds": round(encode_seconds, 3)}
+def save_surface(frame, path, *, overwrite=False):
+    width, height = frame.get_size()
+    return write_png(pygame.image.tobytes(frame, "RGB"), path, width=width, height=height,
+                     overwrite=overwrite)
 
 
 def parse_args(argv=None):
@@ -175,8 +148,10 @@ def main():
                     yield pygame.image.tobytes(renderer.draw(timestamp), "RGB")
                     timestamp = advance(artwork, timestamp, 1 / FPS)
 
-            size = (artwork.COLS * artwork.CW, artwork.ROWS * artwork.CH)
-            print(json.dumps(encode(frames(), size, args.output_dir / f"{slug}.mp4", args.ffmpeg), indent=2))
+            width, height = artwork.COLS * artwork.CW, artwork.ROWS * artwork.CH
+            report = encode_video(frames(), args.output_dir / f"{slug}.mp4",
+                                  width=width, height=height, fps=FPS, ffmpeg=args.ffmpeg)
+            print(json.dumps(report, indent=2))
     finally:
         pygame.quit()
 

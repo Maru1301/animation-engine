@@ -10,4 +10,10 @@
 | R5 · SDK | Stabilize documented interfaces, presets, packaging, and authoring utilities. | Multiple successful artworks and independent authoring validation. |
 | R6 · Production readiness | Optimize measured bottlenecks and add justified backends and tooling. | Appearance holds and actual stage and playback measurements meet agreed targets. |
 
-This branch executes R0 and R1. The owner selects what proceeds after reviewing the Rose package.
+The table above records the original visual-first plan. The approved reference-first track runs on `engine-v2-reference` and uses pinned artwork output as its visual contract.
+
+| Reference-first milestone | Work | Gate |
+| --- | --- | --- |
+| [R1.1](reference-foundation.md) | Import all nine credited reference programs and establish the visual oracle. | Approved reference foundation. |
+| [R2.1](r2.1-output-infrastructure.md) | Share PNG and FFmpeg output for already rendered RGB frames. | Preserve the import and exact RGB, verify every PNG and clip, and review stage timings. |
+| R2.2 | Evaluate extracting glyph-atlas construction from matching RGB callers. | Owner review of R2.1 first, then exact atlas and rendered-frame comparisons for candidate callers. |
