@@ -27,6 +27,7 @@ from pathlib import Path
 import numpy as np
 import pygame
 
+from ascii_engine.camera import camera_basis, project_grid, transform_with_eye_offset
 from ascii_engine.compositing import add_weighted_glow, attenuate_history, downsample_blur, merge_history
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas, multiply_rgb_tint
 from ascii_engine.glyphs.selection import build_pool_table, coordinate_hash, phased_variants, quantize_pool
@@ -395,10 +396,7 @@ TAIL_GLITTER, BACK_GLITTER, BELLY_GLITTER = glitter((TAIL_A, TAIL_R), 1), glitte
 
 # camera: level with the fish, a long way back
 EYE_POS, TARGET = np.array([0.0, -0.25, 6.0]), np.array([0.0, 0.0, 0.0])
-FWD = unit(TARGET - EYE_POS)
-RIGHT = unit(np.cross(FWD, [0, 1.0, 0]))
-UP = np.cross(RIGHT, FWD)
-BASIS = np.stack([RIGHT, UP, FWD])                      # world -> camera axes
+BASIS = camera_basis(EYE_POS, TARGET, [0, 1.0, 0], 1e-12)
 EYE_CAM = BASIS @ EYE_POS
 ZOOM = 7.4
 VIEW = unit(EYE_POS - TARGET)
@@ -407,13 +405,11 @@ HALF = unit(KEY + VIEW)
 
 
 def to_cam(p):
-    return p @ BASIS.T - EYE_CAM
+    return transform_with_eye_offset(p, BASIS, EYE_CAM)
 
 
 def project_cam(cam, cols, rows, aspect):
-    z = cam[..., 2]
-    zz = np.maximum(z, 0.2)
-    return (0.5 + cam[..., 0] / zz * ZOOM * 0.5) * cols, (0.5 - cam[..., 1] / zz * ZOOM * 0.5 * aspect) * rows, z
+    return project_grid(cam, cols, rows, aspect, ZOOM, vertical_center=0.5, depth_floor=0.2)
 
 
 def scene(t, cols, rows, aspect):

@@ -1,0 +1,10 @@
+{
+  "points": 69732,
+  "dtype": "<f4",
+  "aspect": 0.7533333333333333,
+  "comparison": "authored height-relative projection vs project_grid with algebraically rescaled zoom",
+  "horizontal_values_different": 6740,
+  "vertical_values_different": 6538,
+  "integer_columns_different": 0,
+  "integer_rows_different": 0
+}

@@ -18,6 +18,7 @@ from pathlib import Path
 import numpy as np
 import pygame
 
+from ascii_engine.camera import project_grid, transform_with_eye_offset
 from ascii_engine.compositing import add_weighted_glow, attenuate_history, downsample_blur, merge_history
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas
 from ascii_engine.glyphs.selection import build_pool_table, coordinate_hash, phased_variants, quantize_pool
@@ -276,7 +277,7 @@ KEY = unit([-0.5, 0.55, 0.65])
 # AI models, no training on it, no having an AI rework it.
 
 # the tower does not move, so its camera-space points, shading and strokes are worked out once
-CAM_T = POS @ BASIS.T - EYE_CAM
+CAM_T = transform_with_eye_offset(POS, BASIS, EYE_CAM)
 DIFF = np.clip(N0 @ KEY, 0, 1)
 _tc = TAN @ BASIS.T
 STROKE = np.where(IS_LINE, np.where(np.hypot(_tc[:, 0], _tc[:, 1]) < 0.35, C("+"),
@@ -289,13 +290,11 @@ def street_cam(x, y, d):
 
 
 def project_cam(cam, cols, rows, aspect):
-    z = cam[..., 2]
-    zz = np.maximum(z, 1e-3)
-    return (0.5 + cam[..., 0] / zz * ZOOM * 0.5) * cols, (HORIZON - cam[..., 1] / zz * ZOOM * 0.5 * aspect) * rows, z
+    return project_grid(cam, cols, rows, aspect, ZOOM, vertical_center=HORIZON, depth_floor=1e-3)
 
 
 def project(p, cols, rows, aspect):
-    return project_cam(p @ BASIS.T - EYE_CAM, cols, rows, aspect)
+    return project_cam(transform_with_eye_offset(p, BASIS, EYE_CAM), cols, rows, aspect)
 
 
 def lit_level(h, t):
@@ -323,7 +322,7 @@ def tower_at(t):
     if t < APPEAR_MAX + FLASH:
         swell = 1 + 0.25 * np.clip(1 - age / FLASH, 0, 1) ** 2
         grow = np.where(POP[vis], smooth(age / 0.25) * swell, 1.0)
-        cam = (CEN[vis] + OFF[vis] * grow[:, None]) @ BASIS.T - EYE_CAM
+        cam = transform_with_eye_offset((CEN[vis] + OFF[vis] * grow[:, None]), BASIS, EYE_CAM)
     else:
         cam = CAM_T[vis]
     diff, kind, glyph = DIFF[vis], KIND[vis], STROKE[vis].copy()

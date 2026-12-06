@@ -28,6 +28,7 @@ from pathlib import Path
 import numpy as np
 import pygame
 
+from ascii_engine.camera import transform_relative_to_eye
 from ascii_engine.compositing import add_weighted_glow, attenuate_history, downsample_blur, merge_history
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas, multiply_rgb_tint
 from ascii_engine.glyphs.selection import build_pool_table, phased_variants, quantize_pool
@@ -579,7 +580,7 @@ MOON_AT = moon_place()
 
 def project(p, eye, basis, lens, cols, rows, aspect):
     # world points -> screen cells (may be fractional) and depth
-    cam = (p - eye) @ basis.T
+    cam = transform_relative_to_eye(p, eye, basis)
     z = np.maximum(cam[..., 2], 1e-9)
     x, y = np.clip(cam[..., 0] / z / (lens * aspect), -1e6, 1e6), np.clip(cam[..., 1] / z / lens, -1e6, 1e6)
     return (x + 1) * 0.5 * cols, (1 - y) * 0.5 * rows, cam[..., 2]

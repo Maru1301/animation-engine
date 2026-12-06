@@ -23,6 +23,7 @@ from pathlib import Path
 import numpy as np
 import pygame
 
+from ascii_engine.camera import camera_basis, project_grid, transform_with_eye_offset
 from ascii_engine.compositing import add_weighted_glow, downsample_blur
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas, multiply_rgb_tint
 from ascii_engine.glyphs.selection import build_pool_table, coordinate_hash, phased_variants, quantize_pool
@@ -575,10 +576,8 @@ WARM_AT = np.flatnonzero(WARMTH > 0.01)
 
 # camera: a little above the globe, looking down into it
 EYE, TARGET = np.array([0.0, 0.65, 5.0]), np.array([0.0, -0.30, 0.0])
-FWD = unit(TARGET - EYE)
-RIGHT = unit(np.cross(FWD, [0, 1.0, 0]))
-UPC = np.cross(RIGHT, FWD)
-BASIS = np.stack([RIGHT, UPC, FWD])             # world -> camera axes
+BASIS = camera_basis(EYE, TARGET, [0, 1.0, 0], 1e-12)
+RIGHT = BASIS[0]
 EYE_CAM = BASIS @ EYE
 ZOOM = 3.5
 VIEW = unit(EYE - TARGET)
@@ -587,13 +586,11 @@ HALF = unit(KEY + VIEW)
 
 
 def to_cam(p):
-    return p @ BASIS.T - EYE_CAM
+    return transform_with_eye_offset(p, BASIS, EYE_CAM)
 
 
 def project_cam(cam, cols, rows, aspect):
-    z = cam[..., 2]
-    zz = np.maximum(z, 0.2)
-    return (0.5 + cam[..., 0] / zz * ZOOM * 0.5) * cols, (0.5 - cam[..., 1] / zz * ZOOM * 0.5 * aspect) * rows, z
+    return project_grid(cam, cols, rows, aspect, ZOOM, vertical_center=0.5, depth_floor=0.2)
 
 
 # the turntable, and the shake

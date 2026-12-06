@@ -27,6 +27,7 @@ from pathlib import Path
 import numpy as np
 import pygame
 
+from ascii_engine.camera import camera_basis, project_grid, transform_relative_to_eye
 from ascii_engine.compositing import add_weighted_glow, attenuate_history, downsample_blur, merge_history
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas, multiply_rgb_tint
 from ascii_engine.glyphs.selection import build_pool_table, phased_variants
@@ -885,16 +886,12 @@ def camera(t):
     el = 0.20 + 0.03 * q2
     az = 0.10 * np.sin(TAU * t / 26 + 0.8)
     eye = target + dist * np.array([np.sin(az) * np.cos(el), np.sin(el), np.cos(az) * np.cos(el)])
-    fwd = unit(target - eye)
-    right = unit(np.cross(fwd, [0, 1.0, 0]))
-    return eye, np.stack([right, np.cross(right, fwd), fwd])
+    return eye, camera_basis(eye, target, [0, 1.0, 0], 1e-12)
 
 
 def project(eye, basis, p, cols, rows, aspect):
-    c = (np.asarray(p, float) - eye) @ basis.T
-    z = c[..., 2]
-    zz = np.maximum(z, 0.2)
-    return (0.5 + c[..., 0] / zz * ZOOM * 0.5) * cols, (0.5 - c[..., 1] / zz * ZOOM * 0.5 * aspect) * rows, z
+    c = transform_relative_to_eye(np.asarray(p, float), eye, basis)
+    return project_grid(c, cols, rows, aspect, ZOOM, vertical_center=0.5, depth_floor=0.2)
 
 
 def strokes(p, eye, basis, axis):

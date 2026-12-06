@@ -17,6 +17,33 @@ pygame = launcher.pygame
 
 
 class FoundationTests(unittest.TestCase):
+    def test_spatial_candidates_invoke_proven_helpers(self):
+        from contextlib import ExitStack
+        from ascii_engine import camera
+
+        expected = {
+            "BETTA-FISH": ("camera_basis", "transform_with_eye_offset", "project_grid"),
+            "DUO-OWL": ("camera_basis", "transform_with_eye_offset", "project_grid"),
+            "EIFFEL-TOWER": ("transform_with_eye_offset", "project_grid"),
+            "CAPYBARA": ("camera_basis", "transform_relative_to_eye", "project_grid"),
+            "SNOW-GLOBE": ("camera_basis", "transform_with_eye_offset", "project_grid"),
+            "UNIVERSE": ("transform_relative_to_eye",),
+        }
+        names = ("camera_basis", "transform_with_eye_offset", "transform_relative_to_eye", "project_grid")
+        with patch.dict(os.environ, SDL_VIDEODRIVER="dummy", SDL_AUDIODRIVER="dummy"):
+            launcher.init_headless()
+            try:
+                for artwork_name in launcher.ARTWORKS:
+                    with self.subTest(artwork=artwork_name), ExitStack() as stack:
+                        observed = {name: stack.enter_context(patch.object(camera, name, wraps=getattr(camera, name)))
+                                    for name in names}
+                        candidate = launcher.load_artwork(artwork_name, launcher.CANDIDATE)
+                        candidate.Renderer().draw(6.0)
+                        self.assertEqual({name for name, mock in observed.items() if mock.called},
+                                         set(expected.get(artwork_name, ())))
+            finally:
+                pygame.quit()
+
     def test_candidates_build_selection_tables_once_and_execute_shared_operators(self):
         from ascii_engine.glyphs import selection
 

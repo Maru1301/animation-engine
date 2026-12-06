@@ -21,6 +21,7 @@ from pathlib import Path
 import numpy as np
 import pygame
 
+from ascii_engine.camera import camera_basis, project_grid, transform_with_eye_offset
 from ascii_engine.compositing import add_weighted_glow, attenuate_history, downsample_blur, merge_history
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas, multiply_rgb_tint
 from ascii_engine.glyphs.selection import build_pool_table, coordinate_hash, phased_variants, quantize_pool
@@ -298,10 +299,7 @@ CREASES = creases()
 
 # camera
 EYE_POS, TARGET = np.array([0.0, 0.42, 4.8]), np.array([0.0, 0.06, -0.05])
-FWD = unit(TARGET - EYE_POS)
-RIGHT = unit(np.cross(FWD, [0, 1.0, 0]))
-UP = np.cross(RIGHT, FWD)
-BASIS = np.stack([RIGHT, UP, FWD])                      # world -> camera axes
+BASIS = camera_basis(EYE_POS, TARGET, [0, 1.0, 0], 1e-9)
 EYE_CAM = BASIS @ EYE_POS
 ZOOM = 4.3
 VIEW = unit(EYE_POS - TARGET)
@@ -310,9 +308,7 @@ HALF = unit(KEY + VIEW)
 
 
 def project_cam(cam, cols, rows, aspect):
-    z = cam[..., 2]
-    zz = np.maximum(z, 0.2)
-    return (0.5 + cam[..., 0] / zz * ZOOM * 0.5) * cols, (0.5 - cam[..., 1] / zz * ZOOM * 0.5 * aspect) * rows, z
+    return project_grid(cam, cols, rows, aspect, ZOOM, vertical_center=0.5, depth_floor=0.2)
 
 
 def shake(t):
@@ -391,7 +387,7 @@ def scene(t):
     vis = np.flatnonzero((t >= APPEAR) & facing)
     age = t - APPEAR[vis]
     n = N0[vis]
-    cam = pose(POS[vis], GROUP[vis], t) @ M.T - EYE_CAM
+    cam = transform_with_eye_offset(pose(POS[vis], GROUP[vis], t), M, EYE_CAM)
     diff = np.clip(n @ (R.T @ KEY), 0, 1)
     spec = np.clip(n @ (R.T @ HALF), 0, 1) ** 24
     lum = 0.62 + 0.50 * diff + 0.50 * spec
@@ -449,14 +445,14 @@ def scene(t):
         keep = build_time(p[:, 1]) <= t
         if keep.sum() < 3:
             continue
-        pc = p[keep] @ M.T - EYE_CAM
+        pc = transform_with_eye_offset(p[keep], M, EYE_CAM)
         dx, dy = np.gradient(pc[:, 0] / pc[:, 2]), np.gradient(pc[:, 1] / pc[:, 2])
         P.append(pc)
         L.append(np.full(len(pc), 1.0))
         RGBs.append(np.tile(colour, (len(pc), 1)))
         PRT.append(np.full(len(pc), prt))
         G.append(slope_char(dx, dy))
-    wink_at = on_face(1 if WINK_EYE else -1, (1 if WINK_EYE else -1) * 0.19, 0.03, 0.06) @ M.T - EYE_CAM
+    wink_at = transform_with_eye_offset(on_face(1 if WINK_EYE else -1, (1 if WINK_EYE else -1) * 0.19, 0.03, 0.06), M, EYE_CAM)
     info = {"deg": float(np.degrees(yaw) % 360), "M": M}
     return [np.concatenate(a) for a in (P, L, RGBs, PRT, G)], flares, wink_at, info
 
@@ -746,7 +742,7 @@ def frame(t, cols, rows, aspect, cell):
     built = float(smooth((t - T_BUILD[0]) / 1.0))
 
     # a faint reflection on the polished floor, straight below the owl
-    fy = project_cam((np.array([[0, FLOOR, 0.0]]) @ BASIS.T - EYE_CAM), cols, rows, aspect)[1][0]
+    fy = project_cam((transform_with_eye_offset(np.array([[0, FLOOR, 0.0]]), BASIS, EYE_CAM)), cols, rows, aspect)[1][0]
     floor_row = int(fy)
     body = char > 0
     top = np.argmax(body, 0)                                    # first row of the owl in each column
@@ -767,7 +763,7 @@ def frame(t, cols, rows, aspect, cell):
         r = 0.80 + 0.45 * RING[:, 1]
         p = np.stack([r * np.cos(a), FLOOR + 0.02 + 0.5 * RING[:, 2] * smooth(t / 0.8) * (0.5 + 0.5 * np.sin(t * 2 + a)),
                       r * np.sin(a)], 1)
-        sx, sy, z = project_cam(p @ BASIS.T - EYE_CAM, cols, rows, aspect)
+        sx, sy, z = project_cam(transform_with_eye_offset(p, BASIS, EYE_CAM), cols, rows, aspect)
         tw = np.clip(np.sin(t * (3 + 4 * RING[:, 2]) + RING[:, 1] * 40), 0, 1) ** 2 * ring
         for x, y, zz, w in zip(sx.astype(int), sy.astype(int), z, tw):
             if 0 <= y < rows and 0 <= x < cols and w > 0.08 and zz < dep[y, x]:
@@ -778,7 +774,7 @@ def frame(t, cols, rows, aspect, cell):
     # a white star with a flare first, then the shape, white-hot, cooling to its own colours
     live = hearts(t)
     for p, fade, flag, colour, k, age in live:
-        sx, sy, z = project_cam((p[None] @ BASIS.T - EYE_CAM), cols, rows, aspect)
+        sx, sy, z = project_cam((transform_with_eye_offset(p[None], BASIS, EYE_CAM)), cols, rows, aspect)
         cx, cy = int(sx[0]), int(sy[0])
         hot = float(np.clip(1 - age / FLASH, 0, 1) ** 2)
         if age >= 0.08:
@@ -818,7 +814,7 @@ def frame(t, cols, rows, aspect, cell):
         rays(char, col, int(sy[0]), int(sx[0]), int(2 + 5 * spark), WHITE, float(spark))
 
     # confetti from the top of its head at each wink, and the streak badge above it
-    hx, hy, _ = project_cam((np.array([[0, TOP - 0.05, 0.0]]) @ BASIS.T - EYE_CAM), cols, rows, aspect)
+    hx, hy, _ = project_cam((transform_with_eye_offset(np.array([[0, TOP - 0.05, 0.0]]), BASIS, EYE_CAM)), cols, rows, aspect)
     confetti(char, col, t, cols, rows, 9, 9 / cell, (hx[0], hy[0]))
     streak(char, col, t, cols, rows, h)
 

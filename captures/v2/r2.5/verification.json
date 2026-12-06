@@ -1,0 +1,359 @@
+{
+  "candidate_baseline": "67b0af1",
+  "pinned_upstream": "be7ed4f59ac7ddd52b300139ce182c2d853de380",
+  "manifest_files_exact": 38,
+  "totals": {
+    "glyph_tiles_exact": 855,
+    "glow_surface_pairs_exact": 1086,
+    "history_frames_exact": 485,
+    "history_surface_pairs_exact": 4116,
+    "window_presentation_pairs_exact": 56,
+    "raw_frame_triples": 1830,
+    "archived_pngs_exact": 44,
+    "decoded_frames": 1056,
+    "decoded_video_hashes_exact": 9,
+    "selection_frames_exact": 362,
+    "selection_stage_observations_exact": 21430,
+    "pool_tables_exact": 10,
+    "character_mappings_exact": 855,
+    "camera_frames_exact": 678,
+    "camera_stage_observations_exact": 250045,
+    "camera_static_observations_exact": 36
+  },
+  "automated_tests_passed": 155,
+  "artworks": {
+    "betta-fish": {
+      "glyph_tiles_exact": 95,
+      "glow_surface_pairs_exact": 118,
+      "history_frames_exact": 62,
+      "history_surface_pairs_exact": 505,
+      "window_presentation_pairs_exact": 8,
+      "raw_frame_triples": 210,
+      "archived_pngs_exact": 5,
+      "decoded_frames": 120,
+      "decoded_video_hashes_exact": 1,
+      "selection_frames_exact": 28,
+      "selection_stage_observations_exact": 434,
+      "pool_tables_exact": 1,
+      "character_mappings_exact": 95,
+      "camera_frames_exact": 69,
+      "camera_stage_observations_exact": 16542,
+      "camera_static_observations_exact": 5,
+      "candidate_source_sha256": "20b07815a5c039a5624412cb9c63b29348eb26dda373a5491dc3b8484f3ffce6",
+      "native_canvas": [
+        791,
+        1030
+      ],
+      "frames": 120,
+      "fps": 30,
+      "canvas": [
+        792,
+        1030
+      ],
+      "padding_right_bottom": [
+        1,
+        0
+      ],
+      "duration_seconds": 4.0,
+      "encode_pipeline_seconds": 26.465,
+      "decode_seconds": 0.198,
+      "matching_archive_video_sha256": "e8f05d87115a92cb315d5d7f2847d8294bf05c1f940128cd757f20338e495510"
+    },
+    "capybara": {
+      "glyph_tiles_exact": 95,
+      "glow_surface_pairs_exact": 118,
+      "history_frames_exact": 62,
+      "history_surface_pairs_exact": 505,
+      "window_presentation_pairs_exact": 8,
+      "raw_frame_triples": 210,
+      "archived_pngs_exact": 5,
+      "decoded_frames": 120,
+      "decoded_video_hashes_exact": 1,
+      "selection_frames_exact": 28,
+      "selection_stage_observations_exact": 616,
+      "pool_tables_exact": 1,
+      "character_mappings_exact": 95,
+      "camera_frames_exact": 69,
+      "camera_stage_observations_exact": 64487,
+      "camera_static_observations_exact": 2,
+      "candidate_source_sha256": "aa19b5d44ea8a73596c1c56aa3f410087dd113b46c1226a84adf84a44c0aa21f",
+      "native_canvas": [
+        791,
+        1030
+      ],
+      "frames": 120,
+      "fps": 30,
+      "canvas": [
+        792,
+        1030
+      ],
+      "padding_right_bottom": [
+        1,
+        0
+      ],
+      "duration_seconds": 4.0,
+      "encode_pipeline_seconds": 38.559,
+      "decode_seconds": 0.273,
+      "matching_archive_video_sha256": "f5c4f2d9d6d3f92ddefba106b03b8279754543a3724f3769f2fe5ad13324ce95"
+    },
+    "duo-owl": {
+      "glyph_tiles_exact": 95,
+      "glow_surface_pairs_exact": 118,
+      "history_frames_exact": 62,
+      "history_surface_pairs_exact": 505,
+      "window_presentation_pairs_exact": 8,
+      "raw_frame_triples": 210,
+      "archived_pngs_exact": 5,
+      "decoded_frames": 120,
+      "decoded_video_hashes_exact": 1,
+      "selection_frames_exact": 52,
+      "selection_stage_observations_exact": 13315,
+      "pool_tables_exact": 1,
+      "character_mappings_exact": 95,
+      "camera_frames_exact": 69,
+      "camera_stage_observations_exact": 8996,
+      "camera_static_observations_exact": 6,
+      "candidate_source_sha256": "b8144a04c8b4986257296ab39d26bc032ab4d2d0def37939c1408f60e9a05ed5",
+      "native_canvas": [
+        792,
+        1036
+      ],
+      "frames": 120,
+      "fps": 30,
+      "canvas": [
+        792,
+        1036
+      ],
+      "padding_right_bottom": [
+        0,
+        0
+      ],
+      "duration_seconds": 4.0,
+      "encode_pipeline_seconds": 31.66,
+      "decode_seconds": 0.303,
+      "matching_archive_video_sha256": "7bdab631601de82b37fa75921419bc35dc69ceabf060f07183b55eaffd75073b"
+    },
+    "eiffel-tower": {
+      "glyph_tiles_exact": 95,
+      "glow_surface_pairs_exact": 118,
+      "history_frames_exact": 43,
+      "history_surface_pairs_exact": 388,
+      "window_presentation_pairs_exact": 8,
+      "raw_frame_triples": 168,
+      "archived_pngs_exact": 4,
+      "decoded_frames": 96,
+      "decoded_video_hashes_exact": 1,
+      "selection_frames_exact": 48,
+      "selection_stage_observations_exact": 1596,
+      "pool_tables_exact": 1,
+      "character_mappings_exact": 95,
+      "camera_frames_exact": 60,
+      "camera_stage_observations_exact": 5924,
+      "camera_static_observations_exact": 6,
+      "candidate_source_sha256": "410b9f587c89d36a04e4fc675c1c32a944d4f8b53705291a08fa8dfa94a6e3b8",
+      "native_canvas": [
+        792,
+        1036
+      ],
+      "frames": 96,
+      "fps": 30,
+      "canvas": [
+        792,
+        1036
+      ],
+      "padding_right_bottom": [
+        0,
+        0
+      ],
+      "duration_seconds": 3.2,
+      "encode_pipeline_seconds": 24.608,
+      "decode_seconds": 0.141,
+      "matching_archive_video_sha256": "a90bc4d3a60b4b22c26d93d1eb80d02bd20c2e803bd7f3125022035dd6d6e16b"
+    },
+    "heart": {
+      "glyph_tiles_exact": 95,
+      "glow_surface_pairs_exact": 118,
+      "history_frames_exact": 62,
+      "history_surface_pairs_exact": 567,
+      "window_presentation_pairs_exact": 8,
+      "raw_frame_triples": 210,
+      "archived_pngs_exact": 5,
+      "decoded_frames": 120,
+      "decoded_video_hashes_exact": 1,
+      "selection_frames_exact": 28,
+      "selection_stage_observations_exact": 280,
+      "pool_tables_exact": 1,
+      "character_mappings_exact": 95,
+      "camera_frames_exact": 69,
+      "camera_stage_observations_exact": 2492,
+      "camera_static_observations_exact": 0,
+      "candidate_source_sha256": "3a9ee487cada2229ae83527225a15bbf9731e5867f50014e3b893d24d1a7f562",
+      "native_canvas": [
+        792,
+        1036
+      ],
+      "frames": 120,
+      "fps": 30,
+      "canvas": [
+        792,
+        1036
+      ],
+      "padding_right_bottom": [
+        0,
+        0
+      ],
+      "duration_seconds": 4.0,
+      "encode_pipeline_seconds": 20.915,
+      "decode_seconds": 0.22,
+      "matching_archive_video_sha256": "e45af627444c4189c7507c0693d269411e0b808185e99f58b49d31ba5a5b7a87"
+    },
+    "poolrooms": {
+      "glyph_tiles_exact": 95,
+      "glow_surface_pairs_exact": 118,
+      "history_frames_exact": 0,
+      "history_surface_pairs_exact": 0,
+      "window_presentation_pairs_exact": 0,
+      "raw_frame_triples": 192,
+      "archived_pngs_exact": 5,
+      "decoded_frames": 120,
+      "decoded_video_hashes_exact": 1,
+      "selection_frames_exact": 29,
+      "selection_stage_observations_exact": 290,
+      "pool_tables_exact": 1,
+      "character_mappings_exact": 95,
+      "camera_frames_exact": 69,
+      "camera_stage_observations_exact": 109078,
+      "camera_static_observations_exact": 3,
+      "candidate_source_sha256": "bf9a4b723e77b40d9506d681bc33d634baf1e79192d702f5c70ea6be23dab425",
+      "native_canvas": [
+        792,
+        1032
+      ],
+      "frames": 120,
+      "fps": 30,
+      "canvas": [
+        792,
+        1032
+      ],
+      "padding_right_bottom": [
+        0,
+        0
+      ],
+      "duration_seconds": 4.0,
+      "encode_pipeline_seconds": 80.857,
+      "decode_seconds": 0.307,
+      "matching_archive_video_sha256": "694ed49ecd971d0c026b1177453230b5b25baccb3af36e4578b9b088492beca5"
+    },
+    "rose-bouquet": {
+      "glyph_tiles_exact": 95,
+      "glow_surface_pairs_exact": 118,
+      "history_frames_exact": 62,
+      "history_surface_pairs_exact": 567,
+      "window_presentation_pairs_exact": 8,
+      "raw_frame_triples": 210,
+      "archived_pngs_exact": 5,
+      "decoded_frames": 120,
+      "decoded_video_hashes_exact": 1,
+      "selection_frames_exact": 28,
+      "selection_stage_observations_exact": 336,
+      "pool_tables_exact": 1,
+      "character_mappings_exact": 95,
+      "camera_frames_exact": 69,
+      "camera_stage_observations_exact": 3582,
+      "camera_static_observations_exact": 8,
+      "candidate_source_sha256": "7ebd66b140827316cd07707dacc7419a3547d01f9a2ceab26637c975853ccd6c",
+      "native_canvas": [
+        791,
+        1050
+      ],
+      "frames": 120,
+      "fps": 30,
+      "canvas": [
+        792,
+        1050
+      ],
+      "padding_right_bottom": [
+        1,
+        0
+      ],
+      "duration_seconds": 4.0,
+      "encode_pipeline_seconds": 19.752,
+      "decode_seconds": 0.228,
+      "matching_archive_video_sha256": "5e20fa8f7338a847bac5b5f36bcc499af86ee16e3618571951dcddc1fd957fc5"
+    },
+    "snow-globe": {
+      "glyph_tiles_exact": 95,
+      "glow_surface_pairs_exact": 142,
+      "history_frames_exact": 0,
+      "history_surface_pairs_exact": 0,
+      "window_presentation_pairs_exact": 0,
+      "raw_frame_triples": 210,
+      "archived_pngs_exact": 5,
+      "decoded_frames": 120,
+      "decoded_video_hashes_exact": 1,
+      "selection_frames_exact": 30,
+      "selection_stage_observations_exact": 516,
+      "pool_tables_exact": 2,
+      "character_mappings_exact": 95,
+      "camera_frames_exact": 75,
+      "camera_stage_observations_exact": 11077,
+      "camera_static_observations_exact": 5,
+      "candidate_source_sha256": "d9959a5934f701fc998a2ff4ac6e80fa5ec1baed502b2cbd4723c9f350b3aa33",
+      "native_canvas": [
+        784,
+        1040
+      ],
+      "frames": 120,
+      "fps": 30,
+      "canvas": [
+        784,
+        1040
+      ],
+      "padding_right_bottom": [
+        0,
+        0
+      ],
+      "duration_seconds": 4.0,
+      "encode_pipeline_seconds": 18.98,
+      "decode_seconds": 0.168,
+      "matching_archive_video_sha256": "fcf9bae808bf9185765e0698c130ad4f5a3356f7716df0f1920b34122844fa49"
+    },
+    "universe": {
+      "glyph_tiles_exact": 95,
+      "glow_surface_pairs_exact": 118,
+      "history_frames_exact": 132,
+      "history_surface_pairs_exact": 1079,
+      "window_presentation_pairs_exact": 8,
+      "raw_frame_triples": 210,
+      "archived_pngs_exact": 5,
+      "decoded_frames": 120,
+      "decoded_video_hashes_exact": 1,
+      "selection_frames_exact": 91,
+      "selection_stage_observations_exact": 4047,
+      "pool_tables_exact": 1,
+      "character_mappings_exact": 95,
+      "camera_frames_exact": 129,
+      "camera_stage_observations_exact": 27867,
+      "camera_static_observations_exact": 1,
+      "candidate_source_sha256": "f12edb8a171dcc47a0f3fa26b4a100bbc14cd711a9619d4304b6dcb35a45bebb",
+      "native_canvas": [
+        792,
+        1036
+      ],
+      "frames": 120,
+      "fps": 30,
+      "canvas": [
+        792,
+        1036
+      ],
+      "padding_right_bottom": [
+        0,
+        0
+      ],
+      "duration_seconds": 4.0,
+      "encode_pipeline_seconds": 22.607,
+      "decode_seconds": 0.286,
+      "matching_archive_video_sha256": "a3a49c71cc31c51f1dc9fb4bd0accd21a689bdeabe500d21b9ea2ffccd79cba3"
+    }
+  }
+}
