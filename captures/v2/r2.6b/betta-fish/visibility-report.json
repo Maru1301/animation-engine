@@ -1,0 +1,1049 @@
+{
+  "frames_exact": 69,
+  "observations_exact": 5963,
+  "stage_counts": {
+    "bodies.ok": 65,
+    "bodies.cell": 65,
+    "bodies.gather.area": 65,
+    "bodies.cover": 65,
+    "bodies.sort_depth": 65,
+    "bodies.sort_indices": 65,
+    "bodies.order": 65,
+    "bodies.gi": 130,
+    "stamp.ordered_cells": 65,
+    "stamp.source_indices": 65,
+    "stamp.collision_multiplicity": 65,
+    "stamp.winners": 65,
+    "stamp.winner_parts": 65,
+    "bodies.body": 65,
+    "bodies.g": 65,
+    "bodies.gather.part": 65,
+    "bodies.prt": 65,
+    "bodies.dep": 65,
+    "bodies.gather.glyph": 65,
+    "bodies.own": 65,
+    "bodies.solid": 65,
+    "bodies.pp": 65,
+    "bodies.pd": 65,
+    "bodies.edge": 65,
+    "bodies.out": 520,
+    "bodies.gather.lum": 65,
+    "bodies.L": 65,
+    "bodies.char": 65,
+    "bodies.gather.rgb": 65,
+    "bodies.col": 65,
+    "frame.char": 69,
+    "frame.col": 69,
+    "frame.dep": 69,
+    "frame.ix": 69,
+    "frame.iy": 69,
+    "frame.ok": 69,
+    "dots.sx": 320,
+    "dots.sy": 320,
+    "dots.z": 320,
+    "dots.ix": 320,
+    "dots.iy": 320,
+    "dots.ok": 960,
+    "draw.char": 69,
+    "draw.col": 69,
+    "draw.g": 69,
+    "frame.sx": 104,
+    "frame.sy": 104,
+    "frame.z": 104
+  },
+  "collisions": {
+    "stamps": 65,
+    "points": 1770574,
+    "collision_cells": 125318,
+    "occupied_cells": 127199,
+    "peak_multiplicity": 266,
+    "equal_depth_pairs": 3744
+  },
+  "stage_hashes": {
+    "bodies.ok": {
+      "time": 1.8,
+      "sha256": "c4c94933cef998feba95bb86efdbba46148fe12508c29c43e46d10fb44effa85"
+    },
+    "bodies.cell": {
+      "time": 1.8,
+      "sha256": "70290cce4307de8056c95b310dbde4410a02515dc048ea38241596f9c44bc6db"
+    },
+    "bodies.gather.area": {
+      "time": 1.8,
+      "sha256": "3fe949259772934f07a375b68cbd05482f45b613304125aea541c99ecbfa490f"
+    },
+    "bodies.cover": {
+      "time": 1.8,
+      "sha256": "4b29a77cb949929d05f401b74728f8377b749498cfdfce18727177a896062806"
+    },
+    "bodies.sort_depth": {
+      "time": 1.8,
+      "sha256": "53553af6074ab37afe523c7e5892930ead1b8cd0ec407790d58793aa529602c0"
+    },
+    "bodies.sort_indices": {
+      "time": 1.8,
+      "sha256": "e32c06bc2abef06b89fec675acbb1c7afb9aa1145af309e8cb79a86dcaad39e0"
+    },
+    "bodies.order": {
+      "time": 1.8,
+      "sha256": "e32c06bc2abef06b89fec675acbb1c7afb9aa1145af309e8cb79a86dcaad39e0"
+    },
+    "bodies.gi": {
+      "time": 1.8,
+      "sha256": "76009c130f45145181f3c5b7985a81eee4a0d090eeb00784e0199e1d2b4a2032"
+    },
+    "stamp.ordered_cells": {
+      "time": 1.8,
+      "sha256": "dbd6103588f16078ddc3dc905f38dadec2885e13687f935e3af8004ee7eefc82"
+    },
+    "stamp.source_indices": {
+      "time": 1.8,
+      "sha256": "e32c06bc2abef06b89fec675acbb1c7afb9aa1145af309e8cb79a86dcaad39e0"
+    },
+    "stamp.collision_multiplicity": {
+      "time": 1.8,
+      "sha256": "3fb38e2c0167ddee6db39c763234426f4b7f01703109fce037f2ac24e049d11f"
+    },
+    "stamp.winners": {
+      "time": 1.8,
+      "sha256": "dbf39f23e0fca7ff1bb0fe0644575f35e78f4a7bf0da04b7e04655722686289c"
+    },
+    "stamp.winner_parts": {
+      "time": 1.8,
+      "sha256": "da14962513eb1c12a04fc2d6ec39e118f6ab22390a60ff0fecea8d28b5e1697d"
+    },
+    "bodies.body": {
+      "time": 1.8,
+      "sha256": "147adcaa8fd8239626244b147296217ef6d7001ec72103244f860ce34c25d0bb"
+    },
+    "bodies.g": {
+      "time": 1.8,
+      "sha256": "e016e41a56ae22d0c4cd24727a4858d300f71c6cde2ce10e2b0119f0fa149ed2"
+    },
+    "bodies.gather.part": {
+      "time": 1.8,
+      "sha256": "928a70b519f0807b511a0db4c56294e1c336a5baa9de4e5d4f5a15dcd5d5ea5d"
+    },
+    "bodies.prt": {
+      "time": 1.8,
+      "sha256": "da14962513eb1c12a04fc2d6ec39e118f6ab22390a60ff0fecea8d28b5e1697d"
+    },
+    "bodies.dep": {
+      "time": 1.8,
+      "sha256": "fc43f9020f88c7d80118242c1b7614921dba8ab4664adfb54fed07f45f9f063a"
+    },
+    "bodies.gather.glyph": {
+      "time": 1.8,
+      "sha256": "25b2e5efe95039deab5dac6354c0eac0d927a364f4d7841db3eb68c66693da44"
+    },
+    "bodies.own": {
+      "time": 1.8,
+      "sha256": "25b2e5efe95039deab5dac6354c0eac0d927a364f4d7841db3eb68c66693da44"
+    },
+    "bodies.solid": {
+      "time": 1.8,
+      "sha256": "9978090fe8da42b07a0a63c527b3d6d2fbd009c4d7ff63fa146919221816e37e"
+    },
+    "bodies.pp": {
+      "time": 1.8,
+      "sha256": "c523dd5237dfe4b148fa27c8b733eb3b0b624415beea9588fa4fa78671afff2b"
+    },
+    "bodies.pd": {
+      "time": 1.8,
+      "sha256": "49205b05cabf1361de8b98b8dcf41aed6207aa70f23355b6fb02a0bc4474ec9f"
+    },
+    "bodies.edge": {
+      "time": 1.8,
+      "sha256": "487b5d58429ed0ef4d46de5ed50ca72211d307d59275547129a9594e563dd2e4"
+    },
+    "bodies.out": {
+      "time": 1.8,
+      "sha256": "aa0e2c364ef3a2b9f83b8a2467024fbb971d13d8c952f9779e9d6dc295a2d9ac"
+    },
+    "bodies.gather.lum": {
+      "time": 1.8,
+      "sha256": "37c248e9fda1b00d6a60918b7d34d15f90ad1d99cf4d5d4c841da45aa673bba0"
+    },
+    "bodies.L": {
+      "time": 1.8,
+      "sha256": "9378ec4a0de5234c7da6fdd74052d25093a0afd7882efc786c4a1c21e3ac2aab"
+    },
+    "bodies.char": {
+      "time": 1.8,
+      "sha256": "54c9240559f1b27bcc959a6f082cd6b72a29cffab53622d68c918766728b7caf"
+    },
+    "bodies.gather.rgb": {
+      "time": 1.8,
+      "sha256": "9607799c963588f5670c0fb195efbca208c4cf56b2b4a49116b8ad1907b7f3db"
+    },
+    "bodies.col": {
+      "time": 1.8,
+      "sha256": "846cb4589507a0ff581e3194245fca2477654687f0dad3b7b8b1082072f3c840"
+    },
+    "frame.char": {
+      "time": 1.8,
+      "sha256": "54c9240559f1b27bcc959a6f082cd6b72a29cffab53622d68c918766728b7caf"
+    },
+    "frame.col": {
+      "time": 1.8,
+      "sha256": "846cb4589507a0ff581e3194245fca2477654687f0dad3b7b8b1082072f3c840"
+    },
+    "frame.dep": {
+      "time": 1.8,
+      "sha256": "fc43f9020f88c7d80118242c1b7614921dba8ab4664adfb54fed07f45f9f063a"
+    },
+    "frame.ix": {
+      "time": 1.8,
+      "sha256": "fd56100d48522a257dc3e5c18c1d76770aaa795419086b3a1c9720a4d444833d"
+    },
+    "frame.iy": {
+      "time": 1.8,
+      "sha256": "f231eac59f09e829637544140cdc097a1cbbf872deab86bd8311bfbe86bcb84b"
+    },
+    "frame.ok": {
+      "time": 1.8,
+      "sha256": "205ae879929be346d98ad656331f9b800377fee4cf7e8bcb0df487c78899b694"
+    },
+    "dots.sx": {
+      "time": 1.8,
+      "sha256": "c71571c4fbaa9d131b56bf18b7fae9b96a2117c6c123b592fc8a873e459b4bfb"
+    },
+    "dots.sy": {
+      "time": 1.8,
+      "sha256": "fed8fbcbae564eb6e399f7cb76d7dbc3e045a5318288a28fcf99e21d52ef716f"
+    },
+    "dots.z": {
+      "time": 1.8,
+      "sha256": "272b2e5821e4698a4430ecae373ea1cf8f6ad30a2246c7e34003fb1d2775873e"
+    },
+    "dots.ix": {
+      "time": 1.8,
+      "sha256": "c25b31526f2e9c16fca3cecbe2c3b9477b832148ed8ef9c198b1a2ecbbb43bbb"
+    },
+    "dots.iy": {
+      "time": 1.8,
+      "sha256": "82b79e29672988b88c269f5be430a3ff49a9fc43a26ba6adcbbab37741878389"
+    },
+    "dots.ok": {
+      "time": 1.8,
+      "sha256": "f90460a6954b6acaa0a9dfbfc3cc249a383f58e9e6c17880882975a90aabb3a2"
+    },
+    "draw.char": {
+      "time": 1.8,
+      "sha256": "1c34e6295f3c415f9ea74dda65b64b68b44a635c705e10ca281dafc870021e2f"
+    },
+    "draw.col": {
+      "time": 1.8,
+      "sha256": "090256d0984f12f51dacc3b37482485dd1815ff55fa326580d5854c8903707df"
+    },
+    "draw.g": {
+      "time": 1.8,
+      "sha256": "1650d99bd62b4f55a1ed74625563a43806d83009172d34b3f7c8daa8795a8a92"
+    },
+    "rgb": {
+      "time": 1.8,
+      "sha256": "8418fd87884f841d754504f5c9c5582fa8e6d5372f0b8a39555e498f81416ff2"
+    },
+    "frame.sx": {
+      "time": 0.0,
+      "sha256": "cdd52760b5a1dafe66b04c52af3ff57c2ea9c1d1ba0438285b5935bf7526c248"
+    },
+    "frame.sy": {
+      "time": 0.0,
+      "sha256": "b9c219246d7c85af7601ad17d8d89d4b8d25855af23c6d1e2a270ec0210a0de7"
+    },
+    "frame.z": {
+      "time": 0.0,
+      "sha256": "359257d18910cb002441af33f60a3e8c7fab4e7c7c3ed01312c379b9f7b14190"
+    }
+  },
+  "windows": [
+    {
+      "label": "Construction",
+      "frames": [
+        {
+          "time": 1.2333333333333334,
+          "rgb_sha256": "0d82cf0b8eff518186b63fb23a0c5408de836b717946a4b55c699ded7c153d8e",
+          "collision_cells": 284,
+          "transitions_from_preceding_draw": []
+        },
+        {
+          "time": 1.2666666666666666,
+          "rgb_sha256": "8eba8e7c1f5538e9ff3f4b948b93a757ad1bfe12f0e25cbfcbcb7aee5745db67",
+          "collision_cells": 292,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 46,
+              "changed_part_cells": 8
+            }
+          ]
+        },
+        {
+          "time": 1.3,
+          "rgb_sha256": "974095cc839c6396cd3a072f6213ff9c28aec7b48a21cb324d81e190b10f89f4",
+          "collision_cells": 301,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 55,
+              "changed_part_cells": 7
+            }
+          ]
+        },
+        {
+          "time": 1.3333333333333333,
+          "rgb_sha256": "1bf4668fbfe46c308390b1d0ff7d9016e1164ef6c6383d7c927c0ce3fe280778",
+          "collision_cells": 305,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 49,
+              "changed_part_cells": 8
+            }
+          ]
+        },
+        {
+          "time": 1.3666666666666667,
+          "rgb_sha256": "424c5773d0ce7c8745b38c63f2f4f817fc5589bd2f725217b758e31c0892377f",
+          "collision_cells": 313,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 57,
+              "changed_part_cells": 11
+            }
+          ]
+        },
+        {
+          "time": 1.4,
+          "rgb_sha256": "d2b7476c67a9330b1e38de359b6527dc028e7fe8c7e9a155ac2d7d22517b5cf5",
+          "collision_cells": 318,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 51,
+              "changed_part_cells": 7
+            }
+          ]
+        },
+        {
+          "time": 1.4333333333333333,
+          "rgb_sha256": "638a1be68d292a664d2d217fa6773bc5d548e070e11a27c011d6f4ca8271f743",
+          "collision_cells": 323,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 53,
+              "changed_part_cells": 5
+            }
+          ]
+        },
+        {
+          "time": 1.4666666666666666,
+          "rgb_sha256": "978225ec546e2b7de72a0efdb6ad31474d684bfe3d9243a6e0cec3b610187cb6",
+          "collision_cells": 330,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 67,
+              "changed_part_cells": 7
+            }
+          ]
+        },
+        {
+          "time": 1.5,
+          "rgb_sha256": "d655c5b68acf7b13cbb7f724d443a0fcd4a321cd6bd281ae9ba524c9da3c3df0",
+          "collision_cells": 333,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 80,
+              "changed_part_cells": 6
+            }
+          ]
+        },
+        {
+          "time": 1.5333333333333334,
+          "rgb_sha256": "7191389887863bac8a254648a1117860da507940ad2d5a55e0a0c8cda74cf284",
+          "collision_cells": 341,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 91,
+              "changed_part_cells": 7
+            }
+          ]
+        },
+        {
+          "time": 1.5666666666666667,
+          "rgb_sha256": "7b7f84006e6644e0ad15438dee4f38e67777191f0664b76ec6465a33ad6f1691",
+          "collision_cells": 345,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 87,
+              "changed_part_cells": 7
+            }
+          ]
+        },
+        {
+          "time": 1.5,
+          "rgb_sha256": "16952d65f54f145fad91402d72fd94366c112d6e5cd853d4c92f037e4d93258d",
+          "collision_cells": 333,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 147,
+              "changed_part_cells": 14
+            }
+          ]
+        },
+        {
+          "time": 1.5,
+          "rgb_sha256": "16952d65f54f145fad91402d72fd94366c112d6e5cd853d4c92f037e4d93258d",
+          "collision_cells": 333,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 0,
+              "changed_part_cells": 0
+            }
+          ]
+        },
+        {
+          "time": 1.37,
+          "rgb_sha256": "7573b4834577ea33cf3d569d4e0780cf12bcf8b0a54bac2bb636dc503bf22dd2",
+          "collision_cells": 315,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 169,
+              "changed_part_cells": 22
+            }
+          ]
+        },
+        {
+          "time": 1.93,
+          "rgb_sha256": "661794f0d3e6c003a97fdcbf6f29b1ec4bcc5fbe1c732a28d3e2f0e23e85d348",
+          "collision_cells": 395,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 391,
+              "changed_part_cells": 129
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Fin and turning",
+      "frames": [
+        {
+          "time": 4.383333333333334,
+          "rgb_sha256": "fe9d9bab47ac7f804da754cb70754bc6cb7b65d192a60893e44013c732dfc5c2",
+          "collision_cells": 2487,
+          "transitions_from_preceding_draw": []
+        },
+        {
+          "time": 4.416666666666667,
+          "rgb_sha256": "4fda8a2babf135250f27c78036447dd1dafa4f8f9c800951872920259b1d179e",
+          "collision_cells": 2481,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1626,
+              "changed_part_cells": 88
+            }
+          ]
+        },
+        {
+          "time": 4.45,
+          "rgb_sha256": "9594c36fd102dd0f2a5509e9b0081c8377ab4adb2e67d9f0ea74385494f47973",
+          "collision_cells": 2492,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1634,
+              "changed_part_cells": 102
+            }
+          ]
+        },
+        {
+          "time": 4.483333333333333,
+          "rgb_sha256": "7ea7d14927445b0efe3100147bac4c3cf04c5cc5ce139272ebafd0e4ac42315e",
+          "collision_cells": 2493,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1699,
+              "changed_part_cells": 88
+            }
+          ]
+        },
+        {
+          "time": 4.516666666666667,
+          "rgb_sha256": "deabd2ddbc82bf11f1f4657c278c28761327500f470f15f8e5bc5c5bf78f5664",
+          "collision_cells": 2492,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1753,
+              "changed_part_cells": 89
+            }
+          ]
+        },
+        {
+          "time": 4.550000000000001,
+          "rgb_sha256": "cdbc075af3f130ed66413bb3313ff315345fffcb1e9d34372110173d49d3ffb1",
+          "collision_cells": 2490,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1769,
+              "changed_part_cells": 85
+            }
+          ]
+        },
+        {
+          "time": 4.583333333333334,
+          "rgb_sha256": "7e3541e6a91cdd8e7a47dc6185c5820b6b9dfe62f3f4ca7b2c36c67bbf060578",
+          "collision_cells": 2485,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1830,
+              "changed_part_cells": 84
+            }
+          ]
+        },
+        {
+          "time": 4.616666666666667,
+          "rgb_sha256": "3f7f0a15f952629757d78a519b8e93738fccc7be3c94534ef1085e531cf8fcdd",
+          "collision_cells": 2484,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1835,
+              "changed_part_cells": 88
+            }
+          ]
+        },
+        {
+          "time": 4.65,
+          "rgb_sha256": "9b5e8eea6f92d2156b6efb56ea925f2c64bd0adb7e94c0c356d27338be14f3b9",
+          "collision_cells": 2490,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1820,
+              "changed_part_cells": 70
+            }
+          ]
+        },
+        {
+          "time": 4.683333333333334,
+          "rgb_sha256": "a456315ea6925b11c66d357702d23ca8e24eab4283e8ed32b976dc198a93f6f0",
+          "collision_cells": 2472,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1923,
+              "changed_part_cells": 106
+            }
+          ]
+        },
+        {
+          "time": 4.716666666666667,
+          "rgb_sha256": "2e20f1fe8deaa0fe048eea4bac9e7364caaef5525bcf1b181a8ab788c535e0bc",
+          "collision_cells": 2475,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1927,
+              "changed_part_cells": 94
+            }
+          ]
+        },
+        {
+          "time": 4.65,
+          "rgb_sha256": "ac8fa0efecf249c3a9b4a9d2e58dad0edf743089060a2dc729d9855d3b3f3597",
+          "collision_cells": 2490,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 2294,
+              "changed_part_cells": 191
+            }
+          ]
+        },
+        {
+          "time": 4.65,
+          "rgb_sha256": "ac8fa0efecf249c3a9b4a9d2e58dad0edf743089060a2dc729d9855d3b3f3597",
+          "collision_cells": 2490,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 0,
+              "changed_part_cells": 0
+            }
+          ]
+        },
+        {
+          "time": 4.5200000000000005,
+          "rgb_sha256": "248e06f134a18b211d84ff07883dacf87503b3d8e35054ef41cf0dafe8526c82",
+          "collision_cells": 2495,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 2472,
+              "changed_part_cells": 282
+            }
+          ]
+        },
+        {
+          "time": 5.08,
+          "rgb_sha256": "b2a138484e48666bd660fd58661a18f6ebfb8a24c7e96c06147c0263327a03e0",
+          "collision_cells": 2640,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 2937,
+              "changed_part_cells": 1034
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Mature color waves",
+      "frames": [
+        {
+          "time": 8.733333333333333,
+          "rgb_sha256": "a8f47949ea7cf29095a6f06fdee82561df99673cbe87620b6c468009d933bdc3",
+          "collision_cells": 1808,
+          "transitions_from_preceding_draw": []
+        },
+        {
+          "time": 8.766666666666667,
+          "rgb_sha256": "016eff47d0b34c3a4b598a93c2582e6b362d0c9b7a86cef970e42740c8de0170",
+          "collision_cells": 1887,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1403,
+              "changed_part_cells": 169
+            }
+          ]
+        },
+        {
+          "time": 8.8,
+          "rgb_sha256": "a7f962bd51c5829623a0746ca728053096099bcd5bf59538c1b6860c543855ef",
+          "collision_cells": 1958,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1403,
+              "changed_part_cells": 173
+            }
+          ]
+        },
+        {
+          "time": 8.833333333333334,
+          "rgb_sha256": "e7250ba8e7f754666f79e931d358b94180a2893e181ce935ae791f2595916508",
+          "collision_cells": 2031,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1399,
+              "changed_part_cells": 150
+            }
+          ]
+        },
+        {
+          "time": 8.866666666666667,
+          "rgb_sha256": "3177a111879f1cbf4c96ae961e37d1a9593eaaef928bff000643c56d69924f78",
+          "collision_cells": 2107,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1466,
+              "changed_part_cells": 167
+            }
+          ]
+        },
+        {
+          "time": 8.9,
+          "rgb_sha256": "6b29cfc026d52c42adf3ebcd03b1ce00b6a87b06394b61f9f5744fe62634be2a",
+          "collision_cells": 2179,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1504,
+              "changed_part_cells": 180
+            }
+          ]
+        },
+        {
+          "time": 8.933333333333334,
+          "rgb_sha256": "0b986c6bdd220ac23c3a445ef3da7ed452946c24038d629408fa365e01827262",
+          "collision_cells": 2237,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1616,
+              "changed_part_cells": 191
+            }
+          ]
+        },
+        {
+          "time": 8.966666666666667,
+          "rgb_sha256": "c654ecb2869afc0d9c4904b47ecc2654a21f35719ca6e7ad7d70c71c7ffa2690",
+          "collision_cells": 2306,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1661,
+              "changed_part_cells": 176
+            }
+          ]
+        },
+        {
+          "time": 9.0,
+          "rgb_sha256": "90f9aea4c6c4d0f5f339fe8cefc11e76303aabedd62bd100cf3873df067f998a",
+          "collision_cells": 2345,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1750,
+              "changed_part_cells": 160
+            }
+          ]
+        },
+        {
+          "time": 9.033333333333333,
+          "rgb_sha256": "7e3bb2835847e7abe9b9f5dcb2f1dc4a605041a1efcd1580943104fc80d907c4",
+          "collision_cells": 2397,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1826,
+              "changed_part_cells": 168
+            }
+          ]
+        },
+        {
+          "time": 9.066666666666666,
+          "rgb_sha256": "d07c596ed2adec0bdad2f0db1d51ba0b51e9228d6a0c1a32be0575e7a306b42b",
+          "collision_cells": 2421,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1846,
+              "changed_part_cells": 168
+            }
+          ]
+        },
+        {
+          "time": 9.0,
+          "rgb_sha256": "d71386a1aebf3a358a9e0b1a72e56b913284ddab8218dec40f87d3783395adc5",
+          "collision_cells": 2345,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 2238,
+              "changed_part_cells": 318
+            }
+          ]
+        },
+        {
+          "time": 9.0,
+          "rgb_sha256": "d71386a1aebf3a358a9e0b1a72e56b913284ddab8218dec40f87d3783395adc5",
+          "collision_cells": 2345,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 0,
+              "changed_part_cells": 0
+            }
+          ]
+        },
+        {
+          "time": 8.87,
+          "rgb_sha256": "68c999ad64a1e28e520462673a2f8eeb4e9c1bec86ba7cdf8c63b323f53e4802",
+          "collision_cells": 2114,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 2347,
+              "changed_part_cells": 615
+            }
+          ]
+        },
+        {
+          "time": 9.43,
+          "rgb_sha256": "b00ae9531d0b899a572e79a37bae5ef42deef98f3361a76d8cacae87c3f34fad",
+          "collision_cells": 2651,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 3023,
+              "changed_part_cells": 1611
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Glints and bubbles",
+      "frames": [
+        {
+          "time": 16.533333333333335,
+          "rgb_sha256": "8875d645ab0e8ba3c4398d8d56f0d2d06e17f010bedb4d47fb22dae5c7261d85",
+          "collision_cells": 2988,
+          "transitions_from_preceding_draw": []
+        },
+        {
+          "time": 16.566666666666666,
+          "rgb_sha256": "393e419c7732c6c1cc031dde5fb177c5baa02c150604cad169cf78cc3d72f34e",
+          "collision_cells": 2959,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1919,
+              "changed_part_cells": 106
+            }
+          ]
+        },
+        {
+          "time": 16.6,
+          "rgb_sha256": "caface8c697e4e96871e3a40921ecf307661a460d2c09576181513034807a374",
+          "collision_cells": 2926,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1786,
+              "changed_part_cells": 89
+            }
+          ]
+        },
+        {
+          "time": 16.633333333333333,
+          "rgb_sha256": "9389a19250b967da29d0a1462a153f045c0fbc49a81341a423e2bdd0ff5dc45b",
+          "collision_cells": 2884,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1801,
+              "changed_part_cells": 98
+            }
+          ]
+        },
+        {
+          "time": 16.666666666666668,
+          "rgb_sha256": "9c2ecb890283a547727fa38b3423d51f9c517ee54e0e9e7f7a3ee7841070e1f6",
+          "collision_cells": 2859,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1766,
+              "changed_part_cells": 80
+            }
+          ]
+        },
+        {
+          "time": 16.7,
+          "rgb_sha256": "5b5410a1dd7ff8e25f4dde0509ef5c89f042da3d8d53da7d9e7a2c40bc082c13",
+          "collision_cells": 2823,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1699,
+              "changed_part_cells": 70
+            }
+          ]
+        },
+        {
+          "time": 16.733333333333334,
+          "rgb_sha256": "0efdf6d73c021a03c93726318d197e2155d868651eff43c690a8110cd438bf97",
+          "collision_cells": 2785,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1709,
+              "changed_part_cells": 78
+            }
+          ]
+        },
+        {
+          "time": 16.766666666666666,
+          "rgb_sha256": "092d77a72f3d41c2fc17b777cc9c18d94d18ca930d198db030ae1885caf1dc48",
+          "collision_cells": 2745,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1725,
+              "changed_part_cells": 86
+            }
+          ]
+        },
+        {
+          "time": 16.8,
+          "rgb_sha256": "22b5f663ecfb863b700fb0b3254db593248ec19ddeb16335ae9b5514983091d3",
+          "collision_cells": 2721,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1759,
+              "changed_part_cells": 103
+            }
+          ]
+        },
+        {
+          "time": 16.833333333333336,
+          "rgb_sha256": "c9c722dae865dae07e20a3146f1ffbf2a0d6fdea3bfa8395b3161ac69b6c710a",
+          "collision_cells": 2679,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1714,
+              "changed_part_cells": 90
+            }
+          ]
+        },
+        {
+          "time": 16.866666666666667,
+          "rgb_sha256": "66d4a31d264358ff45508835d9190c08f9b8357a9914d561f345af5674a7a52a",
+          "collision_cells": 2657,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1705,
+              "changed_part_cells": 93
+            }
+          ]
+        },
+        {
+          "time": 16.8,
+          "rgb_sha256": "9411f19a954ce320b90e8afd25d0e14132770d3dd5694af333089b2a72478334",
+          "collision_cells": 2721,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 2244,
+              "changed_part_cells": 179
+            }
+          ]
+        },
+        {
+          "time": 16.8,
+          "rgb_sha256": "9411f19a954ce320b90e8afd25d0e14132770d3dd5694af333089b2a72478334",
+          "collision_cells": 2721,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 0,
+              "changed_part_cells": 0
+            }
+          ]
+        },
+        {
+          "time": 16.67,
+          "rgb_sha256": "aed8a1481e806c57125e5309f5003d7ab11a9c77bf3365cf0e2f012876fd0285",
+          "collision_cells": 2854,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 2755,
+              "changed_part_cells": 321
+            }
+          ]
+        },
+        {
+          "time": 17.23,
+          "rgb_sha256": "1375160ef246552c4ac4a33c641380e0a8ce9e7fee478652d8add23612b1d3c1",
+          "collision_cells": 2771,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 3143,
+              "changed_part_cells": 871
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Loop, restart, repeated and reverse draws",
+      "frames": [
+        {
+          "time": 19.945666666666664,
+          "rgb_sha256": "dcb4ac79e6c83c808ae240f3e0203e358e06964a84daf6490167990b151fcd1a",
+          "collision_cells": 2469,
+          "transitions_from_preceding_draw": []
+        },
+        {
+          "time": 19.979,
+          "rgb_sha256": "4b89f1edf5f7f53f01df32d24232fde0b314dce3bb5c7477126825ac4d72811a",
+          "collision_cells": 2464,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1795,
+              "changed_part_cells": 76
+            }
+          ]
+        },
+        {
+          "time": 20.0,
+          "rgb_sha256": "099f95b005b5bdb596dc1af92e8cbbbaa141808789cc6171576901f0da9b955b",
+          "collision_cells": 2462,
+          "transitions_from_preceding_draw": [
+            {
+              "pass": 1,
+              "changed_point_indices": 1273,
+              "changed_part_cells": 39
+            }
+          ]
+        },
+        {
+          "time": 0.0,
+          "rgb_sha256": "3b54dfa9cd565e4e0834c0fcc3b3e726fdec7c990047629c7f4ebf74a2662e92",
+          "collision_cells": 0,
+          "transitions_from_preceding_draw": []
+        },
+        {
+          "time": 0.0,
+          "rgb_sha256": "3b54dfa9cd565e4e0834c0fcc3b3e726fdec7c990047629c7f4ebf74a2662e92",
+          "collision_cells": 0,
+          "transitions_from_preceding_draw": []
+        },
+        {
+          "time": 0.03333333333333333,
+          "rgb_sha256": "157f9d1aae1dc2f58f9d41cb5629a8609bce83d6f5b8802d48d2b54d95ef80cf",
+          "collision_cells": 1,
+          "transitions_from_preceding_draw": []
+        },
+        {
+          "time": 0.0,
+          "rgb_sha256": "3b54dfa9cd565e4e0834c0fcc3b3e726fdec7c990047629c7f4ebf74a2662e92",
+          "collision_cells": 0,
+          "transitions_from_preceding_draw": []
+        },
+        {
+          "time": 0.0,
+          "rgb_sha256": "3b54dfa9cd565e4e0834c0fcc3b3e726fdec7c990047629c7f4ebf74a2662e92",
+          "collision_cells": 0,
+          "transitions_from_preceding_draw": []
+        },
+        {
+          "time": 1.8,
+          "rgb_sha256": "8418fd87884f841d754504f5c9c5582fa8e6d5372f0b8a39555e498f81416ff2",
+          "collision_cells": 381,
+          "transitions_from_preceding_draw": []
+        }
+      ]
+    }
+  ]
+}

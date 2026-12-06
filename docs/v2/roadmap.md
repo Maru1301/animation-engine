@@ -22,3 +22,4 @@ The table above records the original visual-first plan. The approved reference-f
 | [R2.4](r2.4-glyph-selection.md) | Share pool construction and proven selection arithmetic. | Exact pool tables, intermediate glyph maps, ordered history, and archived frames and clips. |
 | [R2.5](r2.5-camera-and-projection.md) | Share proven camera basis, transform and continuous projection operations. | Exact coordinates, clipping, ordered camera motion, archived frames and clips. |
 | [R2.6-A](r2.6a-depth-and-ownership.md) | Share proven depth and point-winner stamping operations. | Exact winners, ties, attributes, visibility replay and archived frames and clips. |
+| [R2.6-B](r2.6b-coverage-and-contours.md) | Share proven contour views, comparisons and directional glyph selection. | Exact neighbor masks, authored stroke priority, weighted coverage and archived replay. |

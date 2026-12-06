@@ -1,0 +1,254 @@
+{
+  "baseline": "70d1fcb",
+  "replay": {
+    "grid": [
+      103,
+      113
+    ],
+    "eligible_points": 34882,
+    "rejected_rewrites": {
+      "count_instead_of_area_changed_cells": 82,
+      "wrapping_shift_changed_border_cells": 3
+    },
+    "operations": {
+      "unchanged_padding": {
+        "original": {
+          "p50_us": 34.74,
+          "p95_us": 37.92
+        },
+        "candidate": {
+          "p50_us": 34.27,
+          "p95_us": 38.6
+        },
+        "allocation": {
+          "original": {
+            "peak_traced_bytes": 197524,
+            "result_array_bytes": 193200
+          },
+          "candidate": {
+            "peak_traced_bytes": 197578,
+            "result_array_bytes": 193200
+          }
+        }
+      },
+      "neighbor_views": {
+        "original": {
+          "p50_us": 0.5,
+          "p95_us": 0.905
+        },
+        "candidate": {
+          "p50_us": 0.61,
+          "p95_us": 1.23
+        },
+        "allocation": {
+          "original": {
+            "peak_traced_bytes": 360,
+            "result_array_bytes": 186224
+          },
+          "candidate": {
+            "peak_traced_bytes": 360,
+            "result_array_bytes": 186224
+          }
+        }
+      },
+      "unchanged_occupancy_test": {
+        "original": {
+          "p50_us": 6.44,
+          "p95_us": 7.115
+        },
+        "candidate": {
+          "p50_us": 6.42,
+          "p95_us": 6.83
+        },
+        "allocation": {
+          "original": {
+            "peak_traced_bytes": 78087,
+            "result_array_bytes": 11639
+          },
+          "candidate": {
+            "peak_traced_bytes": 78087,
+            "result_array_bytes": 11639
+          }
+        }
+      },
+      "part_and_depth_masks": {
+        "original": {
+          "p50_us": 23.51,
+          "p95_us": 34.49
+        },
+        "candidate": {
+          "p50_us": 23.99,
+          "p95_us": 31.229999999999997
+        },
+        "allocation": {
+          "original": {
+            "peak_traced_bytes": 182926,
+            "result_array_bytes": 23278
+          },
+          "candidate": {
+            "peak_traced_bytes": 182926,
+            "result_array_bytes": 23278
+          }
+        }
+      },
+      "directional_glyph_masks": {
+        "original": {
+          "p50_us": 67.71,
+          "p95_us": 70.66
+        },
+        "candidate": {
+          "p50_us": 66.73,
+          "p95_us": 69.73
+        },
+        "allocation": {
+          "original": {
+            "peak_traced_bytes": 491086,
+            "result_array_bytes": 93112
+          },
+          "candidate": {
+            "peak_traced_bytes": 491086,
+            "result_array_bytes": 93112
+          }
+        }
+      },
+      "unchanged_weighted_coverage": {
+        "original": {
+          "p50_us": 74.9,
+          "p95_us": 95.015
+        },
+        "candidate": {
+          "p50_us": 75.35,
+          "p95_us": 101.44
+        },
+        "allocation": {
+          "original": {
+            "peak_traced_bytes": 372448,
+            "result_array_bytes": 93112
+          },
+          "candidate": {
+            "peak_traced_bytes": 372448,
+            "result_array_bytes": 93112
+          }
+        }
+      },
+      "complete_contour": {
+        "original": {
+          "p50_us": 1082.92,
+          "p95_us": 1229.9
+        },
+        "candidate": {
+          "p50_us": 1079.47,
+          "p95_us": 1166.025
+        },
+        "allocation": {
+          "original": {
+            "peak_traced_bytes": 920700,
+            "result_array_bytes": 104751
+          },
+          "candidate": {
+            "peak_traced_bytes": 920700,
+            "result_array_bytes": 104751
+          }
+        }
+      }
+    }
+  },
+  "artwork_draw": {
+    "BETTA-FISH": [
+      {
+        "original": {
+          "p50_us": 54455.2,
+          "p95_us": 64724.68
+        },
+        "candidate": {
+          "p50_us": 54406.1,
+          "p95_us": 65111.59999999999
+        }
+      },
+      {
+        "original": {
+          "p50_us": 53281.8,
+          "p95_us": 63011.979999999996
+        },
+        "candidate": {
+          "p50_us": 53710.9,
+          "p95_us": 62134.619999999995
+        }
+      },
+      {
+        "original": {
+          "p50_us": 53886.6,
+          "p95_us": 63417.38
+        },
+        "candidate": {
+          "p50_us": 54033.3,
+          "p95_us": 64760.659999999996
+        }
+      }
+    ],
+    "DUO-OWL": [
+      {
+        "original": {
+          "p50_us": 30478.2,
+          "p95_us": 37771.439999999995
+        },
+        "candidate": {
+          "p50_us": 30433.6,
+          "p95_us": 37226.1
+        }
+      },
+      {
+        "original": {
+          "p50_us": 29761.5,
+          "p95_us": 34216.3
+        },
+        "candidate": {
+          "p50_us": 29892.8,
+          "p95_us": 35124.94
+        }
+      },
+      {
+        "original": {
+          "p50_us": 30789.1,
+          "p95_us": 37776.58
+        },
+        "candidate": {
+          "p50_us": 31512.5,
+          "p95_us": 39911.99999999999
+        }
+      }
+    ],
+    "CAPYBARA": [
+      {
+        "original": {
+          "p50_us": 52376.5,
+          "p95_us": 59841.42
+        },
+        "candidate": {
+          "p50_us": 52584.8,
+          "p95_us": 63485.04
+        }
+      },
+      {
+        "original": {
+          "p50_us": 53314.0,
+          "p95_us": 65515.04
+        },
+        "candidate": {
+          "p50_us": 52941.1,
+          "p95_us": 65671.45999999999
+        }
+      },
+      {
+        "original": {
+          "p50_us": 57685.1,
+          "p95_us": 85236.12
+        },
+        "candidate": {
+          "p50_us": 56332.8,
+          "p95_us": 75117.34
+        }
+      }
+    ]
+  }
+}

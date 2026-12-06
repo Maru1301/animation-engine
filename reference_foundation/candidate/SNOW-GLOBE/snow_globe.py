@@ -28,6 +28,7 @@ from ascii_engine.compositing import add_weighted_glow, downsample_blur
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas, multiply_rgb_tint
 from ascii_engine.glyphs.selection import build_pool_table, coordinate_hash, phased_variants, quantize_pool
 from ascii_engine.visibility import far_to_near, stamp_ordered
+from ascii_engine.visibility.contours import beyond_depth_gap, occupied_other_part, outline_letter, part_depth_neighbor
 
 MESSAGE = "L E T   I T   S N O W"
 MSG_CELLS = 1.45                                # how many cells each letter of it takes
@@ -117,13 +118,6 @@ def slope_char(dx, dy):
     # screen direction (y up) -> the ASCII stroke that looks most like it
     ang = np.degrees(np.arctan2(dy, dx)) % 180
     return SLOPE[np.digitize(ang, [25, 72, 108, 155])]
-
-
-def outline_letter(gx, gy):
-    ax, ay = np.abs(gx), np.abs(gy)
-    c = np.where(ax > 2 * ay, C("|"), np.where(ay > 2 * ax, np.where(gy > 0, C("_"), C("-")),
-                 np.where(gx * gy > 0, C("/"), C("\\"))))
-    return np.where(ax + ay == 0, C("+"), c)
 
 
 class Parts:
@@ -774,10 +768,10 @@ def bodies(sx, sy, z, lum, rgb, part, glyph, cols, rows, t):
         for dx in (-1, 0, 1):
             if dx == dy == 0:
                 continue
-            nb, nz = pp[1 + dy:rows + 1 + dy, 1 + dx:cols + 1 + dx], pd[1 + dy:rows + 1 + dy, 1 + dx:cols + 1 + dx]
-            other = (nb >= 0) & (nb != prt)
+            nb, nz = part_depth_neighbor(pp, pd, rows, cols, dy, dx)
+            other = occupied_other_part(nb, prt)
             seam = HARD[np.maximum(prt, 0)] & other & HARD[np.maximum(nb, 0)] & (prt < nb)
-            out = solid & ((nb < 0) | (other & (nz > dep + 0.035)) | seam)
+            out = solid & ((nb < 0) | (other & (beyond_depth_gap(nz, dep, 0.035))) | seam)
             gx += dx * out
             gy += dy * out
             if dx == 0 or dy == 0:

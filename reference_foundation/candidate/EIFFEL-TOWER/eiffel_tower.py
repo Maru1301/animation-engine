@@ -23,6 +23,7 @@ from ascii_engine.compositing import add_weighted_glow, attenuate_history, downs
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas
 from ascii_engine.glyphs.selection import build_pool_table, coordinate_hash, phased_variants, quantize_pool
 from ascii_engine.visibility import far_to_near, stamp_ordered
+from ascii_engine.visibility.contours import outline_letter, part_depth_neighbor
 
 CREDIT = "@dwcminh.ascii"
 
@@ -443,13 +444,6 @@ def crowd(t):
 
 # from points to letters
 
-def outline_letter(gx, gy):
-    ax, ay = np.abs(gx), np.abs(gy)
-    c = np.where(ax > 2 * ay, C("|"), np.where(ay > 2 * ax, np.where(gy > 0, C("_"), C("-")),
-                 np.where(gx * gy > 0, C("/"), C("\\"))))
-    return np.where(ax + ay == 0, C("+"), c)
-
-
 def bodies(cam, lum, rgb, part, glyph, cols, rows, aspect, t):
     # nearest point per cell; outlines where a body meets empty space or something further back,
     # iron and limbs keep their own strokes, the rest is filled with letters by brightness
@@ -469,7 +463,7 @@ def bodies(cam, lum, rgb, part, glyph, cols, rows, aspect, t):
         for dx in (-1, 0, 1):
             if dx == dy == 0:
                 continue
-            nb, nz = pp[1 + dy:rows + 1 + dy, 1 + dx:cols + 1 + dx], pd[1 + dy:rows + 1 + dy, 1 + dx:cols + 1 + dx]
+            nb, nz = part_depth_neighbor(pp, pd, rows, cols, dy, dx)
             out = body & ((nb < 0) | ((nb != prt) & (nz > dep * 1.012 + 0.004)))
             gx += dx * out
             gy += dy * out

@@ -27,6 +27,7 @@ from ascii_engine.compositing import add_weighted_glow, attenuate_history, downs
 from ascii_engine.glyphs import GridMetrics, blit_palettized_glyphs, build_grayscale_atlas
 from ascii_engine.glyphs.selection import build_pool_table, coordinate_hash, phased_variants, quantize_pool
 from ascii_engine.visibility import far_to_near
+from ascii_engine.visibility.contours import beyond_depth_gap, outline_letter, part_depth_neighbor
 
 CREDIT = "@dwcminh.ascii"
 MESSAGE = "F O R   Y O U   <3"                    # typed out under the bouquet; the <3 is red and beats
@@ -663,13 +664,6 @@ HEART = (0.66 + 0.34 * OUTER ** 0.8).astype(np.float32)      # a rose is darker 
 
 # points -> letters
 
-def outline_letter(gx, gy):
-    ax, ay = np.abs(gx), np.abs(gy)
-    c = np.where(ax > 2 * ay, C("|"), np.where(ay > 2 * ax, np.where(gy > 0, C("_"), C("-")),
-                 np.where(gx * gy > 0, C("/"), C("\\"))))
-    return np.where((ax + ay) == 0, C("+"), c)
-
-
 def rays(char, col, cy, cx, reach, rgb, strength=1.0, over=1.0):
     # a four-pointed flare: long arms sideways and up/down, short diagonals. An arm only shows
     # where it outshines what is there; `over` lets it show across brighter letters too (petals)
@@ -723,10 +717,9 @@ def frame(t, cols, rows, cw, ch):
         for dx in (-1, 0, 1):
             if dx == dy == 0:
                 continue
-            nb = pp[1 + dy:rows + 1 + dy, 1 + dx:cols + 1 + dx]
-            nz = pd[1 + dy:rows + 1 + dy, 1 + dx:cols + 1 + dx]
+            nb, nz = part_depth_neighbor(pp, pd, rows, cols, dy, dx)
             other_rose = (nb // 100 != part // 100) & (nb >= 1000) & (part >= 1000) & (nz >= depth)
-            out = body & ((nb < 0) | ((nb != part) & (nz > depth + FOLD)) | other_rose)
+            out = body & ((nb < 0) | ((nb != part) & (beyond_depth_gap(nz, depth, FOLD))) | other_rose)
             gx += dx * out
             gy += dy * out
             if dx == 0 or dy == 0:

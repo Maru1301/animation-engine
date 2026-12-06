@@ -17,6 +17,55 @@ pygame = launcher.pygame
 
 
 class FoundationTests(unittest.TestCase):
+    def test_contour_candidates_execute_shared_operations(self):
+        from ascii_engine.visibility import contours
+
+        names = ("part_depth_neighbor", "occupied_other_part", "beyond_depth_gap", "outline_letter")
+        expected = {
+            "BETTA-FISH": set(names), "DUO-OWL": set(names), "CAPYBARA": set(names), "SNOW-GLOBE": set(names),
+            "EIFFEL-TOWER": {"part_depth_neighbor", "outline_letter"},
+            "ROSE-BOUQUET": {"part_depth_neighbor", "beyond_depth_gap", "outline_letter"},
+        }
+        with patch.dict(os.environ, SDL_VIDEODRIVER="dummy", SDL_AUDIODRIVER="dummy"):
+            launcher.init_headless()
+            try:
+                for artwork in launcher.ARTWORKS:
+                    with self.subTest(artwork=artwork), contextlib.ExitStack() as stack:
+                        calls = {name: stack.enter_context(patch.object(contours, name, wraps=getattr(contours, name)))
+                                 for name in names}
+                        module = launcher.load_artwork(artwork, launcher.CANDIDATE)
+                        module.Renderer().draw(8.0)
+                        self.assertEqual({name for name, mocked in calls.items() if mocked.called},
+                                         expected.get(artwork, set()))
+            finally:
+                pygame.quit()
+
+    def test_betta_coverage_uses_nonwinning_weights_and_preserves_explicit_mark(self):
+        import numpy as np
+        from reference_foundation.contour_review import ContourTrace, load_probed
+
+        old, new = (load_probed("BETTA-FISH", root) for root in (launcher.UPSTREAM, launcher.CANDIDATE))
+        x = np.array([0.25, .75, 1.25, 1.75, 2.25, 2.75])
+        y = np.full_like(x, .5)
+        z = np.array([1.2, 1, 1.2, 1, 1.2, 1])
+        tags = np.zeros(6, int)
+        glyph = np.array([-1, old.C("*"), -1, -1, -1, -1])
+        weights = np.array([.25, .5, .25, .75, .75, .5])
+        trace = ContourTrace()
+        actual = ContourTrace(trace.samples)
+        for module, probe in ((old, trace), (new, actual)):
+            module._contour_record = probe.record
+            module._contour_snapshot = probe.snapshot
+            char, rgb, depth = module.bodies(x, y, z, np.ones(6), np.ones((6, 3)), tags, glyph,
+                                             weights, 4, 2, 8.)
+            probe.record("return", (char, rgb, depth))
+            self.assertEqual(char[0, 0], old.C("*"))
+        self.assertEqual(actual.counts, trace.counts)
+        raw = np.frombuffer(trace.samples["coverage.accumulated"][0][2], np.float64).reshape(2, 4)
+        cover = np.frombuffer(trace.samples["bodies.cover"][0][2], np.float64).reshape(2, 4)
+        np.testing.assert_array_equal(raw, [[.75, 1., 1.25, 0.], [0., 0., 0., 0.]])
+        np.testing.assert_array_equal(cover, [[.75, 1., 1., 0.], [0., 0., 0., 0.]])
+
     def test_visibility_candidates_execute_shared_sort_and_stamps(self):
         from ascii_engine import visibility
 

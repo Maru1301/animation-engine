@@ -1,0 +1,350 @@
+{
+  "baseline": "70d1fcb",
+  "replay": {
+    "grid": [
+      103,
+      113
+    ],
+    "eligible_points": 34882,
+    "rejected_rewrites": {
+      "count_instead_of_area_changed_cells": 82,
+      "wrapping_shift_changed_border_cells": 3
+    },
+    "operations": {
+      "unchanged_padding": {
+        "original": {
+          "p50_us": 36.46,
+          "p95_us": 47.32
+        },
+        "candidate": {
+          "p50_us": 36.38,
+          "p95_us": 37.735
+        },
+        "allocation": {
+          "original": {
+            "peak_traced_bytes": 197578,
+            "result_array_bytes": 193200
+          },
+          "candidate": {
+            "peak_traced_bytes": 197578,
+            "result_array_bytes": 193200
+          }
+        }
+      },
+      "neighbor_views": {
+        "original": {
+          "p50_us": 0.51,
+          "p95_us": 0.585
+        },
+        "candidate": {
+          "p50_us": 0.62,
+          "p95_us": 0.64
+        },
+        "allocation": {
+          "original": {
+            "peak_traced_bytes": 360,
+            "result_array_bytes": 186224
+          },
+          "candidate": {
+            "peak_traced_bytes": 360,
+            "result_array_bytes": 186224
+          }
+        }
+      },
+      "unchanged_occupancy_test": {
+        "original": {
+          "p50_us": 7.05,
+          "p95_us": 7.375
+        },
+        "candidate": {
+          "p50_us": 7.04,
+          "p95_us": 7.475
+        },
+        "allocation": {
+          "original": {
+            "peak_traced_bytes": 78087,
+            "result_array_bytes": 11639
+          },
+          "candidate": {
+            "peak_traced_bytes": 78087,
+            "result_array_bytes": 11639
+          }
+        }
+      },
+      "part_and_depth_masks": {
+        "original": {
+          "p50_us": 23.84,
+          "p95_us": 25.035
+        },
+        "candidate": {
+          "p50_us": 23.94,
+          "p95_us": 25.42
+        },
+        "allocation": {
+          "original": {
+            "peak_traced_bytes": 182926,
+            "result_array_bytes": 23278
+          },
+          "candidate": {
+            "peak_traced_bytes": 182926,
+            "result_array_bytes": 23278
+          }
+        }
+      },
+      "directional_glyph_masks": {
+        "original": {
+          "p50_us": 69.27,
+          "p95_us": 71.42
+        },
+        "candidate": {
+          "p50_us": 69.12,
+          "p95_us": 74.755
+        },
+        "allocation": {
+          "original": {
+            "peak_traced_bytes": 491086,
+            "result_array_bytes": 93112
+          },
+          "candidate": {
+            "peak_traced_bytes": 491086,
+            "result_array_bytes": 93112
+          }
+        }
+      },
+      "unchanged_weighted_coverage": {
+        "original": {
+          "p50_us": 77.81,
+          "p95_us": 78.96000000000001
+        },
+        "candidate": {
+          "p50_us": 77.72,
+          "p95_us": 83.06
+        },
+        "allocation": {
+          "original": {
+            "peak_traced_bytes": 372448,
+            "result_array_bytes": 93112
+          },
+          "candidate": {
+            "peak_traced_bytes": 372448,
+            "result_array_bytes": 93112
+          }
+        }
+      },
+      "complete_contour": {
+        "original": {
+          "p50_us": 1107.36,
+          "p95_us": 1535.11
+        },
+        "candidate": {
+          "p50_us": 1104.79,
+          "p95_us": 1536.5349999999999
+        },
+        "allocation": {
+          "original": {
+            "peak_traced_bytes": 920700,
+            "result_array_bytes": 104751
+          },
+          "candidate": {
+            "peak_traced_bytes": 920700,
+            "result_array_bytes": 104751
+          }
+        }
+      }
+    }
+  },
+  "artwork_draw": {
+    "BETTA-FISH": [
+      {
+        "original": {
+          "p50_us": 49275.5,
+          "p95_us": 64034.579999999994
+        },
+        "candidate": {
+          "p50_us": 51481.4,
+          "p95_us": 63657.45999999999
+        }
+      },
+      {
+        "original": {
+          "p50_us": 44142.4,
+          "p95_us": 50765.08
+        },
+        "candidate": {
+          "p50_us": 42843.9,
+          "p95_us": 52163.659999999996
+        }
+      },
+      {
+        "original": {
+          "p50_us": 43133.7,
+          "p95_us": 47554.32
+        },
+        "candidate": {
+          "p50_us": 43468.6,
+          "p95_us": 50915.82
+        }
+      }
+    ],
+    "DUO-OWL": [
+      {
+        "original": {
+          "p50_us": 24324.4,
+          "p95_us": 31305.1
+        },
+        "candidate": {
+          "p50_us": 24944.1,
+          "p95_us": 30014.28
+        }
+      },
+      {
+        "original": {
+          "p50_us": 23944.6,
+          "p95_us": 25991.579999999998
+        },
+        "candidate": {
+          "p50_us": 24180.9,
+          "p95_us": 26333.739999999998
+        }
+      },
+      {
+        "original": {
+          "p50_us": 25752.0,
+          "p95_us": 29781.879999999997
+        },
+        "candidate": {
+          "p50_us": 25034.4,
+          "p95_us": 30307.2
+        }
+      }
+    ],
+    "CAPYBARA": [
+      {
+        "original": {
+          "p50_us": 52478.6,
+          "p95_us": 63941.78
+        },
+        "candidate": {
+          "p50_us": 52587.4,
+          "p95_us": 66236.95999999999
+        }
+      },
+      {
+        "original": {
+          "p50_us": 55540.2,
+          "p95_us": 72349.4
+        },
+        "candidate": {
+          "p50_us": 53107.0,
+          "p95_us": 79786.06
+        }
+      },
+      {
+        "original": {
+          "p50_us": 45412.9,
+          "p95_us": 54358.219999999994
+        },
+        "candidate": {
+          "p50_us": 45076.3,
+          "p95_us": 56814.74
+        }
+      }
+    ],
+    "EIFFEL-TOWER": [
+      {
+        "original": {
+          "p50_us": 27257.1,
+          "p95_us": 31182.14
+        },
+        "candidate": {
+          "p50_us": 26789.9,
+          "p95_us": 33393.82
+        }
+      },
+      {
+        "original": {
+          "p50_us": 27164.8,
+          "p95_us": 33531.979999999996
+        },
+        "candidate": {
+          "p50_us": 27360.7,
+          "p95_us": 34482.94
+        }
+      },
+      {
+        "original": {
+          "p50_us": 27870.6,
+          "p95_us": 33838.46
+        },
+        "candidate": {
+          "p50_us": 28559.8,
+          "p95_us": 32287.54
+        }
+      }
+    ],
+    "ROSE-BOUQUET": [
+      {
+        "original": {
+          "p50_us": 30629.3,
+          "p95_us": 34853.78
+        },
+        "candidate": {
+          "p50_us": 30158.5,
+          "p95_us": 35108.5
+        }
+      },
+      {
+        "original": {
+          "p50_us": 28603.0,
+          "p95_us": 33827.32
+        },
+        "candidate": {
+          "p50_us": 29416.4,
+          "p95_us": 34201.579999999994
+        }
+      },
+      {
+        "original": {
+          "p50_us": 29931.3,
+          "p95_us": 32683.74
+        },
+        "candidate": {
+          "p50_us": 30092.3,
+          "p95_us": 35516.6
+        }
+      }
+    ],
+    "SNOW-GLOBE": [
+      {
+        "original": {
+          "p50_us": 31761.0,
+          "p95_us": 37421.56
+        },
+        "candidate": {
+          "p50_us": 31698.5,
+          "p95_us": 41248.42
+        }
+      },
+      {
+        "original": {
+          "p50_us": 36677.1,
+          "p95_us": 46076.479999999996
+        },
+        "candidate": {
+          "p50_us": 37939.6,
+          "p95_us": 45310.18
+        }
+      },
+      {
+        "original": {
+          "p50_us": 37036.0,
+          "p95_us": 44131.159999999996
+        },
+        "candidate": {
+          "p50_us": 36446.0,
+          "p95_us": 44239.159999999996
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "tables": {
+    "FILL": {
+      "shape": [
+        4,
+        12
+      ],
+      "dtype": "<i8",
+      "bytes": 384,
+      "sha256": "a19d64bbf5639e5394e8e561bc695078f4ed59d300a6f402053da7c6bda43a37"
+    }
+  },
+  "character_mappings": 95,
+  "frames": [
+    {
+      "time": 1.7666666666666666,
+      "label": "Fruit and water",
+      "glyph_sha256": "166a7762aee798fe7ce93d90205e0cbe33346a70cfb51118408d83ad1b04f1c2",
+      "rgb_sha256": "61b1258090becc3faeb3860d1a77cb578ce4cfb93f27317f6d48cd63619d31be"
+    },
+    {
+      "time": 1.8,
+      "label": "Fruit and water",
+      "glyph_sha256": "2c5c6e0a0c69d0b5d94926c35306b6e7ea503fa6196c247b3386c9700bab8ead",
+      "rgb_sha256": "7d74730e63ebdba82a39e1bb95bf32879846996ab70e93ebe3f23c2c17155e2c"
+    },
+    {
+      "time": 1.8333333333333335,
+      "label": "Fruit and water",
+      "glyph_sha256": "f53426ceac43e01131cb3071f2dde5ba18d64189458dc3ce3ee26868541228d9",
+      "rgb_sha256": "557d6c9931bf8503265d96bc83ef963015b5b7317d1e2b9624f36220711eccc3"
+    },
+    {
+      "time": 1.7499999999999998,
+      "label": "Fruit and water: 4 Hz",
+      "glyph_sha256": "b0c6d232a7bab007b4a0e7b7b28f38cdc2b24cc44d6b01b952b7fe89829b8403",
+      "rgb_sha256": "f0152d3d66939a9a743b2d522dae080101929b5e9fe4b51a5c28fdeb5709d3d2"
+    },
+    {
+      "time": 1.75,
+      "label": "Fruit and water: 4 Hz",
+      "glyph_sha256": "72b9a8c8c83d11bb9c0b97df6253dbbdee3760510fc00878ef7031f28c5eb2fe",
+      "rgb_sha256": "7547bd87bea3e23c62365f2e6093a327d77eb1db7be067f4c36ddb3d203d0b56"
+    },
+    {
+      "time": 1.7500000000000002,
+      "label": "Fruit and water: 4 Hz",
+      "glyph_sha256": "72b9a8c8c83d11bb9c0b97df6253dbbdee3760510fc00878ef7031f28c5eb2fe",
+      "rgb_sha256": "aacc654bcad2fe54e81c889628c56453a2fdb178c961dcf5bd293087b442e99c"
+    },
+    {
+      "time": 6.966666666666667,
+      "label": "Wake and expression",
+      "glyph_sha256": "4ba83afe30be92d547cea87f87e765649cced1d67a72d780a02e301db690bbbd",
+      "rgb_sha256": "233cf6b260271f6d82358f2f7b2ac26ff14517b9ad0485350f03e1e294b9a04b"
+    },
+    {
+      "time": 7.0,
+      "label": "Wake and expression",
+      "glyph_sha256": "e031e4f012735635b050abcbc5508f315337b50ddea863d66c16d43ae62d6d98",
+      "rgb_sha256": "0498af85603ad84f8be6c0d8b3c4ce7716cd68eb21e2866221288fe92b5cd75b"
+    },
+    {
+      "time": 7.033333333333333,
+      "label": "Wake and expression",
+      "glyph_sha256": "a73ae71d0c5fb188ef228e59cac562be9de5874530827901925ceed268f68e57",
+      "rgb_sha256": "5cc25d16f8ce282de6887d236915eac1068f31e31ff63dde222e32f95c142bb7"
+    },
+    {
+      "time": 6.999999999999999,
+      "label": "Wake and expression: 4 Hz",
+      "glyph_sha256": "8c9ae3b8032a2464bf4a5ebcd4af0d8efcb6b9960c75398f93270742c9d6e583",
+      "rgb_sha256": "9ac590a757e02752247aa3894a13169daabcce21b11c7b366baf65e0662098ef"
+    },
+    {
+      "time": 7.0,
+      "label": "Wake and expression: 4 Hz",
+      "glyph_sha256": "e031e4f012735635b050abcbc5508f315337b50ddea863d66c16d43ae62d6d98",
+      "rgb_sha256": "d27dff051f0640f4169c6c60d1868fd724525b65014ced71d1f3efa7268cc7b5"
+    },
+    {
+      "time": 7.000000000000001,
+      "label": "Wake and expression: 4 Hz",
+      "glyph_sha256": "e031e4f012735635b050abcbc5508f315337b50ddea863d66c16d43ae62d6d98",
+      "rgb_sha256": "013fc3cab088d6192ae0eee5401dcf10c3279179e334b4786afb85aa43f26a63"
+    },
+    {
+      "time": 12.766666666666667,
+      "label": "Mature pool and reflections",
+      "glyph_sha256": "daf1dfc5e4a4ada88b67630762fe11fe13ceff8890c00f1cdc455fcf7f29c2c8",
+      "rgb_sha256": "a1aa4fecf6f203b0c0573ec083eea601959f4b69df91c18f50f73a0913161e0a"
+    },
+    {
+      "time": 12.8,
+      "label": "Mature pool and reflections",
+      "glyph_sha256": "71c877b2be891c6aa2577cf7bce7f777512dd8ddfea82d9d0eac62243ad1d400",
+      "rgb_sha256": "70747e4908087aa514bfc8b89e9adc7ba0999109889e1248e0a82d0a3eb39bbb"
+    },
+    {
+      "time": 12.833333333333334,
+      "label": "Mature pool and reflections",
+      "glyph_sha256": "cf63d46f7df1018fcb3a7de1033c61c36c96541ccfd59987435c3c94dadf763e",
+      "rgb_sha256": "49887fa22704f049beb0db65d22951cf5116309ce20eddb6fe26a7d284d13156"
+    },
+    {
+      "time": 12.749999999999998,
+      "label": "Mature pool and reflections: 4 Hz",
+      "glyph_sha256": "4c377d0aa1979dce7008d5c87831df924a6118b0ee1614f299dd0d395d03b965",
+      "rgb_sha256": "dbafc9ca667418822578a04a7aa35f22cb1f5310ef7be1daf100e7b0d762388e"
+    },
+    {
+      "time": 12.75,
+      "label": "Mature pool and reflections: 4 Hz",
+      "glyph_sha256": "0fc2193413049cd17211fd07c8d511836f41d106aadaa2c224fd05979005f584",
+      "rgb_sha256": "9b7df5141a382883db8b10540800328de8e11d54a626fd0832822ae7ffea3306"
+    },
+    {
+      "time": 12.750000000000002,
+      "label": "Mature pool and reflections: 4 Hz",
+      "glyph_sha256": "963b0ef1d9dcc2671238ca77508937743dc47a05719005d102649654682229ed",
+      "rgb_sha256": "00bf842bdd7dfe1482745afa1c983d6a92facdd7e9b7e1886a51a72334f497a4"
+    },
+    {
+      "time": 15.116666666666667,
+      "label": "Fireworks",
+      "glyph_sha256": "b66a85745e2a395fa7f11a1a5f5fb173a1139a5bf135fe1def98d7804da73072",
+      "rgb_sha256": "45f630caeaf7fda35136a765745234462a2ba3838bf71f17f5b9d46d2cb0ce57"
+    },
+    {
+      "time": 15.15,
+      "label": "Fireworks",
+      "glyph_sha256": "aa38966dae84375ac0d6f0b1b26b86e43dd41633a911b2c211b13835b2b05b1b",
+      "rgb_sha256": "d8de6fc34fc74794853e9c9d042b1714726c7fbf7183ac80a75da2434b781302"
+    },
+    {
+      "time": 15.183333333333334,
+      "label": "Fireworks",
+      "glyph_sha256": "e7f06829e117e6f011f3b05bed5e67ffd385b4d199da39ca18bfd74533893c50",
+      "rgb_sha256": "36f7f324600466dc5589a71b8f6f3799c4b3df54491d2b9fe32b643bc6030098"
+    },
+    {
+      "time": 15.249999999999998,
+      "label": "Fireworks: 4 Hz",
+      "glyph_sha256": "fa4e63c88239a63e1db2e1333168fab49436f2077055481c3ddebfe3b500a972",
+      "rgb_sha256": "375168de1182b4fbcdd5ac086c81b656d587225bc431f1c1d886ce2cce733cfe"
+    },
+    {
+      "time": 15.25,
+      "label": "Fireworks: 4 Hz",
+      "glyph_sha256": "17ead603c47a21c84c99f79fa9d85c2b5f4b0cdf395bad763b59ff332db18b3a",
+      "rgb_sha256": "da8cd233615a9cbec666937db142637bae3db298116b767a89ee01e86ad5ccce"
+    },
+    {
+      "time": 15.250000000000002,
+      "label": "Fireworks: 4 Hz",
+      "glyph_sha256": "17ead603c47a21c84c99f79fa9d85c2b5f4b0cdf395bad763b59ff332db18b3a",
+      "rgb_sha256": "b9168af60fa1610fa21dbc84dc1b87b73137129694612f58aa298eeef1435b1f"
+    },
+    {
+      "time": 19.966666666666665,
+      "label": "Before loop",
+      "glyph_sha256": "93437b1fe18ace880307c07cf22386a1baed01c26649139786b5986b156a1466",
+      "rgb_sha256": "6f821c59daa43e8c6d9628ca5754ddc8f78e696eb4fcf4473efb31d88ecae3eb"
+    },
+    {
+      "time": 20.0,
+      "label": "Loop endpoint",
+      "glyph_sha256": "1b930328fb8e70f2def60e83307b261df20d248c2eb5a5104b1829eb2bcdb93f",
+      "rgb_sha256": "dc910c0361d47d16c407b109facf97c616ae5ceec3802c412592a4c1cf9e6616"
+    },
+    {
+      "time": 0.0,
+      "label": "Restart",
+      "glyph_sha256": "a65577ed23a39b72ead93b9b1bc23f2dd8d13edec33ee82b7d4eec4f09cd1f6b",
+      "rgb_sha256": "f53aff03e250180b3c8808611fa81a1d496bf968a9fe3f002d51fafac271a4f5"
+    },
+    {
+      "time": 0.03333333333333333,
+      "label": "After restart",
+      "glyph_sha256": "d70753268763738dd6d8b9361548693a1acb8fac864f95de845c9c7bf7a5b461",
+      "rgb_sha256": "19c017c57a050177ef722963f9153f30649398e1cf196187c703611079f2a86f"
+    }
+  ],
+  "stage_counts": {
+    "bodies.override.own": 56,
+    "cell_time_offset": 56,
+    "bodies.FILL.1.input.L": 28,
+    "bodies.FILL.1.input.lum": 28,
+    "bodies.FILL.1.input.h": 28,
+    "bodies.FILL.1.input.prt": 28,
+    "bodies.FILL.1.input.own": 28,
+    "bodies.FILL.1.input.body": 28,
+    "bodies.FILL.1.input.solid": 28,
+    "bodies.FILL.1.input.edge": 28,
+    "bodies.FILL.1.input.sparse": 28,
+    "bodies.FILL.1.input.ok": 28,
+    "bodies.FILL.1.pool": 56,
+    "bodies.FILL.1.variant": 56,
+    "bodies.FILL.1.selected": 56,
+    "final_glyphs": 28,
+    "rgb": 28
+  },
+  "mismatches": 0,
+  "representative_stage_hashes": {
+    "bodies.override.own": {
+      "time": 0.03333333333333333,
+      "sha256": "233ea7f3d9b2b5acf61ac1aacc950a07d56e08d3999bce0878aff1726ccd1348",
+      "arrays": 2
+    },
+    "cell_time_offset": {
+      "time": 0.03333333333333333,
+      "sha256": "d58344342ebed9de65a16f24453f428dd1713aac5270f702ddd484e914a54401",
+      "arrays": 2
+    },
+    "bodies.FILL.1.input.L": {
+      "time": 0.03333333333333333,
+      "sha256": "035484f02620758cb877c0df580072b5ac8ca5dd237ffa9c0c0e1dc0b5f8cd70",
+      "arrays": 1
+    },
+    "bodies.FILL.1.input.lum": {
+      "time": 0.03333333333333333,
+      "sha256": "f9e34219658f67a4223350361ecf3311d9e3dc73f8bb1e7ae3846277b4e435da",
+      "arrays": 1
+    },
+    "bodies.FILL.1.input.h": {
+      "time": 0.03333333333333333,
+      "sha256": "0dc340c80b184aa2e19d76bbdee0b976e699a0521d9535600dd2476d74cdb782",
+      "arrays": 1
+    },
+    "bodies.FILL.1.input.prt": {
+      "time": 0.03333333333333333,
+      "sha256": "8fc21bd8846d79678856c59ed9dfe7a6b7192746cf22b4497987ea28f3cba57a",
+      "arrays": 1
+    },
+    "bodies.FILL.1.input.own": {
+      "time": 0.03333333333333333,
+      "sha256": "37b39607a437d80bceaae024011d304f5cf2a9229768ee5765e092ab1a91c6b0",
+      "arrays": 1
+    },
+    "bodies.FILL.1.input.body": {
+      "time": 0.03333333333333333,
+      "sha256": "9c19fc87c3eecc81e8a15a2325197886f084ea7a5e7c8828ced3b81875fbde16",
+      "arrays": 1
+    },
+    "bodies.FILL.1.input.solid": {
+      "time": 0.03333333333333333,
+      "sha256": "9c19fc87c3eecc81e8a15a2325197886f084ea7a5e7c8828ced3b81875fbde16",
+      "arrays": 1
+    },
+    "bodies.FILL.1.input.edge": {
+      "time": 0.03333333333333333,
+      "sha256": "9c19fc87c3eecc81e8a15a2325197886f084ea7a5e7c8828ced3b81875fbde16",
+      "arrays": 1
+    },
+    "bodies.FILL.1.input.sparse": {
+      "time": 0.03333333333333333,
+      "sha256": "593185f32ff515cbcf962b6110a9f0d94b08f9b7eff2e25c12659cdecda0a27b",
+      "arrays": 1
+    },
+    "bodies.FILL.1.input.ok": {
+      "time": 0.03333333333333333,
+      "sha256": "19b14b9b88d6197a92e63c0d8ead0f89b3bc3da13f5d0237443267631fbddde1",
+      "arrays": 1
+    },
+    "bodies.FILL.1.pool": {
+      "time": 0.03333333333333333,
+      "sha256": "9fa09897e083f9ada787fbc52542217ac0306f33a681fcc0603c86039b28fb3f",
+      "arrays": 2
+    },
+    "bodies.FILL.1.variant": {
+      "time": 0.03333333333333333,
+      "sha256": "d23bb0d3b3604f86184f71854a83ca92fe3289b4c8a8179d8c08469705d738f6",
+      "arrays": 2
+    },
+    "bodies.FILL.1.selected": {
+      "time": 0.03333333333333333,
+      "sha256": "ae9b4683915f6cc54acc33342a6e6105140bf5666ed3f5c7212a358601eab17e",
+      "arrays": 2
+    },
+    "final_glyphs": {
+      "time": 0.03333333333333333,
+      "sha256": "d70753268763738dd6d8b9361548693a1acb8fac864f95de845c9c7bf7a5b461",
+      "arrays": 1
+    },
+    "rgb": {
+      "time": 0.03333333333333333,
+      "sha256": "19c017c57a050177ef722963f9153f30649398e1cf196187c703611079f2a86f",
+      "arrays": 1
+    }
+  },
+  "sheet_time": 7.0,
+  "sheet_glyph_distribution_including_space": {
+    " ": 6733,
+    "!": 88,
+    "#": 35,
+    "$": 62,
+    "%": 30,
+    "&": 33,
+    "*": 12,
+    "+": 133,
+    "-": 790,
+    ".": 34,
+    "/": 159,
+    "0": 169,
+    "1": 80,
+    "8": 71,
+    ":": 76,
+    ";": 86,
+    "<": 126,
+    "=": 93,
+    ">": 109,
+    "B": 64,
+    "Q": 45,
+    "[": 115,
+    "\\": 136,
+    "]": 94,
+    "_": 103,
+    "a": 113,
+    "c": 105,
+    "e": 117,
+    "f": 107,
+    "i": 81,
+    "j": 105,
+    "l": 79,
+    "n": 119,
+    "o": 128,
+    "r": 210,
+    "t": 191,
+    "u": 104,
+    "v": 109,
+    "x": 83,
+    "z": 97,
+    "{": 113,
+    "|": 171,
+    "}": 98,
+    "~": 33
+  }
+}
