@@ -1,0 +1,268 @@
+{
+  "tables": {
+    "WATER_FILL": {
+      "shape": [
+        4,
+        12
+      ],
+      "dtype": "<i8",
+      "bytes": 384,
+      "sha256": "7084af5c62e1436a6213b6b51f25ca854be031ee5849b0741bc948e7e062c0b3"
+    }
+  },
+  "character_mappings": 95,
+  "frames": [
+    {
+      "time": 0.3666666666666667,
+      "label": "Opening view",
+      "glyph_sha256": "556e1caa5527dd85014a7fe71f9a38ee6a93ae744e25f5529f0b7a24bd76da94",
+      "rgb_sha256": "9040cf10dcb607b137bd54e7653177777cceb060092de509af13d32758b5884c"
+    },
+    {
+      "time": 0.4,
+      "label": "Opening view",
+      "glyph_sha256": "5f18613a677122fe65311725ecc3fd6a15aff06fa207a15973d6548eb9d7ad04",
+      "rgb_sha256": "c31f95683239857f4f516eb860159ef3a2e390b3f1fdeaabc17fad044ffe5cdf"
+    },
+    {
+      "time": 0.43333333333333335,
+      "label": "Opening view",
+      "glyph_sha256": "66c24349e949ea3798753cf50189d0e7962d58ef8493148e0d6eec1ff0e97168",
+      "rgb_sha256": "07bdd4c33d8e1ebe52b80eee7a29c608b3fd5ca084cbde3c847a0c124b94c31a"
+    },
+    {
+      "time": 0.4761904761904761,
+      "label": "Opening view: 4.2 Hz",
+      "glyph_sha256": "8e9d652e5252d7cfc6d65e96670392ce9273551cf94f4e86c5a184c3c9b9af26",
+      "rgb_sha256": "f50faba03db12328aec6671eb35e36d213c75198c5887451cf10a91aa27c25c6"
+    },
+    {
+      "time": 0.47619047619047616,
+      "label": "Opening view: 4.2 Hz",
+      "glyph_sha256": "3c9665f2938d8c623573380812c47817cdd4a49d34fb64831b8a6f388e9925b9",
+      "rgb_sha256": "57df514a6a8f685316343a55fcf9dab1fd00ad716964f0deb87508c4276be360"
+    },
+    {
+      "time": 0.4761904761904762,
+      "label": "Opening view: 4.2 Hz",
+      "glyph_sha256": "3c9665f2938d8c623573380812c47817cdd4a49d34fb64831b8a6f388e9925b9",
+      "rgb_sha256": "2ac4ba550730e5ef4f9265cdd22d4de99036f3f5d8e53fc75a61428e280c43f6"
+    },
+    {
+      "time": 5.166666666666667,
+      "label": "Camera drift and slide",
+      "glyph_sha256": "c4bdeea75fb8fe4fcd6f4fd8d8deec5e83dc4521d3596875c11b7b05e07242fd",
+      "rgb_sha256": "3c71537c7f3524a08167cfe6c843c1825ec7f65a0af19531d02bc0371ee3bd3f"
+    },
+    {
+      "time": 5.2,
+      "label": "Camera drift and slide",
+      "glyph_sha256": "742504295b1af8390ec0894db78b9e5d5e06aac23ceecf7006074385bae56b50",
+      "rgb_sha256": "1ba41177433d597717fecd44ee25c46f067fb6fb5d3851554e98b54494dcc989"
+    },
+    {
+      "time": 5.233333333333333,
+      "label": "Camera drift and slide",
+      "glyph_sha256": "a8cc75222e7668c8584337ee42e3b9ac07a3d114ce0b4ad211d5dde960047260",
+      "rgb_sha256": "9b1b02632b8b79360a3815f5209d9827d0c013ab829494b6d69ff528dfa3b813"
+    },
+    {
+      "time": 5.238095238095237,
+      "label": "Camera drift and slide: 4.2 Hz",
+      "glyph_sha256": "cd1bf34a64058a85a22de002b4632f59d308830d7112f33a67dbe6d228a84af9",
+      "rgb_sha256": "a0e4572e29d4ee7d570f1bcddcbbd4a7f2015caf27946bf49138106026fcfb3f"
+    },
+    {
+      "time": 5.238095238095238,
+      "label": "Camera drift and slide: 4.2 Hz",
+      "glyph_sha256": "02065b5e6d0e517f0392e87cf9e7ccff28a288d5aab6b6f90bb9af4d7640c0c3",
+      "rgb_sha256": "8ac219d2d67bb33e3a0ceb3cc9ba65df337c2e663ff82bba5bb3913142bf50d9"
+    },
+    {
+      "time": 5.238095238095239,
+      "label": "Camera drift and slide: 4.2 Hz",
+      "glyph_sha256": "02065b5e6d0e517f0392e87cf9e7ccff28a288d5aab6b6f90bb9af4d7640c0c3",
+      "rgb_sha256": "6628946593ac08cd97ef65f87eddb4d62025c4f69dc901d715c7641858a4981f"
+    },
+    {
+      "time": 9.016666666666667,
+      "label": "Reflections and caustics",
+      "glyph_sha256": "4d0067dfb9b35170c87b9de3a439cc6498683af0bca178300da37c9391e016b1",
+      "rgb_sha256": "9fda1a60f08f7d650daff72ba227abf71d616723aa5b3a0941ee0723c7fd91e9"
+    },
+    {
+      "time": 9.05,
+      "label": "Reflections and caustics",
+      "glyph_sha256": "f1899fa9689a3e38efef765edd10d6306a5f2328b7471b39b293272bf8fb5e6e",
+      "rgb_sha256": "63bf74df41b37d3c7c59670d90e25b1d0b79b50623b5182d788f18eba921fc52"
+    },
+    {
+      "time": 9.083333333333334,
+      "label": "Reflections and caustics",
+      "glyph_sha256": "b82f9fbdbd5197aa5f42d0f684c4b6f465e68f646f13b59d49b8131c3bc67f91",
+      "rgb_sha256": "e06c18580b6a746da48e4cc3dc816ee90c1fbb2ce47110ef231221e0a5efc8ee"
+    },
+    {
+      "time": 9.047619047619046,
+      "label": "Reflections and caustics: 4.2 Hz",
+      "glyph_sha256": "d0405e1d3304b542cbf69a3bf16d254772226e51ca77c7cc2d0862ca2e889ac5",
+      "rgb_sha256": "42e2f2fb55f2305b4a47246bc0d04af038472ddefa3b71cc0adecbdf83f2cae3"
+    },
+    {
+      "time": 9.047619047619047,
+      "label": "Reflections and caustics: 4.2 Hz",
+      "glyph_sha256": "b531886074f99995f1c0e07fa7b4fbc4c6e14d90383d642dafdc36beada75b7a",
+      "rgb_sha256": "b093e4e2f6c602cdd108d3b0ffafd3bd58b807b2b3d6006f59dd2a597f02a17d"
+    },
+    {
+      "time": 9.04761904761905,
+      "label": "Reflections and caustics: 4.2 Hz",
+      "glyph_sha256": "b531886074f99995f1c0e07fa7b4fbc4c6e14d90383d642dafdc36beada75b7a",
+      "rgb_sha256": "d10626f9d5be97536fe5b68fbf6b5ac1a124abef1f88f3f7a53e3c9f42e2c12f"
+    },
+    {
+      "time": 15.466666666666667,
+      "label": "Atmosphere and water",
+      "glyph_sha256": "a118e9c1c2010fe7af1badcaf8d5813437c998abda1da1ade6f52b607f2aa6da",
+      "rgb_sha256": "03ab3c314f0d0d26b1f0d97dcc95650fbc3d63222aed453386be1afe2b5799d2"
+    },
+    {
+      "time": 15.5,
+      "label": "Atmosphere and water",
+      "glyph_sha256": "88505ed06b6bcc00605ff96ac4d47fc4dbe016dc1fffda498b326d4fb7f0d4d3",
+      "rgb_sha256": "1053a4bd09e0d3226895e303cce4b65152774be5916477a103156fd20107ff62"
+    },
+    {
+      "time": 15.533333333333333,
+      "label": "Atmosphere and water",
+      "glyph_sha256": "73218f35d464aac297c1a423bd075742c3771f087f6a6d186d04f653ff2b5f0a",
+      "rgb_sha256": "ac56ab8d65da4f3a9a01ea54c3e7ca9e2e965b1d8c0738fafde45fc66e2b3787"
+    },
+    {
+      "time": 15.476190476190474,
+      "label": "Atmosphere and water: 4.2 Hz",
+      "glyph_sha256": "2741666bb7e99acd435f975f5f971a11154f6280be0b0fb6a498e50fb0c3655f",
+      "rgb_sha256": "1b3bfcbf0bcabcf03474691761e8fbc0374c4c4216f0c12616d987c061d23c0a"
+    },
+    {
+      "time": 15.476190476190476,
+      "label": "Atmosphere and water: 4.2 Hz",
+      "glyph_sha256": "2741666bb7e99acd435f975f5f971a11154f6280be0b0fb6a498e50fb0c3655f",
+      "rgb_sha256": "f03b0b5b17eb2183d39fce5cac0ca5c96cc23aba59e0a088e4b924f87ce15d94"
+    },
+    {
+      "time": 15.476190476190478,
+      "label": "Atmosphere and water: 4.2 Hz",
+      "glyph_sha256": "2741666bb7e99acd435f975f5f971a11154f6280be0b0fb6a498e50fb0c3655f",
+      "rgb_sha256": "1b3bfcbf0bcabcf03474691761e8fbc0374c4c4216f0c12616d987c061d23c0a"
+    },
+    {
+      "time": 19.966666666666665,
+      "label": "Before loop",
+      "glyph_sha256": "a5ebb04c803eabfc331311d9e8f62b87d05556edae86aa20c830044ec69f2fbc",
+      "rgb_sha256": "6eff9dcd941180315f23834914cab0e2e3ff0eb336c9bc46c0da63a16acca2ed"
+    },
+    {
+      "time": 20.0,
+      "label": "Loop endpoint",
+      "glyph_sha256": "f23981fd0d3b6a1af03980bcc0216ceaa8384e5e9429bd1b787a09097dbc18e9",
+      "rgb_sha256": "1be45707bd2204df6032bd7817e7a7bcf6e79df8eccbf213b2b3612152840bed"
+    },
+    {
+      "time": 0.0,
+      "label": "Restart",
+      "glyph_sha256": "c12e0faf5358c8d11e9c0e6064fd0bde99a28f6f22dde30249541ce7a35e733e",
+      "rgb_sha256": "b5a9ea6375d03218f552312226707c55d3d0805285ffca9060343569cc8bae7b"
+    },
+    {
+      "time": 0.0125,
+      "label": "Window loop keeps overflow",
+      "glyph_sha256": "dcfdd325e9ebc84d94021b1af4dff4227f2fe847b55ef158b14474f857a47013",
+      "rgb_sha256": "9bbf72a505184e2e870795ba92598cf3768a3d4c6d9b7d05aa8b32cf2e466817"
+    },
+    {
+      "time": 0.03333333333333333,
+      "label": "After restart",
+      "glyph_sha256": "598512a1e431544660ce3da5c74a53c036395831624bcc1879a000a30e7dd1fb",
+      "rgb_sha256": "08e19a5ff3068c4fb2bb6adf9b5aaf589f9edb9eea8e61a59f771738f3b3f8a9"
+    }
+  ],
+  "stage_counts": {
+    "scalar_time_offset": 29,
+    "letters.WATER_FILL.1.input.lum": 29,
+    "letters.WATER_FILL.1.input.water": 29,
+    "letters.WATER_FILL.1.input.k": 29,
+    "letters.WATER_FILL.1.input.self.hash": 29,
+    "letters.WATER_FILL.1.pool": 29,
+    "letters.WATER_FILL.1.variant": 29,
+    "letters.WATER_FILL.1.selected": 29,
+    "final_glyphs": 29,
+    "rgb": 29
+  },
+  "mismatches": 0,
+  "representative_stage_hashes": {
+    "scalar_time_offset": {
+      "time": 0.03333333333333333,
+      "sha256": "593185f32ff515cbcf962b6110a9f0d94b08f9b7eff2e25c12659cdecda0a27b",
+      "arrays": 1
+    },
+    "letters.WATER_FILL.1.input.lum": {
+      "time": 0.03333333333333333,
+      "sha256": "f55fbf1b5124c0250c5c5abfc340dd814f6904bb6d3b753475ec3dedb9ab198f",
+      "arrays": 1
+    },
+    "letters.WATER_FILL.1.input.water": {
+      "time": 0.03333333333333333,
+      "sha256": "2539d86f9aa8c0b5e0f7d90d594c4ea51a5f39df55cd860efd1217acee6cdb71",
+      "arrays": 1
+    },
+    "letters.WATER_FILL.1.input.k": {
+      "time": 0.03333333333333333,
+      "sha256": "5ec96f5e12750b00eb2d0d8ab55710a14f70840ec9ed20b4e52762fc106308a9",
+      "arrays": 1
+    },
+    "letters.WATER_FILL.1.input.self.hash": {
+      "time": 0.03333333333333333,
+      "sha256": "a2385f55fb2bf4cefa883a029c66656338f39bcdc3fa141edc1690cc9dde1dc6",
+      "arrays": 1
+    },
+    "letters.WATER_FILL.1.pool": {
+      "time": 0.03333333333333333,
+      "sha256": "1ae2c2a1efbb3f02ca82e38636b8c10ce519180871bf4a5d1bb30ea4f52a40ec",
+      "arrays": 1
+    },
+    "letters.WATER_FILL.1.variant": {
+      "time": 0.03333333333333333,
+      "sha256": "6b0e7dfd5a1898040c57b836255c49b5980ad28cad8b0a28c2e34c462d2f4ebc",
+      "arrays": 1
+    },
+    "letters.WATER_FILL.1.selected": {
+      "time": 0.03333333333333333,
+      "sha256": "c85fadf021c1354d7659f9e3f81c277e3cbb236d4af9757283e045dbaa58c0a6",
+      "arrays": 1
+    },
+    "final_glyphs": {
+      "time": 0.03333333333333333,
+      "sha256": "598512a1e431544660ce3da5c74a53c036395831624bcc1879a000a30e7dd1fb",
+      "arrays": 1
+    },
+    "rgb": {
+      "time": 0.03333333333333333,
+      "sha256": "08e19a5ff3068c4fb2bb6adf9b5aaf589f9edb9eea8e61a59f771738f3b3f8a9",
+      "arrays": 1
+    }
+  },
+  "sheet_time": 9.083333333333334,
+  "sheet_glyph_distribution_including_space": {
+    " ": 5314,
+    "*": 2,
+    "+": 85,
+    "-": 1324,
+    ".": 901,
+    "/": 120,
+    "=": 285,
+    "\\": 51,
+    "o": 22,
+    "|": 410
+  }
+}

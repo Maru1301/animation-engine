@@ -26,6 +26,7 @@ import pygame
 from ascii_engine.compositing import add_weighted_glow, attenuate_history, downsample_blur, merge_history
 from ascii_engine.glyphs import GridMetrics, blit_palettized_glyphs, build_grayscale_atlas
 from ascii_engine.glyphs.selection import build_pool_table, coordinate_hash, phased_variants, quantize_pool
+from ascii_engine.visibility import far_to_near
 
 CREDIT = "@dwcminh.ascii"
 MESSAGE = "F O R   Y O U   <3"                    # typed out under the bouquet; the <3 is red and beats
@@ -699,7 +700,7 @@ def frame(t, cols, rows, cw, ch):
     zz = np.maximum(z, 0.2)
     sx = (0.5 + x / zz * FOCAL * 0.5 / aspect) * cols
     sy = (MIDDLE - y / zz * FOCAL * 0.5) * rows
-    order = np.argsort(-z)                                      # far to near: the nearest wins each cell
+    order = far_to_near(z)                                      # far to near: the nearest wins each cell
     ix, iy = sx[order].astype(int), sy[order].astype(int)
     ok = (ix >= 0) & (ix < cols) & (iy >= 0) & (iy < rows) & (z[order] > 0.2)
     o = order[ok]

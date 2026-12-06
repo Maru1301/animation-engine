@@ -1,0 +1,332 @@
+{
+  "baseline": "4d04ba3",
+  "replay": {
+    "BETTA-FISH": {
+      "input_points": 34882,
+      "filtered_points": 34882,
+      "depth_dtype": "<f8",
+      "collision_cells": 2345,
+      "peak_multiplicity": 224,
+      "operations": {
+        "depth_sort": {
+          "original": {
+            "p50_us": 590.9866666666667,
+            "p95_us": 673.9233333333334
+          },
+          "candidate": {
+            "p50_us": 589.2066666666666,
+            "p95_us": 630.6933333333333
+          },
+          "allocation": {
+            "original": {
+              "peak_traced_bytes": 564168,
+              "result_array_bytes": 279056
+            },
+            "candidate": {
+              "peak_traced_bytes": 564168,
+              "result_array_bytes": 279056
+            }
+          }
+        },
+        "cell_index_construction_control": {
+          "original": {
+            "p50_us": 106.03333333333333,
+            "p95_us": 134.8433333333333
+          },
+          "candidate": {
+            "p50_us": 106.21333333333332,
+            "p95_us": 126.22333333333333
+          },
+          "allocation": {
+            "original": {
+              "peak_traced_bytes": 837512,
+              "result_array_bytes": 279056
+            },
+            "candidate": {
+              "peak_traced_bytes": 837512,
+              "result_array_bytes": 279056
+            }
+          }
+        },
+        "ownership_stamp": {
+          "original": {
+            "p50_us": 31.68,
+            "p95_us": 40.45666666666666
+          },
+          "candidate": {
+            "p50_us": 31.953333333333333,
+            "p95_us": 44.94
+          },
+          "allocation": {
+            "original": {
+              "peak_traced_bytes": 0,
+              "result_array_bytes": 93112
+            },
+            "candidate": {
+              "peak_traced_bytes": 0,
+              "result_array_bytes": 93112
+            }
+          }
+        },
+        "color_gather_control": {
+          "original": {
+            "p50_us": 175.6,
+            "p95_us": 257.16666666666663
+          },
+          "candidate": {
+            "p50_us": 172.3,
+            "p95_us": 180.95666666666665
+          },
+          "allocation": {
+            "original": {
+              "peak_traced_bytes": 580549,
+              "result_array_bytes": 279336
+            },
+            "candidate": {
+              "peak_traced_bytes": 580549,
+              "result_array_bytes": 279336
+            }
+          }
+        },
+        "complete_ownership_after_filter": {
+          "original": {
+            "p50_us": 840.4333333333334,
+            "p95_us": 910.7366666666667
+          },
+          "candidate": {
+            "p50_us": 835.5666666666666,
+            "p95_us": 951.7033333333334
+          },
+          "allocation": {
+            "original": {
+              "peak_traced_bytes": 1210424,
+              "result_array_bytes": 93112
+            },
+            "candidate": {
+              "peak_traced_bytes": 1210424,
+              "result_array_bytes": 93112
+            }
+          }
+        }
+      },
+      "rejected_sort_rewrites": {
+        "stable_negated": {
+          "different_winners": 1,
+          "different_depth_cells": 0
+        },
+        "reverse_ascending": {
+          "different_winners": 1,
+          "different_depth_cells": 0
+        }
+      }
+    },
+    "DUO-OWL": {
+      "input_points": 28693,
+      "filtered_points": 28693,
+      "depth_dtype": "<f8",
+      "collision_cells": 2018,
+      "peak_multiplicity": 110,
+      "operations": {
+        "depth_sort": {
+          "original": {
+            "p50_us": 488.8866666666667,
+            "p95_us": 549.39
+          },
+          "candidate": {
+            "p50_us": 498.1133333333333,
+            "p95_us": 538.22
+          },
+          "allocation": {
+            "original": {
+              "peak_traced_bytes": 465144,
+              "result_array_bytes": 229544
+            },
+            "candidate": {
+              "peak_traced_bytes": 465144,
+              "result_array_bytes": 229544
+            }
+          }
+        },
+        "cell_index_construction_control": {
+          "original": {
+            "p50_us": 69.58,
+            "p95_us": 89.88333333333333
+          },
+          "candidate": {
+            "p50_us": 70.08,
+            "p95_us": 84.17333333333335
+          },
+          "allocation": {
+            "original": {
+              "peak_traced_bytes": 688920,
+              "result_array_bytes": 459088
+            },
+            "candidate": {
+              "peak_traced_bytes": 688920,
+              "result_array_bytes": 459088
+            }
+          }
+        },
+        "ownership_stamp": {
+          "original": {
+            "p50_us": 82.34,
+            "p95_us": 105.92
+          },
+          "candidate": {
+            "p50_us": 82.04,
+            "p95_us": 93.53999999999999
+          },
+          "allocation": {
+            "original": {
+              "peak_traced_bytes": 3112,
+              "result_array_bytes": 52096
+            },
+            "candidate": {
+              "peak_traced_bytes": 3112,
+              "result_array_bytes": 52096
+            }
+          }
+        },
+        "color_gather_control": {
+          "original": {
+            "p50_us": 98.82666666666667,
+            "p95_us": 102.99000000000001
+          },
+          "candidate": {
+            "p50_us": 99.93333333333332,
+            "p95_us": 105.44333333333333
+          },
+          "allocation": {
+            "original": {
+              "peak_traced_bytes": 329326,
+              "result_array_bytes": 156288
+            },
+            "candidate": {
+              "peak_traced_bytes": 329326,
+              "result_array_bytes": 156288
+            }
+          }
+        },
+        "complete_ownership_after_filter": {
+          "original": {
+            "p50_us": 704.0866666666666,
+            "p95_us": 880.2066666666667
+          },
+          "candidate": {
+            "p50_us": 699.8266666666666,
+            "p95_us": 785.56
+          },
+          "allocation": {
+            "original": {
+              "peak_traced_bytes": 971360,
+              "result_array_bytes": 52096
+            },
+            "candidate": {
+              "peak_traced_bytes": 971360,
+              "result_array_bytes": 52096
+            }
+          }
+        }
+      },
+      "rejected_sort_rewrites": {
+        "stable_negated": {
+          "different_winners": 0,
+          "different_depth_cells": 0
+        },
+        "reverse_ascending": {
+          "different_winners": 0,
+          "different_depth_cells": 0
+        }
+      }
+    },
+    "ROSE-BOUQUET": {
+      "filtered_points": 69732,
+      "unchanged_attribute_stamp": {
+        "original": {
+          "p50_us": 3352.31,
+          "p95_us": 3785.035
+        },
+        "candidate": {
+          "p50_us": 3311.31,
+          "p95_us": 3666.92
+        },
+        "allocation": {
+          "original": {
+            "peak_traced_bytes": 3036812,
+            "result_array_bytes": 522060
+          },
+          "candidate": {
+            "peak_traced_bytes": 3036812,
+            "result_array_bytes": 522060
+          }
+        }
+      }
+    }
+  },
+  "artwork_draw": {
+    "BETTA-FISH": [
+      {
+        "original": {
+          "p50_us": 41773.2,
+          "p95_us": 44219.66
+        },
+        "candidate": {
+          "p50_us": 41622.8,
+          "p95_us": 45360.6
+        }
+      },
+      {
+        "original": {
+          "p50_us": 41952.3,
+          "p95_us": 48666.899999999994
+        },
+        "candidate": {
+          "p50_us": 41695.3,
+          "p95_us": 46299.96
+        }
+      },
+      {
+        "original": {
+          "p50_us": 42348.9,
+          "p95_us": 50235.32
+        },
+        "candidate": {
+          "p50_us": 41862.1,
+          "p95_us": 49034.4
+        }
+      }
+    ],
+    "DUO-OWL": [
+      {
+        "original": {
+          "p50_us": 24971.6,
+          "p95_us": 35257.259999999995
+        },
+        "candidate": {
+          "p50_us": 24805.0,
+          "p95_us": 32024.579999999998
+        }
+      },
+      {
+        "original": {
+          "p50_us": 23966.1,
+          "p95_us": 25392.600000000002
+        },
+        "candidate": {
+          "p50_us": 23809.3,
+          "p95_us": 25591.92
+        }
+      },
+      {
+        "original": {
+          "p50_us": 23430.6,
+          "p95_us": 26437.68
+        },
+        "candidate": {
+          "p50_us": 23755.0,
+          "p95_us": 26901.18
+        }
+      }
+    ]
+  }
+}

@@ -22,6 +22,7 @@ from ascii_engine.camera import project_grid, transform_with_eye_offset
 from ascii_engine.compositing import add_weighted_glow, attenuate_history, downsample_blur, merge_history
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas
 from ascii_engine.glyphs.selection import build_pool_table, coordinate_hash, phased_variants, quantize_pool
+from ascii_engine.visibility import far_to_near, stamp_ordered
 
 CREDIT = "@dwcminh.ascii"
 
@@ -454,9 +455,9 @@ def bodies(cam, lum, rgb, part, glyph, cols, rows, aspect, t):
     # iron and limbs keep their own strokes, the rest is filled with letters by brightness
     sx, sy, z = project_cam(cam, cols, rows, aspect)
     ok = np.flatnonzero((sx >= 0) & (sx < cols) & (sy >= 0) & (sy < rows) & (z > 1e-3))
-    order = ok[np.argsort(-z[ok])]
+    order = ok[far_to_near(z[ok])]
     gi = np.full((rows, cols), -1)
-    gi[sy[order].astype(int), sx[order].astype(int)] = order
+    stamp_ordered(gi, (sy[order].astype(int), sx[order].astype(int)), order)
     body = gi >= 0
     g = np.maximum(gi, 0)
     prt = np.where(body, part[g], -1)

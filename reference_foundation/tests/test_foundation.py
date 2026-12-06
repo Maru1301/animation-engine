@@ -17,6 +17,55 @@ pygame = launcher.pygame
 
 
 class FoundationTests(unittest.TestCase):
+    def test_visibility_candidates_execute_shared_sort_and_stamps(self):
+        from ascii_engine import visibility
+
+        consumers = {"BETTA-FISH", "DUO-OWL", "CAPYBARA", "EIFFEL-TOWER", "ROSE-BOUQUET", "SNOW-GLOBE"}
+        with patch.dict(os.environ, SDL_VIDEODRIVER="dummy", SDL_AUDIODRIVER="dummy"):
+            launcher.init_headless()
+            try:
+                for name in launcher.ARTWORKS:
+                    with (self.subTest(artwork=name),
+                          patch.object(visibility, "far_to_near", wraps=visibility.far_to_near) as sorting,
+                          patch.object(visibility, "stamp_ordered", wraps=visibility.stamp_ordered) as stamp):
+                        candidate = launcher.load_artwork(name, launcher.CANDIDATE)
+                        candidate.Renderer().draw(8.0)
+                        self.assertEqual(bool(sorting.call_count), name in consumers)
+                        self.assertEqual(bool(stamp.call_count), name in consumers - {"ROSE-BOUQUET"})
+            finally:
+                pygame.quit()
+
+    def test_authored_point_renderers_keep_actual_winners_at_collisions(self):
+        import numpy as np
+        from reference_foundation.visibility_review import OwnershipTrace, load_probed
+
+        for name in ("BETTA-FISH", "DUO-OWL"):
+            with self.subTest(artwork=name):
+                modules = [load_probed(name, root) for root in (launcher.UPSTREAM, launcher.CANDIDATE)]
+                z = np.resize(np.array([1., 3., 1., 1., np.nextafter(1., 0.), -.1, +0., -0.]), 72)
+                sx, sy = np.arange(len(z)) % 3 + .24, np.arange(len(z)) % 2 + .66
+                part = np.arange(len(z)) // 6 % 3
+                glyph = np.array([modules[0].C(c) for c in ("*", ".", "/")])[part]
+                ties = (sx == sx[0]) & (sy == sy[0]) & (z == z[0])
+                self.assertGreater(len(np.unique(glyph[ties])), 1)
+                lum = np.linspace(.3, 2., len(z))
+                rgb = np.random.default_rng(26).random((len(z), 3))
+                expected = OwnershipTrace()
+                actual = OwnershipTrace(expected.samples)
+                for module, trace in zip(modules, (expected, actual), strict=True):
+                    module._visibility_record = trace.record
+                    module._visibility_cells = trace.cells
+                    module._visibility_winners = trace.winners
+                    if name == "BETTA-FISH":
+                        result = module.bodies(sx, sy, z, lum, rgb, part, glyph, np.ones_like(z), 4, 4, 7.)
+                    else:
+                        with patch.object(module, "project_cam", return_value=(sx, sy, z)):
+                            result = module.bodies(np.empty((len(z), 3)), lum, rgb, part, glyph, 4, 4, .7, 7.)
+                    trace.record("returns", result)
+                self.assertEqual(actual.counts, expected.counts)
+                self.assertGreater(actual.collisions["equal_depth_pairs"], 0)
+                self.assertGreater(actual.collisions["peak_multiplicity"], 1)
+
     def test_spatial_candidates_invoke_proven_helpers(self):
         from contextlib import ExitStack
         from ascii_engine import camera

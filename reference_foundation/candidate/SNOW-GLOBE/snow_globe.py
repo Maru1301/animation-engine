@@ -27,6 +27,7 @@ from ascii_engine.camera import camera_basis, project_grid, transform_with_eye_o
 from ascii_engine.compositing import add_weighted_glow, downsample_blur
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas, multiply_rgb_tint
 from ascii_engine.glyphs.selection import build_pool_table, coordinate_hash, phased_variants, quantize_pool
+from ascii_engine.visibility import far_to_near, stamp_ordered
 
 MESSAGE = "L E T   I T   S N O W"
 MSG_CELLS = 1.45                                # how many cells each letter of it takes
@@ -756,9 +757,9 @@ def bodies(sx, sy, z, lum, rgb, part, glyph, cols, rows, t):
     if len(ok) == 0:
         return np.zeros((rows, cols), int), np.zeros((rows, cols, 3)), np.full((rows, cols), np.inf)
     cell = sy[ok].astype(int) * cols + sx[ok].astype(int)
-    order = np.argsort(-z[ok])
+    order = far_to_near(z[ok])
     gi = np.full(rows * cols, -1)
-    gi[cell[order]] = ok[order]
+    stamp_ordered(gi, cell[order], ok[order])
     gi = gi.reshape(rows, cols)
     body = gi >= 0
     g = np.maximum(gi, 0)
@@ -1061,7 +1062,7 @@ def ground_layer(cols, rows, aspect):
     if (cols, rows) not in _GROUND:
         sx, sy, z = project_cam(to_cam(GROUND_P), cols, rows, aspect)
         ok = np.flatnonzero((sx >= 0) & (sx < cols) & (sy >= 0) & (sy < rows) & (z > 0.3))
-        order = ok[np.argsort(-z[ok])]
+        order = ok[far_to_near(z[ok])]
         iy, ix = sy[order].astype(int), sx[order].astype(int)
         lum = np.zeros((rows, cols))
         lum[iy, ix] = GROUND_L[order]

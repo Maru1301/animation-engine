@@ -31,6 +31,7 @@ from ascii_engine.camera import camera_basis, project_grid, transform_with_eye_o
 from ascii_engine.compositing import add_weighted_glow, attenuate_history, downsample_blur, merge_history
 from ascii_engine.glyphs import GridMetrics, blit_rgb_glyphs, build_rgb_atlas, multiply_rgb_tint
 from ascii_engine.glyphs.selection import build_pool_table, coordinate_hash, phased_variants, quantize_pool
+from ascii_engine.visibility import far_to_near, stamp_ordered
 
 CREDIT = "@dwcminh.ascii"
 
@@ -572,9 +573,9 @@ def bodies(sx, sy, z, lum, rgb, part, glyph, area, cols, rows, t):
     ok = np.flatnonzero((sx >= 0) & (sx < cols) & (sy >= 0) & (sy < rows) & (z > 0.3))
     cell = sy[ok].astype(int) * cols + sx[ok].astype(int)
     cover = np.clip(np.bincount(cell, weights=area[ok], minlength=rows * cols), 0, 1).reshape(rows, cols)
-    order = np.argsort(-z[ok])
+    order = far_to_near(z[ok])
     gi = np.full(rows * cols, -1)
-    gi[cell[order]] = ok[order]
+    stamp_ordered(gi, cell[order], ok[order])
     gi = gi.reshape(rows, cols)
     body = gi >= 0
     g = np.maximum(gi, 0)
